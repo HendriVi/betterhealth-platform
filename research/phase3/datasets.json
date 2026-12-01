@@ -1,0 +1,62 @@
+[
+  {
+    "key": "nhanes-2017-2018-phase3",
+    "name": "NHANES",
+    "source": "https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017",
+    "version": "2017-2018 J",
+    "access": "public_download",
+    "license": "US federal public-use data; NCHS Data User Agreement. RXQ coding derives from proprietary Multum Lexicon; NCHS requires attribution.",
+    "commercial_use": "public_terms_and_Multum_review_required",
+    "population": "US civilian noninstitutionalized population",
+    "sample_size": 2222,
+    "measurements": [
+      "glucose",
+      "insulin",
+      "HbA1c",
+      "lipids",
+      "anthropometrics",
+      "PHQ9",
+      "diet recall",
+      "sleep",
+      "activity",
+      "socioeconomic"
+    ],
+    "methodology": "Repeated cross-sectional complex survey; fasting subsample weights",
+    "limitations": "No psychiatric disorder diagnosis, intervention, neuronal mitochondrial or continuous longitudinal data; 2017 untouched temporal cohort, not a longitudinal trial",
+    "attribution": "CDC/NCHS National Health and Nutrition Examination Survey; Multum Lexicon is source/basis for NHANES medication coding",
+    "verified_date": "2026-12-01",
+    "activation_gate": "Rights/access review and intended-use approval; download is not clinical validation",
+    "sample_size_definition": "Analysis-eligible adults with complete PHQ9 and positive fasting weights, not total release population",
+    "phase3_files": 17
+  },
+  {
+    "key": "nhanes-phase3-medication-inflammation",
+    "name": "NHANES",
+    "source": "https://wwwn.cdc.gov/nchs/nhanes/",
+    "version": "H/I prescription and I hsCRP, phase3-v1",
+    "access": "public_download",
+    "license": "NCHS public-use files; medication coding based on proprietary Multum Lexicon, requiring citation",
+    "commercial_use": "research_only_pending_Multum_terms_review",
+    "population": "US civilian noninstitutionalized population",
+    "sample_size": 4505,
+    "measurements": [
+      "glucose",
+      "insulin",
+      "HbA1c",
+      "lipids",
+      "anthropometrics",
+      "PHQ9",
+      "diet recall",
+      "sleep",
+      "activity",
+      "socioeconomic"
+    ],
+    "methodology": "Repeated cross-sectional complex survey; fasting subsample weights",
+    "limitations": "2013 hsCRP unavailable. Curated psychiatric medication proxy incomplete and indication unknown; no proprietary drug dictionary incorporated",
+    "attribution": "CDC/NCHS National Health and Nutrition Examination Survey; Multum Lexicon source/basis for coding NHANES drug data",
+    "verified_date": "2026-12-01",
+    "activation_gate": "Rights/access review and intended-use approval; download is not clinical validation",
+    "sample_size_definition": "Same Phase 2 eligible adults, NOT additional independent individuals",
+    "phase3_files": 3
+  }
+]

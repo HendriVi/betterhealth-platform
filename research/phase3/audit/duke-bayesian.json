@@ -1,0 +1,27 @@
+{
+  "research_only": true,
+  "n_train_meals": 214,
+  "n_test_meals": 54,
+  "n_test_subjects": 3,
+  "mae": 356.45974686217806,
+  "interval95_coverage": 0.9074074074074074,
+  "diagnostics": {
+    "chains": 4,
+    "draws_per_chain": 1000,
+    "max_rhat": 1.0,
+    "min_ess_bulk": 877.0,
+    "divergences": 0,
+    "prior": "weakly regularizing standardized Normal(0,0.5) slopes; no case-report effects borrowed",
+    "usable_for_research": true
+  },
+  "comparison_limitation": "Single held-out-patient split, not directly comparable to baseline pooled 5-fold scores; no tuning on holdout",
+  "target": "positive-only acute iAUC, log1p Student-t reference",
+  "limitations": [
+    "Small 16-person source cohort with selected clean meal windows",
+    "No microbiome measurements",
+    "No psychiatric or chronic intervention outcome bridge",
+    "Continuous approximation and prior/likelihood sensitivity require further study"
+  ],
+  "prediction_release_eligible": false,
+  "release_reason": "Poor held-out predictive error and interval calibration despite acceptable MCMC diagnostics"
+}

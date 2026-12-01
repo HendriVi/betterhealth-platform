@@ -1,0 +1,11 @@
+{
+  "repository": "brinnaebent/glucose-prediction",
+  "branch": "main",
+  "license": null,
+  "sha_url": "https://api.github.com/repos/brinnaebent/glucose-prediction/commits{/sha}",
+  "/license": "HTTP Error 404: Not Found",
+  "/readme": {
+    "sha": "003f8a002dc5ec9e028aa85d654e75620e025f53",
+    "url": "https://github.com/brinnaebent/glucose-prediction/blob/main/README.md"
+  }
+}

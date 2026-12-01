@@ -1,0 +1,20 @@
+{
+  "repository": "catboost/catboost",
+  "branch": "master",
+  "license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "sha_url": "https://api.github.com/repos/catboost/catboost/commits{/sha}",
+  "/license": {
+    "sha": "ed697ea88a6a575c2b71b647fe4e90cfed7ae9fe",
+    "url": "https://github.com/catboost/catboost/blob/master/LICENSE"
+  },
+  "/readme": {
+    "sha": "814e1a415fd8739263cba2741671fe927c49385a",
+    "url": "https://github.com/catboost/catboost/blob/master/README.md"
+  }
+}

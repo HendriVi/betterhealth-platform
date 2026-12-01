@@ -1,0 +1,385 @@
+[
+  {
+    "doi": "10.1016/j.schres.2017.01.053",
+    "title": "Ketogenic diet in the treatment of schizoaffective disorder: Two case studies",
+    "design": "case_report",
+    "population": "schizoaffective disorder",
+    "sample_size": 2,
+    "cohort_family": "palmer-2017",
+    "intervention": "ketogenic dietary exposure",
+    "comparator": "none",
+    "summary": "Hypothesis-generating case reports, not a population causal estimate",
+    "confounders": [
+      "Concurrent medication and care changes",
+      "Selection and reporting bias",
+      "No randomized comparator"
+    ],
+    "evidence_quality": "requires qualified appraisal; design and limitations retained, no automatic GRADE label",
+    "applicability": "Population-, endpoint- and time-scale-specific; no automatic individual treatment inference",
+    "source": "https://doi.org/10.1016/j.schres.2017.01.053",
+    "verified_date": "2026-12-01",
+    "estimates": [],
+    "prior_approval": false
+  },
+  {
+    "doi": "10.1016/j.psychres.2024.115866",
+    "title": "Ketogenic Diet Intervention on Metabolic and Psychiatric Health in Bipolar and Schizophrenia: A Pilot Trial",
+    "design": "single_arm_longitudinal",
+    "population": "bipolar and schizophrenia with metabolic abnormalities",
+    "sample_size": 23,
+    "cohort_family": "sethi-2024",
+    "intervention": "four-month adjunctive ketogenic diet",
+    "comparator": "none",
+    "summary": "23 enrolled, 21 completers; metabolic and psychiatric changes reported",
+    "confounders": [
+      "Uncontrolled intervention",
+      "Completer/adherence selection",
+      "Concurrent medication and expectation effects"
+    ],
+    "evidence_quality": "requires qualified appraisal; design and limitations retained, no automatic GRADE label",
+    "applicability": "Population-, endpoint- and time-scale-specific; no automatic individual treatment inference",
+    "source": "https://doi.org/10.1016/j.psychres.2024.115866",
+    "verified_date": "2026-12-01",
+    "estimates": [
+      {
+        "outcome": "HOMA-IR change",
+        "value": -27,
+        "unit": "percent",
+        "ci95": null,
+        "scope": "reported adherent subgroup, not between-arm effect",
+        "prior_eligible": false
+      },
+      {
+        "outcome": "CGI severity change",
+        "value": -31,
+        "unit": "percent",
+        "ci95": null,
+        "scope": "published aggregate",
+        "prior_eligible": false
+      },
+      {
+        "outcome": "BPRS change schizophrenia subgroup",
+        "value": -32,
+        "unit": "percent",
+        "ci95": null,
+        "scope": "published aggregate",
+        "prior_eligible": false
+      }
+    ],
+    "prior_approval": false
+  },
+  {
+    "doi": "10.1192/bjo.2023.568",
+    "title": "Pilot study of a ketogenic diet in bipolar disorder",
+    "design": "single_arm_feasibility",
+    "population": "euthymic bipolar disorder",
+    "sample_size": 27,
+    "cohort_family": "edinburgh-keto-pilot",
+    "intervention": "6\u20138 week modified ketogenic diet",
+    "comparator": "none",
+    "summary": "26 started and 20 completed; feasibility focus",
+    "confounders": [
+      "No randomized comparator",
+      "Overlap with 2025 outcomes paper; do not double count"
+    ],
+    "evidence_quality": "requires qualified appraisal; design and limitations retained, no automatic GRADE label",
+    "applicability": "Population-, endpoint- and time-scale-specific; no automatic individual treatment inference",
+    "source": "https://doi.org/10.1192/bjo.2023.568",
+    "verified_date": "2026-12-01",
+    "estimates": [],
+    "prior_approval": false
+  },
+  {
+    "doi": "10.1192/bjo.2024.841",
+    "title": "A pilot study of a ketogenic diet in bipolar disorder: clinical, metabolic and magnetic resonance spectroscopy findings",
+    "design": "single_arm_longitudinal",
+    "population": "euthymic bipolar disorder",
+    "sample_size": 27,
+    "cohort_family": "edinburgh-keto-pilot",
+    "intervention": "6\u20138 week modified ketogenic diet",
+    "comparator": "none",
+    "summary": "20 completers; metabolic and MRS observations with subset analyses",
+    "confounders": [
+      "Overlapping feasibility report",
+      "Multiple comparisons",
+      "Ketone\u2013mood correlations are not mechanistic causation"
+    ],
+    "evidence_quality": "requires qualified appraisal; design and limitations retained, no automatic GRADE label",
+    "applicability": "Population-, endpoint- and time-scale-specific; no automatic individual treatment inference",
+    "source": "https://doi.org/10.1192/bjo.2024.841",
+    "verified_date": "2026-12-01",
+    "estimates": [
+      {
+        "outcome": "body weight change",
+        "value": -4.2,
+        "unit": "kg",
+        "ci95": null,
+        "scope": "published aggregate",
+        "prior_eligible": false
+      },
+      {
+        "outcome": "BMI change",
+        "value": -1.5,
+        "unit": "kg/m2",
+        "ci95": null,
+        "scope": "published aggregate",
+        "prior_eligible": false
+      },
+      {
+        "outcome": "systolic BP change",
+        "value": -7.4,
+        "unit": "mmHg",
+        "ci95": null,
+        "scope": "published aggregate",
+        "prior_eligible": false
+      }
+    ],
+    "prior_approval": false
+  },
+  {
+    "doi": "10.1001/jamapsychiatry.2025.4431",
+    "title": "A Ketogenic Diet for Treatment-Resistant Depression: A Randomized Clinical Trial",
+    "design": "randomized_trial",
+    "population": "adults 18\u201365 with treatment-resistant depression",
+    "sample_size": 88,
+    "cohort_family": "gao-trd-rct",
+    "intervention": "six-week prepared ketogenic diet plus weekly dietetic support",
+    "comparator": "phytochemical diet with equal support",
+    "summary": "Primary week-6 contrast modest; week-12 CI crosses zero; secondary outcomes and sensitivity analyses limit certainty",
+    "confounders": [
+      "Small trial",
+      "Short follow-up",
+      "Prepared meals vs vouchers may affect blinding/expectations",
+      "No transfer to bipolar/schizophrenia"
+    ],
+    "evidence_quality": "requires qualified appraisal; design and limitations retained, no automatic GRADE label",
+    "applicability": "Population-, endpoint- and time-scale-specific; no automatic individual treatment inference",
+    "source": "https://doi.org/10.1001/jamapsychiatry.2025.4431",
+    "verified_date": "2026-12-01",
+    "estimates": [
+      {
+        "outcome": "PHQ9 between-arm difference at week 6",
+        "value": -2.18,
+        "unit": "PHQ9 points",
+        "ci95": [
+          -4.33,
+          -0.03
+        ],
+        "scope": "published aggregate",
+        "prior_eligible": false
+      },
+      {
+        "outcome": "PHQ9 between-arm difference at week 12",
+        "value": -1.85,
+        "unit": "PHQ9 points",
+        "ci95": [
+          -4.04,
+          0.33
+        ],
+        "scope": "published aggregate",
+        "prior_eligible": false
+      }
+    ],
+    "prior_approval": false
+  },
+  {
+    "doi": "10.1093/schbul/sbag082",
+    "title": "Metabolic Improvements with a Ketogenic Diet Correlate with Symptom Improvement in Psychosis: A Randomized Controlled Trial",
+    "design": "randomized_trial_with_uncontrolled_extension",
+    "population": "schizophrenia-spectrum and bipolar-I outpatients",
+    "sample_size": 58,
+    "cohort_family": "abram-2026",
+    "intervention": "one-month ketogenic diet; optional four-month extension",
+    "comparator": "diet as usual for one month",
+    "summary": "Randomized metabolic contrast differs from psychiatric improvements in a selected four-month extension; preserve both designs",
+    "confounders": [
+      "Extension n=25 is uncontrolled",
+      "Mixed diagnoses",
+      "Ketone-symptom correlation does not identify mediation"
+    ],
+    "evidence_quality": "requires qualified appraisal; design and limitations retained, no automatic GRADE label",
+    "applicability": "Population-, endpoint- and time-scale-specific; no automatic individual treatment inference",
+    "source": "https://doi.org/10.1093/schbul/sbag082",
+    "verified_date": "2026-12-01",
+    "estimates": [],
+    "prior_approval": false
+  },
+  {
+    "doi": "10.3389/fnut.2026.1962072",
+    "title": "Ketogenic metabolic therapy in schizophrenia spectrum and bipolar disorders: population descriptors and feasibility outcomes from a randomized, controlled clinical trial",
+    "design": "randomized_feasibility",
+    "population": "schizophrenia, schizoaffective or bipolar disorder",
+    "sample_size": 71,
+    "cohort_family": "nqdit-2026",
+    "intervention": "12-week ketogenic metabolic therapy with weekly dietitian",
+    "comparator": "Australian Guide to Healthy Eating with support",
+    "summary": "52 completed, 26 per arm; feasibility/adherence report, not a psychiatric efficacy estimate",
+    "confounders": [
+      "Attrition",
+      "Completer-only adherence",
+      "Psychiatric efficacy not estimated in this report"
+    ],
+    "evidence_quality": "requires qualified appraisal; design and limitations retained, no automatic GRADE label",
+    "applicability": "Population-, endpoint- and time-scale-specific; no automatic individual treatment inference",
+    "source": "https://doi.org/10.3389/fnut.2026.1962072",
+    "verified_date": "2026-12-01",
+    "estimates": [],
+    "prior_approval": false
+  },
+  {
+    "doi": "10.1176/appi.ajp.2011.10111609",
+    "title": "Comparison of Antipsychotics for Metabolic Problems (CAMP)",
+    "design": "randomized_trial",
+    "population": "schizophrenia or schizoaffective with elevated metabolic risk",
+    "sample_size": 215,
+    "cohort_family": "camp",
+    "intervention": "clinician-directed antipsychotic switch",
+    "comparator": "stay on existing medication; both receive lifestyle support",
+    "summary": "Metabolic improvements with similar efficacy failure and more discontinuation; does not establish dietary psychiatric efficacy",
+    "confounders": [
+      "Medication exposure changes both metabolism and symptoms",
+      "Open treatment with blinded raters",
+      "Diet/exercise in both arms"
+    ],
+    "evidence_quality": "requires qualified appraisal; design and limitations retained, no automatic GRADE label",
+    "applicability": "Population-, endpoint- and time-scale-specific; no automatic individual treatment inference",
+    "source": "https://doi.org/10.1176/appi.ajp.2011.10111609",
+    "verified_date": "2026-12-01",
+    "estimates": [
+      {
+        "outcome": "non-HDL change switch",
+        "value": -20.2,
+        "unit": "mg/dL",
+        "ci95": null,
+        "scope": "published aggregate",
+        "prior_eligible": false
+      },
+      {
+        "outcome": "non-HDL change stay",
+        "value": -10.8,
+        "unit": "mg/dL",
+        "ci95": null,
+        "scope": "published aggregate",
+        "prior_eligible": false
+      },
+      {
+        "outcome": "efficacy failure switch",
+        "value": 20.6,
+        "unit": "percent",
+        "ci95": null,
+        "scope": "published aggregate",
+        "prior_eligible": false
+      },
+      {
+        "outcome": "efficacy failure stay",
+        "value": 17,
+        "unit": "percent",
+        "ci95": null,
+        "scope": "published aggregate",
+        "prior_eligible": false
+      }
+    ],
+    "prior_approval": false
+  },
+  {
+    "doi": "10.1186/s12916-017-0791-y",
+    "title": "SMILES dietary improvement trial for major depression",
+    "design": "randomized_trial",
+    "population": "adults with major depressive episode",
+    "sample_size": 67,
+    "cohort_family": "smiles",
+    "intervention": "12-week dietitian dietary support",
+    "comparator": "matched social support",
+    "summary": "Dietary support improved depressive outcomes; does not isolate ketosis, mitochondrial mediation or glycemia",
+    "confounders": [
+      "Small sample",
+      "Diet blinding infeasible",
+      "Concurrent psychotherapy/pharmacotherapy"
+    ],
+    "evidence_quality": "requires qualified appraisal; design and limitations retained, no automatic GRADE label",
+    "applicability": "Population-, endpoint- and time-scale-specific; no automatic individual treatment inference",
+    "source": "https://doi.org/10.1186/s12916-017-0791-y",
+    "verified_date": "2026-12-01",
+    "estimates": [
+      {
+        "outcome": "remission NNT",
+        "value": 4.1,
+        "unit": "persons",
+        "ci95": [
+          2.3,
+          27.8
+        ],
+        "scope": "published aggregate",
+        "prior_eligible": false
+      }
+    ],
+    "prior_approval": false
+  },
+  {
+    "doi": "10.1016/j.cell.2015.11.001",
+    "title": "Personalized Nutrition by Prediction of Glycemic Responses",
+    "design": "observational_prediction_and_dietary_trial",
+    "population": "adults in personalized nutrition cohort",
+    "sample_size": 800,
+    "cohort_family": "zeevi-2015",
+    "intervention": "personalized dietary intervention",
+    "comparator": "diet comparisons within study",
+    "summary": "46,898 meals; separate 100-person validation; predicts glycemic responses, not psychiatric treatment benefit",
+    "confounders": [
+      "Proprietary trained algorithm not publicly reproduced",
+      "Population transfer",
+      "Microbiome confounding and measurement variation"
+    ],
+    "evidence_quality": "requires qualified appraisal; design and limitations retained, no automatic GRADE label",
+    "applicability": "Population-, endpoint- and time-scale-specific; no automatic individual treatment inference",
+    "source": "https://doi.org/10.1016/j.cell.2015.11.001",
+    "verified_date": "2026-12-01",
+    "estimates": [],
+    "prior_approval": false
+  },
+  {
+    "doi": "10.1038/s41564-018-0337-x",
+    "title": "The neuroactive potential of the human gut microbiota in quality of life and depression",
+    "design": "cross_sectional_association",
+    "population": "Flemish population and validation cohorts",
+    "sample_size": 1054,
+    "cohort_family": "fgfp-2019",
+    "intervention": "none",
+    "comparator": "cross-sectional microbial feature contrasts",
+    "summary": "Associations with depression/quality of life and microbial potential; no species-level treatment recommendation",
+    "confounders": [
+      "Antidepressant confounding",
+      "Reverse causality",
+      "Gene presence is not activity",
+      "Validation cohorts total 1070 distinct from primary 1054"
+    ],
+    "evidence_quality": "requires qualified appraisal; design and limitations retained, no automatic GRADE label",
+    "applicability": "Population-, endpoint- and time-scale-specific; no automatic individual treatment inference",
+    "source": "https://doi.org/10.1038/s41564-018-0337-x",
+    "verified_date": "2026-12-01",
+    "estimates": [],
+    "prior_approval": false
+  },
+  {
+    "doi": "10.1016/j.psychres.2025.116569",
+    "title": "Serum metabolomics in women with major depressive disorder: Associations with mitochondrial function, inflammation, and oxidative stress",
+    "design": "cross_sectional_mechanistic_association",
+    "population": "female outpatient MDD and nondepressed controls",
+    "sample_size": 42,
+    "cohort_family": "serum-mdd-2025",
+    "intervention": "none",
+    "comparator": "19 MDD versus 23 controls",
+    "summary": "Peripheral immune-cell respiration/metabolomics associations; no direct neuronal mitochondrial measurement",
+    "confounders": [
+      "Small female-only cohort",
+      "Cross-sectional associations",
+      "Peripheral tissue cannot stand in for brain bioenergetics"
+    ],
+    "evidence_quality": "requires qualified appraisal; design and limitations retained, no automatic GRADE label",
+    "applicability": "Population-, endpoint- and time-scale-specific; no automatic individual treatment inference",
+    "source": "https://doi.org/10.1016/j.psychres.2025.116569",
+    "verified_date": "2026-12-01",
+    "estimates": [],
+    "prior_approval": false
+  }
+]

@@ -1,0 +1,1192 @@
+[
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/LICENSE.txt",
+    "path": "research/raw/but/LICENSE.txt",
+    "bytes": 14842,
+    "sha256": "9a78e7f22742dde9f66ae235ec793ba2212019dc4d0ced75c4da09ced0b35fb2",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/SHA256SUMS.txt",
+    "path": "research/raw/but/SHA256SUMS.txt",
+    "bytes": 240780,
+    "sha256": "e340391f80a2aa336e4d3b242eae14a997aed7b914ff35e104b16283a79a86c1",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/README.txt",
+    "path": "research/raw/but/README.txt",
+    "bytes": 19415,
+    "sha256": "e09f1c63e9edf0e7c185b106eae7e56de115955d43ebefed0cb5ff331a3fc028",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/subject-info.csv",
+    "path": "research/raw/but/subject-info.csv",
+    "bytes": 9028,
+    "sha256": "d501625648b31ded942ee7c1f2c0225bc8049d9a4a58a3c03c6f8aa8ec71db61",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/subject-info_code.csv",
+    "path": "research/raw/but/subject-info_code.csv",
+    "bytes": 2963,
+    "sha256": "a0118964930219489835352926efd420b716edd26c512d29edd21515cc50749f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/daily_questionnaire.csv",
+    "path": "research/raw/but/daily_questionnaire.csv",
+    "bytes": 30137,
+    "sha256": "161090723011bf346911c7b033ed85ae04d1956e0c95b9bff49fcd552947416b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/daily_questionnaire_code.csv",
+    "path": "research/raw/but/daily_questionnaire_code.csv",
+    "bytes": 1116,
+    "sha256": "137d1e9ef5e31e448ed75aacc4021f3d1594f1bd7d4bd75f18a5a76a5d30754b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/101001/101001_CGM.csv",
+    "path": "research/raw/but/101001/101001_CGM.csv",
+    "bytes": 75423,
+    "sha256": "d05f745b5b201e4d666617cee1157221acec9418b903a1f632281e7ca8a56dee",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/101001/101001_meals.csv",
+    "path": "research/raw/but/101001/101001_meals.csv",
+    "bytes": 8475,
+    "sha256": "61be3f4f02f4c8d1faad2620c7c35521882a09db977b57b4985aad520a831339",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/102001/102001_CGM.csv",
+    "path": "research/raw/but/102001/102001_CGM.csv",
+    "bytes": 74673,
+    "sha256": "4c1aa5eebbce51a44e1e17c23ac21bd8c8f2791fedbd07b317e5d00008a1bb86",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/102001/102001_meals.csv",
+    "path": "research/raw/but/102001/102001_meals.csv",
+    "bytes": 6793,
+    "sha256": "85d6eead9ae12ae9258727c1166acc55b6727fbe11e78826b0db2633f9f1fb82",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/103001/103001_CGM.csv",
+    "path": "research/raw/but/103001/103001_CGM.csv",
+    "bytes": 69318,
+    "sha256": "d08b1e8abc18d3698ff3bd0820cda3fcbf905ba2251a354fd44c42ea947d1c18",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/103001/103001_meals.csv",
+    "path": "research/raw/but/103001/103001_meals.csv",
+    "bytes": 10106,
+    "sha256": "b1b66cc9c6da200e8ce3ce66e09e36fd3cf31dc8386105d365cf6f78f2908725",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/104001/104001_CGM.csv",
+    "path": "research/raw/but/104001/104001_CGM.csv",
+    "bytes": 62973,
+    "sha256": "5482c6edf72fb003afbc8ad3e7661f871767c548cd8ff0bf44c587b9d34602da",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/104001/104001_meals.csv",
+    "path": "research/raw/but/104001/104001_meals.csv",
+    "bytes": 4737,
+    "sha256": "b89c79b6dcbb4f3c9eced339b286c06a33112bfa06cda5633c33b159c5201510",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/105001/105001_CGM.csv",
+    "path": "research/raw/but/105001/105001_CGM.csv",
+    "bytes": 74000,
+    "sha256": "0029941c6e401f9ad913d4eb54916d4ace1c0ba0af5dc1d3e2151ca55b20ce1c",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/105001/105001_meals.csv",
+    "path": "research/raw/but/105001/105001_meals.csv",
+    "bytes": 5925,
+    "sha256": "55e26b69b5b6e63c52391e6f82b060c36aa81dfe8e5c4a50bf3774d6d8e06af1",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/106001/106001_CGM.csv",
+    "path": "research/raw/but/106001/106001_CGM.csv",
+    "bytes": 59998,
+    "sha256": "3af81f5036fe5b61cf247f0e4d336843911468e2495f5135585a29674c850fb9",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/106001/106001_meals.csv",
+    "path": "research/raw/but/106001/106001_meals.csv",
+    "bytes": 4237,
+    "sha256": "193c262c636c0e65c4e50f45886eefc9430ff8e1ac8906a2ffa72f864dfff7c7",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/107001/107001_CGM.csv",
+    "path": "research/raw/but/107001/107001_CGM.csv",
+    "bytes": 71098,
+    "sha256": "1e421c166ec4fd80c5eb6291e5108508ef075c14a72b6457a22db8febd888211",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/107001/107001_meals.csv",
+    "path": "research/raw/but/107001/107001_meals.csv",
+    "bytes": 6873,
+    "sha256": "e6bd5196c7fb5c8a198638821186fddcd3e9eb1cfaae9dcb92dce5d7ae19f76e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/108001/108001_CGM.csv",
+    "path": "research/raw/but/108001/108001_CGM.csv",
+    "bytes": 75455,
+    "sha256": "d02aebf4acbbaf0e2910be47b7902fcdc7f461d59ff6bc6dfbd4edae19ed58bb",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/108001/108001_meals.csv",
+    "path": "research/raw/but/108001/108001_meals.csv",
+    "bytes": 7539,
+    "sha256": "f7c8e2a965a922809d91aa22f4599d089120b67335dd3a03391bfb84720bf6ee",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/109001/109001_CGM.csv",
+    "path": "research/raw/but/109001/109001_CGM.csv",
+    "bytes": 74303,
+    "sha256": "884b7306a9145eb7b74e5fbacc6bc8e40fa4402c90f3aafb014a79ead47853cc",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/109001/109001_meals.csv",
+    "path": "research/raw/but/109001/109001_meals.csv",
+    "bytes": 5949,
+    "sha256": "b30a37b9a6377749f5886dbd4477a1d3c6dddd7ccd0d3a9dbd85f03a01916fd8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/110001/110001_CGM.csv",
+    "path": "research/raw/but/110001/110001_CGM.csv",
+    "bytes": 46953,
+    "sha256": "e91e3836caab2ffcae0e92a76c2d646adee9e889a5312fa38e154f5955bdf489",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/110001/110001_meals.csv",
+    "path": "research/raw/but/110001/110001_meals.csv",
+    "bytes": 4159,
+    "sha256": "a658bf294195fbc9b41d7e8e4b9beb72ffdbf97d5cde19344beb2ad3586446aa",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/111001/111001_CGM.csv",
+    "path": "research/raw/but/111001/111001_CGM.csv",
+    "bytes": 70451,
+    "sha256": "b9a31920ac0c89a71f16c3e594318d131e585b93f9977f65a8fba94b7d9dd551",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/111001/111001_meals.csv",
+    "path": "research/raw/but/111001/111001_meals.csv",
+    "bytes": 5722,
+    "sha256": "cd3ce9aade748d6f7dfaca7e4e1c179541ef09ecf460edc9d5e4505bbc1a1997",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/112001/112001_CGM.csv",
+    "path": "research/raw/but/112001/112001_CGM.csv",
+    "bytes": 74950,
+    "sha256": "409702a15c65979bf5db280d7168f2a1ffb574093a437a5f0de942c802aaa986",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/112001/112001_meals.csv",
+    "path": "research/raw/but/112001/112001_meals.csv",
+    "bytes": 6789,
+    "sha256": "c48b5bc61dd7e429417231375be540d05c63f2e0b67cd89f72d0aca8b6f404e5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/113001/113001_CGM.csv",
+    "path": "research/raw/but/113001/113001_CGM.csv",
+    "bytes": 74959,
+    "sha256": "bcc87a15ef41dc61d79058ac315593001c1c3b6b5c7f88ef4ec736962bbd7d00",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/113001/113001_meals.csv",
+    "path": "research/raw/but/113001/113001_meals.csv",
+    "bytes": 6805,
+    "sha256": "4930f8ae1910da581d610b2e1c13d2f3f717bca272cb2df626f2ca69bd501c19",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/114001/114001_CGM.csv",
+    "path": "research/raw/but/114001/114001_CGM.csv",
+    "bytes": 70573,
+    "sha256": "92c9e4b9f53edbf4ce85e5a9a275748a1d01dc9b33e3e683e780a3a380af8f28",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/114001/114001_meals.csv",
+    "path": "research/raw/but/114001/114001_meals.csv",
+    "bytes": 7263,
+    "sha256": "7b3c58f5ad0bbfa7b7fbbbb550a3172c163c092801a7501f6abfdacb56000fb7",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/115001/115001_CGM.csv",
+    "path": "research/raw/but/115001/115001_CGM.csv",
+    "bytes": 72229,
+    "sha256": "8f86aab3782462d8cae5a601f82f099ee1992dbc53a87646505b6b97b63075b8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/115001/115001_meals.csv",
+    "path": "research/raw/but/115001/115001_meals.csv",
+    "bytes": 10252,
+    "sha256": "b293b07ffdb4115cec8b7ff73f925b5b5029a07305df93e9ff742028ff953788",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/116001/116001_CGM.csv",
+    "path": "research/raw/but/116001/116001_CGM.csv",
+    "bytes": 75487,
+    "sha256": "5a760c1532c64d25dc2ec095d80ed7f4dc7934fd55ea5649771d4517590af8c0",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/116001/116001_meals.csv",
+    "path": "research/raw/but/116001/116001_meals.csv",
+    "bytes": 6853,
+    "sha256": "7cc16938a60336250e1183308ba455f555dec268ae3db4bf6144bc3fb13bb808",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/117001/117001_CGM.csv",
+    "path": "research/raw/but/117001/117001_CGM.csv",
+    "bytes": 72073,
+    "sha256": "fbf2bcffe38c523c005686e081d920b11571fbcceeb295d7cc9b6ce1f7c98454",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/117001/117001_meals.csv",
+    "path": "research/raw/but/117001/117001_meals.csv",
+    "bytes": 6313,
+    "sha256": "2055a7161fedad764d907636e19fd990fa7be74817417c5192210f764a967d01",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/118001/118001_CGM.csv",
+    "path": "research/raw/but/118001/118001_CGM.csv",
+    "bytes": 72704,
+    "sha256": "675bbf9effed22ae556a24404b9ee0a87bd4cbf0c00aadade5d5bcc023a8d0fb",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/118001/118001_meals.csv",
+    "path": "research/raw/but/118001/118001_meals.csv",
+    "bytes": 6980,
+    "sha256": "9911a62989dbe583b4a8bb88e99bcd6a4ca6fb44e83e910a27aafb2cbd633d47",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/119001/119001_CGM.csv",
+    "path": "research/raw/but/119001/119001_CGM.csv",
+    "bytes": 75123,
+    "sha256": "2e0e47a9759c18db80d1c1ac527686227735e4aeb8199f6c851854051fc630de",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/119001/119001_meals.csv",
+    "path": "research/raw/but/119001/119001_meals.csv",
+    "bytes": 6558,
+    "sha256": "490ac45696abd0fd5bfd61930d110c5615bfd4437b101c1e1db43d9f17120737",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/120001/120001_CGM.csv",
+    "path": "research/raw/but/120001/120001_CGM.csv",
+    "bytes": 70684,
+    "sha256": "08083614f03208187cc242f8c58c6959ecea89f2b0c9454615114d1290a7b450",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/120001/120001_meals.csv",
+    "path": "research/raw/but/120001/120001_meals.csv",
+    "bytes": 4713,
+    "sha256": "bd01d4ca130eba1275b5a9f7ed0f039e2f50be732c24e6349062357da66333a1",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/121001/121001_CGM.csv",
+    "path": "research/raw/but/121001/121001_CGM.csv",
+    "bytes": 74655,
+    "sha256": "c7775e299232c04c985464d73dc504f5080db2e3ad739b05a3f6b1457976e1ad",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/121001/121001_meals.csv",
+    "path": "research/raw/but/121001/121001_meals.csv",
+    "bytes": 5781,
+    "sha256": "fc41c3b648dfc1476868f3548d60a2ddeade6384b78b01e42bef95e329bac384",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/122001/122001_CGM.csv",
+    "path": "research/raw/but/122001/122001_CGM.csv",
+    "bytes": 71953,
+    "sha256": "f11e74061cd30460b0567d9f370368ab20627c27eb781c0cf159b0a53c6aa645",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/122001/122001_meals.csv",
+    "path": "research/raw/but/122001/122001_meals.csv",
+    "bytes": 6710,
+    "sha256": "e6789c2cb0d3eca66c0c2d12af3a86bcbc5967a806904cc94af361e01cb3b63b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/123001/123001_CGM.csv",
+    "path": "research/raw/but/123001/123001_CGM.csv",
+    "bytes": 71782,
+    "sha256": "e7ad379983452852316495aa0dd86dee93cb510b43d13adf400119b125023dd1",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/123001/123001_meals.csv",
+    "path": "research/raw/but/123001/123001_meals.csv",
+    "bytes": 8688,
+    "sha256": "15449aacbfce9bb3e26525d265d0c459f3ec3dc4362bfec3b9cace43e45833f1",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/124001/124001_CGM.csv",
+    "path": "research/raw/but/124001/124001_CGM.csv",
+    "bytes": 71556,
+    "sha256": "74d27fe977c19512645b38021a7ac0ed52a487f224252c617eb61e15d3565dbc",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/124001/124001_meals.csv",
+    "path": "research/raw/but/124001/124001_meals.csv",
+    "bytes": 5769,
+    "sha256": "90a7c6841079cb108692a732e5c2d06c903529baf8606893db5ffe835c46b9ff",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/125001/125001_CGM.csv",
+    "path": "research/raw/but/125001/125001_CGM.csv",
+    "bytes": 71353,
+    "sha256": "4830328ac67f4e2d2c3b9cd90c68bf39104c15fff431b07e56c486206d01dd1a",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/125001/125001_meals.csv",
+    "path": "research/raw/but/125001/125001_meals.csv",
+    "bytes": 5308,
+    "sha256": "e7bb1ab582549aeaebf1bde05129f22e5f60256a28a21026fae746091a9e2b47",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/126001/126001_CGM.csv",
+    "path": "research/raw/but/126001/126001_CGM.csv",
+    "bytes": 72724,
+    "sha256": "8a089ff52effdcdd3a96965ca6ef323f852ddfc8df7ee5e3a7b6f5b86f856a26",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/126001/126001_meals.csv",
+    "path": "research/raw/but/126001/126001_meals.csv",
+    "bytes": 6371,
+    "sha256": "4899d20d2318e920885824356f98b72d0444b1ce085d5f763d93fc305a51ba00",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/127001/127001_CGM.csv",
+    "path": "research/raw/but/127001/127001_CGM.csv",
+    "bytes": 73779,
+    "sha256": "d285c63cf7faaf1be19167611c79c6b06d4b893d2e507690fcfd6231eb06ef00",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/127001/127001_meals.csv",
+    "path": "research/raw/but/127001/127001_meals.csv",
+    "bytes": 10201,
+    "sha256": "057c841de6b06a58729f4ecd7ead82c459e140fe6771fb2f54627ce0cc1074b0",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/128001/128001_CGM.csv",
+    "path": "research/raw/but/128001/128001_CGM.csv",
+    "bytes": 69858,
+    "sha256": "5ee462441d3311668ca6d2e01b0065503306e35b1804309bd23a68087cd707f9",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/128001/128001_meals.csv",
+    "path": "research/raw/but/128001/128001_meals.csv",
+    "bytes": 6424,
+    "sha256": "291a6545c84ab0e75da2ec7d1fe533448c39b3a6a5b7b4c03b9a7282c50544d6",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/129001/129001_CGM.csv",
+    "path": "research/raw/but/129001/129001_CGM.csv",
+    "bytes": 69055,
+    "sha256": "4b131e01d94accd352af30199947d801242edad343e34579fcc3a1d62810067f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/129001/129001_meals.csv",
+    "path": "research/raw/but/129001/129001_meals.csv",
+    "bytes": 11571,
+    "sha256": "8bcd0d438696796492f8b4a5f92f47f1ddd16fc071fd1c342989d0272daa5421",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/130001/130001_CGM.csv",
+    "path": "research/raw/but/130001/130001_CGM.csv",
+    "bytes": 71544,
+    "sha256": "eab406fdf4520a41c41981f1876472f4531c8553bf0877776de16e882061324f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/130001/130001_meals.csv",
+    "path": "research/raw/but/130001/130001_meals.csv",
+    "bytes": 5531,
+    "sha256": "286d196b2dcf8ceda6c7666b408a159958f724f99c08e6e4e1527edb8cf28a07",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/131001/131001_CGM.csv",
+    "path": "research/raw/but/131001/131001_CGM.csv",
+    "bytes": 75453,
+    "sha256": "b106e3ba81b2f18c9e2bea77b05a46306377480960de14efd4a1d8f4c5446bdf",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/131001/131001_meals.csv",
+    "path": "research/raw/but/131001/131001_meals.csv",
+    "bytes": 5788,
+    "sha256": "6583b1d27d246b920b1e14f2ed9bd2fad1dfd35bd8dca809e5ec8ffba029d955",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/132001/132001_CGM.csv",
+    "path": "research/raw/but/132001/132001_CGM.csv",
+    "bytes": 70494,
+    "sha256": "aa358655e70efdd7a0bcc383d9a62868fe5f7c73edd2f9d409e629a4a6b9d443",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/132001/132001_meals.csv",
+    "path": "research/raw/but/132001/132001_meals.csv",
+    "bytes": 9252,
+    "sha256": "7e4007ecdcfa7e9806be4bf84e6a6a82e54d1290a6add328eef81dbc188fd4fa",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/133001/133001_CGM.csv",
+    "path": "research/raw/but/133001/133001_CGM.csv",
+    "bytes": 69564,
+    "sha256": "88328508167f8968a394b7a2ec19991f32df9db6a99a3d8ab2d49c132d422a3b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/133001/133001_meals.csv",
+    "path": "research/raw/but/133001/133001_meals.csv",
+    "bytes": 3335,
+    "sha256": "2b790771190c8fb4b34018e8f0256d15b77e0737d2a8a013245757baa0ca6919",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/134001/134001_CGM.csv",
+    "path": "research/raw/but/134001/134001_CGM.csv",
+    "bytes": 41135,
+    "sha256": "ef90e5207e2d2fc3d78f3ba0c7b3a5641123e2b784b9b409d1ae37a0a47308bd",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/134001/134001_meals.csv",
+    "path": "research/raw/but/134001/134001_meals.csv",
+    "bytes": 3804,
+    "sha256": "c02ad35e7cb18583e596e357003390855416b2a5a322ff2a0b57bd0a780505f0",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/135001/135001_CGM.csv",
+    "path": "research/raw/but/135001/135001_CGM.csv",
+    "bytes": 70765,
+    "sha256": "af720b667bca6ba058fdc189988e212bc5b9d50bc6b5cbfc7e4856b48a03a268",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/135001/135001_meals.csv",
+    "path": "research/raw/but/135001/135001_meals.csv",
+    "bytes": 3937,
+    "sha256": "1017daf4fa55caeb44691d4a77362efe54e69f314634e7f351a866614c93b3c8",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/136001/136001_CGM.csv",
+    "path": "research/raw/but/136001/136001_CGM.csv",
+    "bytes": 71876,
+    "sha256": "917c49ddb6580e82aa5b6adf8afca0be617b92174ef87df4de9cbfc114b8999b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/136001/136001_meals.csv",
+    "path": "research/raw/but/136001/136001_meals.csv",
+    "bytes": 6390,
+    "sha256": "7935adf565ccdad101141b2b768abc9279d1d0de244c63ea5dc7bfa0e96b7053",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/137001/137001_CGM.csv",
+    "path": "research/raw/but/137001/137001_CGM.csv",
+    "bytes": 75038,
+    "sha256": "77ae36f12b6adbdbcb05a2af3cd81498ce8bee371f230bbdb0439c0c4e389858",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/137001/137001_meals.csv",
+    "path": "research/raw/but/137001/137001_meals.csv",
+    "bytes": 7278,
+    "sha256": "c05a8f3e88443a2d4ac90eaf569ccfd20120806372d5236e7fccb4b4f7b579eb",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/138001/138001_CGM.csv",
+    "path": "research/raw/but/138001/138001_CGM.csv",
+    "bytes": 73081,
+    "sha256": "9c037fc685e60caeb2a4caabb0430014fafc826b34080f603884d20dd06c73ce",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/138001/138001_meals.csv",
+    "path": "research/raw/but/138001/138001_meals.csv",
+    "bytes": 4641,
+    "sha256": "f384371428f4216dfac16d8aae5a7d167bdc5e8eb9ba194c7057adab05fcc6b3",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/139001/139001_CGM.csv",
+    "path": "research/raw/but/139001/139001_CGM.csv",
+    "bytes": 75610,
+    "sha256": "a960fdcb2b91d9b578681af56a5d061d198005629c4229569c9ee19d8649b144",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/139001/139001_meals.csv",
+    "path": "research/raw/but/139001/139001_meals.csv",
+    "bytes": 8046,
+    "sha256": "c3efbaf562a08b5fd884a04f992b2c9d1dce06feec2d44b72d9e154785d6c167",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/140001/140001_CGM.csv",
+    "path": "research/raw/but/140001/140001_CGM.csv",
+    "bytes": 69909,
+    "sha256": "c25e9cb63c7abd743ee02a55a2ae726a93c4cd5b6cb9e387f06da538a225ce90",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/140001/140001_meals.csv",
+    "path": "research/raw/but/140001/140001_meals.csv",
+    "bytes": 6402,
+    "sha256": "987a637bb8d3dbc1db8cbb47475118b0ab75d81a9da41c55e784fc244b021896",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/141001/141001_CGM.csv",
+    "path": "research/raw/but/141001/141001_CGM.csv",
+    "bytes": 75448,
+    "sha256": "4f42f989e3a22d7ab9cc6329f7061ddf5fd029e9a3471d5b93c47148ba7ae1b3",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/141001/141001_meals.csv",
+    "path": "research/raw/but/141001/141001_meals.csv",
+    "bytes": 4825,
+    "sha256": "e44f8df14d789a89f3d43b27d7819ec9a51c07335a0861e0ea6d899b634fa5d0",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/142001/142001_CGM.csv",
+    "path": "research/raw/but/142001/142001_CGM.csv",
+    "bytes": 83733,
+    "sha256": "f4587876cb75407c33976684ab391426c53aac06bfcee70a2b68935715965876",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/142001/142001_meals.csv",
+    "path": "research/raw/but/142001/142001_meals.csv",
+    "bytes": 8704,
+    "sha256": "8e13d40fa81235326c38b92200cce063e2b79cd316a20ccfe7aa819f8e0eedb9",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/143001/143001_CGM.csv",
+    "path": "research/raw/but/143001/143001_CGM.csv",
+    "bytes": 70317,
+    "sha256": "8154575a52c08f61caf028c035c8ada9cdeabb4f9ef420f1d330de142c4c748e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/143001/143001_meals.csv",
+    "path": "research/raw/but/143001/143001_meals.csv",
+    "bytes": 4476,
+    "sha256": "83d0e4c1e87885235fa3c143604b4f3b2db1a42218a1c969cd10799643826540",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/144001/144001_CGM.csv",
+    "path": "research/raw/but/144001/144001_CGM.csv",
+    "bytes": 66977,
+    "sha256": "1a4fe6b48007b0085a2b8ff936a29d5dd456f6d7ebdcf9201d88104dfeb5097f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/144001/144001_meals.csv",
+    "path": "research/raw/but/144001/144001_meals.csv",
+    "bytes": 4876,
+    "sha256": "ee6bb339d54d572d24de2f369ccb6b3383056cb90cc89a010beaa2f0764fb8f5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/145001/145001_CGM.csv",
+    "path": "research/raw/but/145001/145001_CGM.csv",
+    "bytes": 75198,
+    "sha256": "3d205cc55ea8614f0693bda2474090733b05047fffd9541252a0ccfacfbb15d2",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/145001/145001_meals.csv",
+    "path": "research/raw/but/145001/145001_meals.csv",
+    "bytes": 8534,
+    "sha256": "a19c2ac664a01f86380b40525bd01f960f3da6b5caac61546ac0f386aa281dce",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/146001/146001_CGM.csv",
+    "path": "research/raw/but/146001/146001_CGM.csv",
+    "bytes": 70398,
+    "sha256": "2e64df23b4c07065632b661a7bceb784ac613880356ffd4b6d95ce8cfa323237",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/146001/146001_meals.csv",
+    "path": "research/raw/but/146001/146001_meals.csv",
+    "bytes": 9349,
+    "sha256": "6d7d8ffdf8a19398d25e1fc2f8388bb8592c26b8b315b375745e7fbfd0440e99",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/147001/147001_CGM.csv",
+    "path": "research/raw/but/147001/147001_CGM.csv",
+    "bytes": 58329,
+    "sha256": "a97b0b7e41d6c07a38a16ce5250d34f33d1da8cfe25d90fff3269843554124f3",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/147001/147001_meals.csv",
+    "path": "research/raw/but/147001/147001_meals.csv",
+    "bytes": 5218,
+    "sha256": "555fd460b8d2fb1628d4d68d59738e2ea70320ac062f0b12242045fccb797d37",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/148001/148001_CGM.csv",
+    "path": "research/raw/but/148001/148001_CGM.csv",
+    "bytes": 75025,
+    "sha256": "1fcb689427fdd5481a8a2fa1893f4d6685e84e70b81c894a2b4bc393b6e16ca4",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/148001/148001_meals.csv",
+    "path": "research/raw/but/148001/148001_meals.csv",
+    "bytes": 6794,
+    "sha256": "4b5b9259366ef368a7ad948cda053e534c01439a79ed42919a86c2abd99d6fa4",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/149001/149001_CGM.csv",
+    "path": "research/raw/but/149001/149001_CGM.csv",
+    "bytes": 95437,
+    "sha256": "306398e5a865fac50173dcaac3744759a9d7dcbf56f1ba89d9d9697c29f01ff2",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/149001/149001_meals.csv",
+    "path": "research/raw/but/149001/149001_meals.csv",
+    "bytes": 10488,
+    "sha256": "bf3df2f097c0f3c5769b013b25929b4eb8161d0c75e845d37263777cdec621da",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/150001/150001_meals.csv",
+    "path": "research/raw/but/150001/150001_meals.csv",
+    "bytes": 5757,
+    "sha256": "f54859ac072a21d9bbf82995d6f3ac06acfae9a7cec9643b2e6ccaefd98865ff",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/151001/151001_CGM.csv",
+    "path": "research/raw/but/151001/151001_CGM.csv",
+    "bytes": 31000,
+    "sha256": "a7fa90d3ca03ea45185ee93912235b489a6db7849c73a059fe70836c7a86c2c1",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/151001/151001_meals.csv",
+    "path": "research/raw/but/151001/151001_meals.csv",
+    "bytes": 3359,
+    "sha256": "fd37101e678dbd4e050c9b95836b4eccfb0691b4ea4cc719be776bc1fe91478d",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/152001/152001_CGM.csv",
+    "path": "research/raw/but/152001/152001_CGM.csv",
+    "bytes": 69186,
+    "sha256": "ffab5fc8d41ad5c5d283895a90f330455a4cbe9e27a5b49b5848dbf9e58385c9",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/152001/152001_meals.csv",
+    "path": "research/raw/but/152001/152001_meals.csv",
+    "bytes": 7022,
+    "sha256": "2c89b4c2e778663963cfcbb5f47252f040a0e7254d7f3f4df1e61240e70d6fb5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/153001/153001_CGM.csv",
+    "path": "research/raw/but/153001/153001_CGM.csv",
+    "bytes": 74324,
+    "sha256": "500891645d2272bb39b1bbdd6f1e2ecd1c755690d7704ced62e9cb3c43a25d5d",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/153001/153001_meals.csv",
+    "path": "research/raw/but/153001/153001_meals.csv",
+    "bytes": 7420,
+    "sha256": "d508751d3e2914a681edb25bdc18d1823d14837de4f67a1f6712fdb2b6685f16",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/154001/154001_CGM.csv",
+    "path": "research/raw/but/154001/154001_CGM.csv",
+    "bytes": 59048,
+    "sha256": "27cfcaba57fe7fface487ee53d94732d2e9239d8b41fbd23151da8a492328a6b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/154001/154001_meals.csv",
+    "path": "research/raw/but/154001/154001_meals.csv",
+    "bytes": 4949,
+    "sha256": "84bad51c39354654aaee0a9136c56574c46e9290158d64a3f6f27abe21e05e5d",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/154002/154002_CGM.csv",
+    "path": "research/raw/but/154002/154002_CGM.csv",
+    "bytes": 69882,
+    "sha256": "b1801c370b93b7d3a5edefca44156ec886cf61f78b146d4078a1187286854300",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/154002/154002_meals.csv",
+    "path": "research/raw/but/154002/154002_meals.csv",
+    "bytes": 2860,
+    "sha256": "b975084289ef6fea5f6ddb7323b056d6aae454cac2ab44e307c2305dc34d1065",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/154003/154003_CGM.csv",
+    "path": "research/raw/but/154003/154003_CGM.csv",
+    "bytes": 57804,
+    "sha256": "197353039bfd10886bff841b24d9e60608fd92322d50aa76f22506d01716b425",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/154003/154003_meals.csv",
+    "path": "research/raw/but/154003/154003_meals.csv",
+    "bytes": 4782,
+    "sha256": "e19824d0bf6bc2c79cce14d4c56ad6c3609ee8877ff84720881a50eb6ccb65ca",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/154004/154004_CGM.csv",
+    "path": "research/raw/but/154004/154004_CGM.csv",
+    "bytes": 68399,
+    "sha256": "c215e2b962b159466044bd27be126cfe80dade0956c0a31ef5dfd09dd44568be",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/154004/154004_meals.csv",
+    "path": "research/raw/but/154004/154004_meals.csv",
+    "bytes": 6048,
+    "sha256": "310ce7eb49585b275cbf3a868b26372fca71562fe47157ef4f8dc4b86e0a8856",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/155001/155001_CGM.csv",
+    "path": "research/raw/but/155001/155001_CGM.csv",
+    "bytes": 71823,
+    "sha256": "e4ba000a4d89c039c9c0ca67cbd2e1e71e21f459bcf6abfb0713b7470d3203e0",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/155001/155001_meals.csv",
+    "path": "research/raw/but/155001/155001_meals.csv",
+    "bytes": 7183,
+    "sha256": "7530f96f98bd812d29f58dcad0cfe2737faf55de7028fd6b16de02995c0709d9",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/155002/155002_CGM.csv",
+    "path": "research/raw/but/155002/155002_CGM.csv",
+    "bytes": 72239,
+    "sha256": "3fae675cc73f9c1541123331b8467c7022dd4cd2892257960272d7ca6f5b83a7",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/155002/155002_meals.csv",
+    "path": "research/raw/but/155002/155002_meals.csv",
+    "bytes": 6718,
+    "sha256": "2289f1a2fa3ffbdf374fae62f9296ecce319c1c40b81e6044de9e77296333b9c",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/155003/155003_CGM.csv",
+    "path": "research/raw/but/155003/155003_CGM.csv",
+    "bytes": 66338,
+    "sha256": "000228ee37ae1a6aa1e45adb2559f0f3c7a5a04b0486564e916ca02f6ac28daa",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/155003/155003_meals.csv",
+    "path": "research/raw/but/155003/155003_meals.csv",
+    "bytes": 6596,
+    "sha256": "e79f1ccc7e4bd925764ffcdf6210ccf8b667f571e27250ff6fbdaadfe7015134",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/156001/156001_CGM.csv",
+    "path": "research/raw/but/156001/156001_CGM.csv",
+    "bytes": 67368,
+    "sha256": "f53ae759f99fd0e1bcbd930d75fae280cd52e4b136d665ee14ec9e1255e719be",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/156001/156001_meals.csv",
+    "path": "research/raw/but/156001/156001_meals.csv",
+    "bytes": 11011,
+    "sha256": "b6766a7c042c0810c07c4e7e4a36ae7c4aee24cf89e4314e8857995da3127610",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/157001/157001_CGM.csv",
+    "path": "research/raw/but/157001/157001_CGM.csv",
+    "bytes": 65706,
+    "sha256": "6a92655a8344f993fa88011bb0dc88df314bc74c7fdab20a8719c46b3acff0e1",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/157001/157001_meals.csv",
+    "path": "research/raw/but/157001/157001_meals.csv",
+    "bytes": 5112,
+    "sha256": "75b5c7e1ad438e4b2bcab13f436be7110472753792d097914df13812554634d5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/159001/159001_CGM.csv",
+    "path": "research/raw/but/159001/159001_CGM.csv",
+    "bytes": 71689,
+    "sha256": "0408a5bfcf22bfdbe56e264597bd189fcf99a18c654ee2ef467b447bc50cff40",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/159001/159001_meals.csv",
+    "path": "research/raw/but/159001/159001_meals.csv",
+    "bytes": 7080,
+    "sha256": "b226bf922d7f48043c9c4487138ec6a8874839ad6709844bcda86245eec0036a",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/160001/160001_CGM.csv",
+    "path": "research/raw/but/160001/160001_CGM.csv",
+    "bytes": 72906,
+    "sha256": "542bc3d02289fdecf4890d6347f854d44f3a050402497dafa58ab75fad4b1c11",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/but-cgm/1.0.0/160001/160001_meals.csv",
+    "path": "research/raw/but/160001/160001_meals.csv",
+    "bytes": 3842,
+    "sha256": "19fdae7906653ebb0825145bdc8bdaeb2add3d6bec218ce0bea10dcb166318a9",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/LICENSE.txt",
+    "path": "research/raw/duke/LICENSE.txt",
+    "bytes": 20402,
+    "sha256": "86c0ad300f6d380591298bc03652e30b81f65954bbf22435812bcfd46812ab06",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/SHA256SUMS.txt",
+    "path": "research/raw/duke/SHA256SUMS.txt",
+    "bytes": 10655,
+    "sha256": "d2cd60ae6dd68e2848b06e9e50dc1f17699881121de5a7d6bd35f69210cfc3eb",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/Demographics.csv",
+    "path": "research/raw/duke/Demographics.csv",
+    "bytes": 237,
+    "sha256": "995ece21fd29be689c67aee8fd22659dea6755a28c4f84e07c28605fef80b9ac",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/001/Dexcom_001.csv",
+    "path": "research/raw/duke/001/Dexcom_001.csv",
+    "bytes": 154574,
+    "sha256": "6333b21185f23834ab929e5d8bf9045bbed6268cdfd5030adab3c7d5ef689ef5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/001/Food_Log_001.csv",
+    "path": "research/raw/duke/001/Food_Log_001.csv",
+    "bytes": 6823,
+    "sha256": "f3811306821427602c43a1a99d1b215d8dd1a1bce9edc627b33360975b2bcace",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/002/Dexcom_002.csv",
+    "path": "research/raw/duke/002/Dexcom_002.csv",
+    "bytes": 130596,
+    "sha256": "16a0112fa293a1be19b6cd45743faad5ec978eb36fd277781b1cbd6b8d0bf358",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/002/Food_Log_002.csv",
+    "path": "research/raw/duke/002/Food_Log_002.csv",
+    "bytes": 7918,
+    "sha256": "673252f1a77a316256deb34dd6d2d0f9c54456478b01c6c40a88454450e0574f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/003/Dexcom_003.csv",
+    "path": "research/raw/duke/003/Dexcom_003.csv",
+    "bytes": 138945,
+    "sha256": "d0cb046839157b4a1823505b99823c2f2535d1c1a080b8aad3a05883800bcf37",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/003/Food_Log_003.csv",
+    "path": "research/raw/duke/003/Food_Log_003.csv",
+    "bytes": 6028,
+    "sha256": "d89418cf006171b7761fa101a560a24dfb59f9937229178ea562a85f563dd4a5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/004/Dexcom_004.csv",
+    "path": "research/raw/duke/004/Dexcom_004.csv",
+    "bytes": 132982,
+    "sha256": "c0dc4ee5f8b3501a18d91ee6b117a518cf9bd1332f49a4281bd69e5ac841e927",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/004/Food_Log_004.csv",
+    "path": "research/raw/duke/004/Food_Log_004.csv",
+    "bytes": 5517,
+    "sha256": "0a8d3dd6041b4dbe171ccaab769a4e3a20d25fa7ab6d7235c59b71ad1f9be2b3",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/005/Dexcom_005.csv",
+    "path": "research/raw/duke/005/Dexcom_005.csv",
+    "bytes": 156847,
+    "sha256": "ae6762720b52b3a179d1a8d308e8568fea4a832b199111ca3a2b57bad4da109a",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/005/Food_Log_005.csv",
+    "path": "research/raw/duke/005/Food_Log_005.csv",
+    "bytes": 9774,
+    "sha256": "d41a3beb0cc6639181fd15222dc1c7797d3660aa4b4566391c5aa4acad71e20a",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/006/Dexcom_006.csv",
+    "path": "research/raw/duke/006/Dexcom_006.csv",
+    "bytes": 172562,
+    "sha256": "be7742cfa6755e6a200056497bae930c8a0b52f467184d1ce14ecbc4b66dd806",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/006/Food_Log_006.csv",
+    "path": "research/raw/duke/006/Food_Log_006.csv",
+    "bytes": 7040,
+    "sha256": "cd08fbda74c5148321a30fc502c390ecb527596532fe5570aa9ce2a66abddf49",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/007/Dexcom_007.csv",
+    "path": "research/raw/duke/007/Dexcom_007.csv",
+    "bytes": 134440,
+    "sha256": "c8488406134a6eefcb944058e8fb256e0d4db669920f129708e039250f7caf6b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/007/Food_Log_007.csv",
+    "path": "research/raw/duke/007/Food_Log_007.csv",
+    "bytes": 14304,
+    "sha256": "87788bc0f57c4846c79fe5cf4ae3de7e7709ce77fbf52148740d4cf9afb8a06b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/008/Dexcom_008.csv",
+    "path": "research/raw/duke/008/Dexcom_008.csv",
+    "bytes": 154141,
+    "sha256": "d188eec4a740f5f5cfdccfeceeaadb78da983f83cede2872dc3de5a6b1e05104",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/008/Food_Log_008.csv",
+    "path": "research/raw/duke/008/Food_Log_008.csv",
+    "bytes": 9707,
+    "sha256": "19c0216229882277552da020dd17d34304887dd584a4dcd78169a0b160c4f0e9",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/009/Dexcom_009.csv",
+    "path": "research/raw/duke/009/Dexcom_009.csv",
+    "bytes": 139795,
+    "sha256": "2609121bf35dce40477fe710ef9bc5a656276ed4624b44e821dca51d08e0487e",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/009/Food_Log_009.csv",
+    "path": "research/raw/duke/009/Food_Log_009.csv",
+    "bytes": 12092,
+    "sha256": "c29d915f4766c8671bdda5b67fcfeaf6d2c35cdb6090db53c48dedbf118083c7",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/010/Dexcom_010.csv",
+    "path": "research/raw/duke/010/Dexcom_010.csv",
+    "bytes": 129618,
+    "sha256": "7b0d819632b9d8def7b22a10fb03829d7bb2648eaed464b6884697e7b1cdfc87",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/010/Food_Log_010.csv",
+    "path": "research/raw/duke/010/Food_Log_010.csv",
+    "bytes": 20776,
+    "sha256": "94550e0dc01da18a456a1e20be3849cd028cc4dac175dd54ac1cc7713c551293",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/011/Dexcom_011.csv",
+    "path": "research/raw/duke/011/Dexcom_011.csv",
+    "bytes": 172103,
+    "sha256": "6cb15f7def679c0a526f32939fd07bef9458059938c2c169b0a5587e450f71c5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/011/Food_Log_011.csv",
+    "path": "research/raw/duke/011/Food_Log_011.csv",
+    "bytes": 11247,
+    "sha256": "317ec2b43ee49caa577ecc1bfcc2020d5ea9a8064db32e8b18bee051f04e8740",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/012/Dexcom_012.csv",
+    "path": "research/raw/duke/012/Dexcom_012.csv",
+    "bytes": 133644,
+    "sha256": "00b9a16f43eaf62118c15b23e751b34c844e8a9da0416480dde4af1c65fafa8b",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/012/Food_Log_012.csv",
+    "path": "research/raw/duke/012/Food_Log_012.csv",
+    "bytes": 16114,
+    "sha256": "256fe18faad6859fd23c4fbd9757e49bc901aba7ca1cdad4d14fd752cc64b501",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/013/Dexcom_013.csv",
+    "path": "research/raw/duke/013/Dexcom_013.csv",
+    "bytes": 119879,
+    "sha256": "bed694aee354620e5d6c8e598dd81e37d5eca49b598d0d35e44dc45cff066ee9",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/013/Food_Log_013.csv",
+    "path": "research/raw/duke/013/Food_Log_013.csv",
+    "bytes": 9551,
+    "sha256": "1ece2576c0ff97888e786f5fde70f1f36b3303525eeb36d5e43d0a6800ad9491",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/014/Dexcom_014.csv",
+    "path": "research/raw/duke/014/Dexcom_014.csv",
+    "bytes": 137821,
+    "sha256": "92cc01a2322b6a9b98846e30ee1eb9493a7567be938696bc705293ac9fc90f90",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/014/Food_Log_014.csv",
+    "path": "research/raw/duke/014/Food_Log_014.csv",
+    "bytes": 9646,
+    "sha256": "04953f851dfa0adfd7f57a6afbacd3113d9026d6b43aeb89b0707f3afef99dc5",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/015/Dexcom_015.csv",
+    "path": "research/raw/duke/015/Dexcom_015.csv",
+    "bytes": 102853,
+    "sha256": "a7023af9bae77133292c4a6123ec35cb8a97f58fc8b8a44c89b0850095960456",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/015/Food_Log_015.csv",
+    "path": "research/raw/duke/015/Food_Log_015.csv",
+    "bytes": 7652,
+    "sha256": "36b28e31374f6817eb6c6148920f654b23fd322e61041a4a700a19b6840f0d7f",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/016/Dexcom_016.csv",
+    "path": "research/raw/duke/016/Dexcom_016.csv",
+    "bytes": 137315,
+    "sha256": "79e5861107b3fd010694268bcd564ea9af5f434d0eda3c890495ff2e504851dc",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://physionet.org/files/big-ideas-glycemic-wearable/1.1.3/016/Food_Log_016.csv",
+    "path": "research/raw/duke/016/Food_Log_016.csv",
+    "bytes": 4230,
+    "sha256": "1f197b2ee4a18b280d6b25422595a71772ae30be6841f6d69eae7bdb0a0af7c0",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://ndownloader.figshare.com/files/42966622",
+    "path": "research/raw/shanghai/diabetes_datasets.zip",
+    "bytes": 3738354,
+    "sha256": "59b5f5c4053a32bb6b7827844a0191597dc82228fe88ce332a189fdfc659c4cb",
+    "status": "downloaded"
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "repository": "mne-tools/mne-python",
+    "license": "BSD-3-Clause",
+    "license_url": "https://github.com/mne-tools/mne-python/blob/main/LICENSE.txt",
+    "git_blob_sha": "8e4a81bec1eb1d1c38bef305216fae3323a3ffbf",
+    "verified_date": "2026-12-01"
+  },
+  {
+    "repository": "mne-tools/mne-nirs",
+    "license": "BSD-3-Clause",
+    "license_url": "https://github.com/mne-tools/mne-nirs/blob/main/LICENSE",
+    "git_blob_sha": "96a755561fee9cc598bb7f9d2f18c07cbc536d27",
+    "verified_date": "2026-12-01"
+  },
+  {
+    "repository": "neuropsychology/NeuroKit",
+    "license": "MIT",
+    "license_url": "https://github.com/neuropsychology/NeuroKit/blob/master/LICENSE",
+    "git_blob_sha": "d95473208e8eb18fd06c42e4f77ece6a5a720cf5",
+    "verified_date": "2026-12-01"
+  },
+  {
+    "repository": "brainflow-dev/brainflow",
+    "license": "NOASSERTION",
+    "license_url": "https://github.com/brainflow-dev/brainflow/blob/master/LICENSE",
+    "git_blob_sha": "52629c6cc528628911afd5a77163a7bb20867d91",
+    "verified_date": "2026-12-01",
+    "review_note": "MIT core notice plus separately stated bundled-component terms; not incorporated. Check SimpleBLE commercial terms and all notices before hardware integration."
+  },
+  {
+    "source": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RXQ_RX_J.htm",
+    "sha256": "a496a0404e69d59c7932c5d68792935366788a912dcebeeffa7353b6f945b375",
+    "snippets": [
+      {
+        "term": "license",
+        "context": " Tutorial for further details on the use of sample weights and other analytic issues. References In accordance with the license agreement, NCHS publications, tabulations, and software applications should cite the Multum Lexicon as the source and basis for the coding and classification of the NHANES drug data. Codebook and Frequencies SEQN - Respondent sequence number Variable Name: SEQN SAS Label: Respondent sequence number"
+      },
+      {
+        "term": "Multum",
+        "context": "ken? Prescription Medication Database for Data Collection NCHS used Lexicon Plus&reg;, a proprietary database of Cerner Multum, Inc. to assist in data collection. Lexicon Plus&reg; is a comprehensive database of all prescription and some nonprescription drug products available in the U.S. drug market. For NHANES, the Lexicon Plus&reg; files were modified and uploaded to a laptop computer and incorporated into a search engi"
+      },
+      {
+        "term": "Multum",
+        "context": "missing for those persons. Drug Database for Data Release NCHS used Lexicon Plus&reg;, a proprietary database of Cerner Multum, Inc. to assist with data editing and release. The December 2018 Multum Lexicon drug database was used for creating the RXQ_RX_J data release file. For additional information, refer to the drug information (RXQ_DRUG) documentation. Creation of additional data release variables RXDDRUG: Generic drug"
+      },
+      {
+        "term": "Multum",
+        "context": "con Plus&reg;, a proprietary database of Cerner Multum, Inc. to assist with data editing and release. The December 2018 Multum Lexicon drug database was used for creating the RXQ_RX_J data release file. For additional information, refer to the drug information (RXQ_DRUG) documentation. Creation of additional data release variables RXDDRUG: Generic drug name All reported drug names were converted to standard generic drug na"
+      },
+      {
+        "term": "Multum",
+        "context": "product, but there was some information about the therapeutic class of the drug. These products have been released with Multum&rsquo;s therapeutic category name followed by &ldquo;- unspecified&rdquo; (e.g., anti-infective - unspecified; hormones/hormone modifiers - unspecified). The names of a limited number of reported drugs could not be identified by NCHS as a known prescription product. These entries were counted as pr"
+      }
+    ]
+  },
+  {
+    "source": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/GLU_J.htm",
+    "sha256": "cb8808a45e6b05ac9f2d31c799b501affec60ae3f2573d08da8315fe02f04ee2",
+    "snippets": [
+      {
+        "term": "equipment",
+        "context": "hanges to the lab site or lab method for this component in the NHANES 2017-2018 cycle. There were no changes to the lab equipment since 2015-2016.&nbsp;The Cobas C311 analyzer was used in 2017-2018 and 2015-2016. Refer to analytic note for changes to equipment in earlier survey cycles, which may impact analysis. Laboratory Method Files Plasma Fasting Glucose Laboratory Procedure Manual (August 2020) Laboratory Quality Assuran"
+      },
+      {
+        "term": "equipment",
+        "context": "ince 2015-2016.&nbsp;The Cobas C311 analyzer was used in 2017-2018 and 2015-2016. Refer to analytic note for changes to equipment in earlier survey cycles, which may impact analysis. Laboratory Method Files Plasma Fasting Glucose Laboratory Procedure Manual (August 2020) Laboratory Quality Assurance and Monitoring Plasma specimens are processed, stored, and shipped to the University of Missouri-Columbia, Columbia, MO for anal"
+      },
+      {
+        "term": "equipment",
+        "context": "oth the quality of the laboratory work and the quality control procedures. Each laboratory staff member is observed for equipment operation, specimen collection and preparation; testing procedures and constructive feedback are given to each staff member. Formal retraining sessions are conducted annually to ensure that required skill levels were maintained. Analytical Laboratories NHANES uses several methods to monitor the qua"
+      },
+      {
+        "term": "equipment",
+        "context": "BEL &nbsp; LLOD &nbsp;LBXGLU &nbsp;Fasting glucose &nbsp;2.0 &nbsp; Comparability with previous cycles&nbsp; There were equipment changes during the 2015-2016, 2007-2008, and 2005-2006 survey cycles. For analysis involving 2015-2016 data and data collected prior to 2007-2008 cycle, please refer to the documentation accompanying those data for additional information on any needed adjustments to the data prior to analysis. If 2"
+      },
+      {
+        "term": "methodology",
+        "context": " GLU_J Table of Contents Component Description Eligible Sample Description of Laboratory Methodology Laboratory Method Files Laboratory Quality Assurance and Monitoring Data Processing and Editing Analytic Notes References Codebook SEQN - Respondent sequence number WTSAF2YR - Fasting Subsample 2 Year MEC Weight LBXGLU - Fasting Glucose (mg/dL) LBDGLUSI - Fasting Glucose (mmol/L) National Health an"
+      },
+      {
+        "term": "methodology",
+        "context": "articipants aged 12 years and older, who were examined in the morning session, were eligible. Description of Laboratory Methodology Glucose In this enzymatic method glucose is converted to glucose-6-phosphate (G-6-P) by hexokinase in the presence of ATP, a phosphate donor. Glucose-6-phosphate dehydrogenase then converts the G-6-P to gluconate-6-P in the presence of NADP+. As the NADP+ is reduced to NADPH during this reaction, t"
+      },
+      {
+        "term": "C311",
+        "context": "his component in the NHANES 2017-2018 cycle. There were no changes to the lab equipment since 2015-2016.&nbsp;The Cobas C311 analyzer was used in 2017-2018 and 2015-2016. Refer to analytic note for changes to equipment in earlier survey cycles, which may impact analysis. Laboratory Method Files Plasma Fasting Glucose Laboratory Procedure Manual (August 2020) Laboratory Quality Assurance and Monitoring Plasma specimens ar"
+      },
+      {
+        "term": "C311",
+        "context": "pment changes. As mentioned in the 2015-2016 documentation, most of the 2015-2016 samples were measured using the Cobas C311, which is the same instrument used in 2017-2018. Some of the samples were collected using the Cobas C501. Results for these specimens have already been adjusted using the forward regression equation for comparability. Please see the 2015-2016 fasting plasma glucose documentation for more informatio"
+      }
+    ]
+  },
+  {
+    "source": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/INS_J.htm",
+    "sha256": "bd5c015ac373db0dc8974a1461f4cd37731a5df336e6d305c8a4220dd5f1edf7",
+    "snippets": [
+      {
+        "term": "equipment",
+        "context": "d Files section for a detailed description of the laboratory methods used. There were no changes to the lab method, lab equipment, or lab site for this component in the NHANES 2017-2018 cycle. Laboratory Method Files Insulin Laboratory Procedure Manual (August 2020) Laboratory Quality Assurance and Monitoring Serum specimens were processed, stored, and shipped to the University of Missouri-Columbia, Columbia, MO for analysis."
+      },
+      {
+        "term": "equipment",
+        "context": "to evaluate both the quality of the laboratory work and the QC procedures. Each laboratory staff member is observed for equipment operation, specimen collection and preparation; testing procedures and constructive feedback are given to each staff member. Formal retraining sessions are conducted annually to ensure that required skill levels were maintained. Analytical Laboratories NHANES uses several methods to monitor the qua"
+      },
+      {
+        "term": "methodology",
+        "context": " INS_J Table of Contents Component Description Eligible Sample Description of Laboratory Methodology Laboratory Method Files Laboratory Quality Assurance and Monitoring Data Processing and Editing Analytic Notes References Codebook SEQN - Respondent sequence number WTSAF2YR - Fasting Subsample 2 Year MEC Weight LBXIN - Insulin (uU/mL) LBDINSI - Insulin (pmol/L) LBDINLC - Insulin Comment Code Natio"
+      },
+      {
+        "term": "methodology",
+        "context": "articipants aged 12 years and older, who were examined in the morning session, were eligible. Description of Laboratory Methodology The AIA-PACK IRI is a two-site immunoenzymometric assay, which is performed on Tosoh AIA System analyzer. This assay is designed for the quantitative measurement of Insulin (IRI) in human serum. Insulin present in the test sample is bound with monoclonal antibody immobilized on a magnetic solid pha"
+      },
+      {
+        "term": "Tosoh",
+        "context": "e. Description of Laboratory Methodology The AIA-PACK IRI is a two-site immunoenzymometric assay, which is performed on Tosoh AIA System analyzer. This assay is designed for the quantitative measurement of Insulin (IRI) in human serum. Insulin present in the test sample is bound with monoclonal antibody immobilized on a magnetic solid phase and enzyme-labeled monoclonal antibody in the AIA-PACK. The magnetic beads are was"
+      }
+    ]
+  }
+]

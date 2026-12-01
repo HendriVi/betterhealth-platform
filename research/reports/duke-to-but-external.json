@@ -1,0 +1,48 @@
+{
+  "source": "Duke BIG IDEAs 1.1.3",
+  "external_cohort": "BUT CGM 1.0.0",
+  "n_meals": 1116,
+  "n_subjects": 58,
+  "quality": {
+    "excluded_windows": 3102,
+    "fiber": "unavailable; training-only imputer used",
+    "time_basis": "Source deidentified shifted local wall time on arbitrary UTC analysis axis"
+  },
+  "models": {
+    "carbohydrate": {
+      "mae": 62.37601980231523,
+      "rmse": 78.71529158220052,
+      "r2": 0.02567514602740628,
+      "pearson": 0.3163076625905619,
+      "spearman": 0.38001712087768924
+    },
+    "ridge": {
+      "mae": 56.28662727662098,
+      "rmse": 80.73131921690518,
+      "r2": -0.024872081188956674,
+      "pearson": 0.43244421708312947,
+      "spearman": 0.5025027078386679
+    },
+    "xgboost": {
+      "mae": 60.672193914639095,
+      "rmse": 83.91398369128461,
+      "r2": -0.10727180687577254,
+      "pearson": 0.29239347079319583,
+      "spearman": 0.3516761308586357
+    },
+    "catboost": {
+      "mae": 57.18622694886637,
+      "rmse": 79.85485024939277,
+      "r2": -0.002739592712144301,
+      "pearson": 0.31385373815645806,
+      "spearman": 0.3681360998763975
+    }
+  },
+  "clinical_use": false,
+  "limitations": [
+    "Independent observational cohort, not intervention validation",
+    "Dietary logging and absent fiber differ from training source",
+    "Population/time-shift/domain effects remain",
+    "No psychiatric effect or chronic metabolic prediction is validated"
+  ]
+}

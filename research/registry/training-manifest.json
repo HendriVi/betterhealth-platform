@@ -1,0 +1,100 @@
+{
+  "version": "phase2-v1",
+  "executed_date": "2026-12-01",
+  "clinical_release": false,
+  "raw_data_not_in_git": true,
+  "inputs": {
+    "but-meals.csv.gz": {
+      "bytes": 26744,
+      "sha256": "f58fb80c1f64d01d6d60713b70bbddc1467e2c91f340977c22a59a831fd7fc9a"
+    },
+    "duke-meals.csv.gz": {
+      "bytes": 8738,
+      "sha256": "8bfc5cc2a460028f30a84ccecca20501f1d406c0fbfecd11a8885c73ff70fb6e"
+    },
+    "empirical-synthetic.csv.gz": {
+      "bytes": 67134,
+      "sha256": "5df1ef9224e774a5dd95095e54dcac47d0902f63f459769ab367578ddd91404f"
+    },
+    "nhanes-2013.csv.gz": {
+      "bytes": 426439,
+      "sha256": "4acb9b327576cdda6b888418be66cce20b5a42599ddd3253dfddd7911275610a"
+    },
+    "nhanes-2015.csv.gz": {
+      "bytes": 431288,
+      "sha256": "65602ee1096e7ecc85fdf15c029eb29243b5a0ccccd1730a8d9fc85fb696f063"
+    }
+  },
+  "artifacts": {
+    "duke-carbohydrate.joblib": {
+      "bytes": 1647,
+      "sha256": "8f13a50f9e9bd5ff272e53f238d09eb5b51a9d0cbd9bf73978e79710b37b187f"
+    },
+    "duke-catboost.joblib": {
+      "bytes": 23877,
+      "sha256": "da0fafad99d08810d7417d2f15fa0a887f8bfaf0e8f923e880985bea378e976f"
+    },
+    "duke-hierarchical.nc": {
+      "bytes": 992189,
+      "sha256": "f3f5cf64fe17e25f3a1c4f219b82bf6e05c13e000f8347723c6f09ae722bd829"
+    },
+    "duke-ridge.joblib": {
+      "bytes": 1979,
+      "sha256": "28509076bb8b1f7a7d2a6119108e0fe032acbce529d79e747987f6d5ec752abd"
+    },
+    "duke-xgboost.joblib": {
+      "bytes": 83962,
+      "sha256": "7789749c7e085b58db4930807e0e215be825d70c2cd9d363637ca66ef0555bde"
+    },
+    "generator.json": {
+      "bytes": 10947,
+      "sha256": "b58d2fffc670d3b94cbf8604c6b0a008e5d94afff5c222ccdaa51a9ed2097888"
+    },
+    "nhanes-conventional.joblib": {
+      "bytes": 4962,
+      "sha256": "c626bae39dabf70efdbfe4f7126ee1f2f536ffa918c5f5285664947a38b4a92d"
+    },
+    "nhanes-hierarchical.nc": {
+      "bytes": 1046498,
+      "sha256": "fdc6dcfb6b48d0a663351996d31e712e68ab0d62c4921bd6656dfb446fd7631c"
+    },
+    "nhanes-phenotypes.joblib": {
+      "bytes": 7685,
+      "sha256": "791b64cae7ed87a909e35fb816ff8945663ebd526dc0ab60d4d6824c80d72974"
+    },
+    "nhanes-plus_metabolic.joblib": {
+      "bytes": 5896,
+      "sha256": "17553a983dd015d539c376305db42bbca7e29d258e7cf968d5af89e02432feae"
+    }
+  },
+  "reports": {
+    "cgm-cohort-summary.json": {
+      "bytes": 178783,
+      "sha256": "4b4a9f9ec2cec1823fe4358c16f4fabf85f63f9ab5613db4cabe4fae74f5ee29"
+    },
+    "duke-bayesian.json": {
+      "bytes": 1083,
+      "sha256": "10ea4eb30d5a691de6f45649e050038b23482934e283830e662927ae41567c7e"
+    },
+    "duke-meal-models.json": {
+      "bytes": 1506,
+      "sha256": "182ae17e929aafef4a90877f355fdb8038d0bd6ec336a81290e17e50315e4e64"
+    },
+    "duke-to-but-external.json": {
+      "bytes": 1442,
+      "sha256": "b76499c917339bcdaaa9601214d76558c238946693745ca025e13485034b9cf2"
+    },
+    "nhanes-baselines.json": {
+      "bytes": 4631,
+      "sha256": "e43085f60e60656206f1ea2459af4ef128705fccd98f23a33103327cc8b7729b"
+    },
+    "nhanes-bayesian.json": {
+      "bytes": 1418,
+      "sha256": "a51e456a230756e1aaf60c3206479d6b05517f384a65aee700fcc32dd7f5330a"
+    },
+    "synthetic-validation.json": {
+      "bytes": 1147,
+      "sha256": "3d2abed73aebbe69202580c5aac91ced2d80c07d66b074ef0ed8d2faeedf7f5e"
+    }
+  }
+}

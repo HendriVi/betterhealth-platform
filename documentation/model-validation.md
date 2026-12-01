@@ -1,0 +1,11 @@
+# Model validation and release
+
+No trained population model or clinically validated weights are bundled. Tests train only on synthetic arrays to establish executable behavior; synthetic metrics are not clinical performance.
+
+Implemented: prediction-time meal nutrient/portion/time features, premeal glucose/variability, prior sleep/activity and age/BMI hooks; sklearn imputation/scaling; carbohydrate/Ridge/XGBoost/CatBoost comparison; patient-grouped folds; nested 3×3 grouped hyperparameter validation; chronological individual calibration; disjoint split conformal intervals; MAE/RMSE/R²/Pearson/Spearman; subgroup minimum sizes; missingness/microbiome-column ablation; SHAP helper; MLflow logging helper; manifests/registry; trusted local inference and explicit abstention.
+
+Each dataset must document source/hash/license/allowed uses, consent and commercial permissions, inclusion rules, population, preprocessing, target convention, duplicate/family splits and held-out evaluation. Registry manifests additionally require feature version, age range, artifact hash and clinical approval evidence. Register only trusted offline artifacts under MODEL_ARTIFACT_ROOT. Joblib can execute code: never accept arbitrary uploaded models or untrusted writable paths.
+
+Experimental API inference requires assigned clinical access, compatible artifact, documented age range, rights metadata, integrity hash and calibrated interval. Synthetic artifacts only operate on synthetic patients. Clinical mode additionally requires global activation, approved registry status, named approver and a nonsynthetic manifest with review reference. Status flags are not validation evidence. No clinical promotion endpoint is offered; formal review must precede controlled registry promotion. Missing/out-of-population/corrupt/unconfirmed/failed model inputs abstain without estimates.
+
+Before clinical prediction: expanded medication/meal-history/anthropometric/lab/microbiome feature contracts; prospective external data; representative rights-cleared dataset; prespecified subgroup acceptance thresholds with adequate power; distribution-shift calibration; signed release promotion and rollback. Existing primitives do not constitute a scientific study or a validated reconstruction of proprietary work.

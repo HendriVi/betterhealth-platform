@@ -1,0 +1,20 @@
+{
+  "repository": "google/or-tools",
+  "branch": "main",
+  "license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "sha_url": "https://api.github.com/repos/google/or-tools/commits{/sha}",
+  "/license": {
+    "sha": "faa716304ebe60f0f22a999429635f2a959e51f9",
+    "url": "https://github.com/google/or-tools/blob/main/LICENSE"
+  },
+  "/readme": {
+    "sha": "37cab24c9ab957d9f417f7a966b3cbcebe7de56a",
+    "url": "https://github.com/google/or-tools/blob/main/README.md"
+  }
+}

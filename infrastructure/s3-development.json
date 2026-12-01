@@ -1,0 +1,1 @@
+{"identities":[{"name":"development","credentials":[{"accessKey":"development","secretKey":"development-only"}],"actions":["Admin","Read","Write","List","Tagging"]}]}

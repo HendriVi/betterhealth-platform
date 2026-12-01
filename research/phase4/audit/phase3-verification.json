@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-01",
+  "postgresql": {
+    "passed": 80,
+    "warnings": 18,
+    "seconds": 29.47,
+    "migration_round_trip": true
+  },
+  "sqlite": {
+    "passed": 79,
+    "skipped": 1,
+    "warnings": 13,
+    "seconds": 44.29
+  },
+  "baseline_sqlite": {
+    "passed": 71,
+    "skipped": 1
+  },
+  "ruff": "passed",
+  "ruff_format": "passed",
+  "mypy_scope": "backend/app ml scripts",
+  "mypy": "passed",
+  "notebooks": {
+    "phase2": 4,
+    "phase3": 1,
+    "kernel_executed": true
+  },
+  "full_development_compose": "passed_with_cloud_dev_override",
+  "ordinary_image_build": "unverified_disk_exhaustion",
+  "real_s3_ciphertext_check": "passed",
+  "github_actions": "not_run",
+  "external_deployment": false,
+  "clinical_validation": false,
+  "new_downloads": {
+    "files": 20,
+    "bytes": 53914800,
+    "controlled_or_noncommercial": 0
+  }
+}

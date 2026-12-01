@@ -1,0 +1,20 @@
+{
+  "repository": "biobakery/MetaPhlAn",
+  "branch": "master",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "sha_url": "https://api.github.com/repos/biobakery/MetaPhlAn/commits{/sha}",
+  "/license": {
+    "sha": "1596b636e0ae61f8e86b4bcf4731b27690e1186e",
+    "url": "https://github.com/biobakery/MetaPhlAn/blob/master/license.txt"
+  },
+  "/readme": {
+    "sha": "f6d0e53158e15d956507f9036a42839ee2ed3c75",
+    "url": "https://github.com/biobakery/MetaPhlAn/blob/master/README.md"
+  }
+}

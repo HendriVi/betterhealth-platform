@@ -1,0 +1,70 @@
+Phase 3 extensions are implemented in this repository. Read [executed results](documentation/phase3-results.md), [API integration](documentation/phase3-api.md), and [reproduction instructions](documentation/phase3-reproduction.md). The latest research shows improved interval coverage with wider intervals, **no consistent personalization accuracy gain**, and no clinical validation. Full development Compose services were verified with the documented development override; the ordinary production image build remains unverified on this constrained host.
+
+# BetterHealth backend
+
+Functional modular FastAPI backend for a **synthetic research sandbox**, prioritizing measured-data workflows. It is not approved clinical software. No production model or patient data is bundled.
+
+## Run locally
+
+Python 3.12 and uv are required. The dependency lock includes optional CPU ML libraries.
+
+```sh
+cd /workspace/betterhealth-platform
+uv sync --frozen --extra ml
+export PYTHONPATH=backend:.
+# Default local-only SQLite convenience. Compose uses PostgreSQL.
+uv run alembic upgrade head
+uv run python scripts/seed_synthetic.py
+uv run uvicorn app.main:app --host 0.0.0.0 --port 3000 --no-access-log
+```
+
+Seed once per fresh database. Synthetic clinician login: `synthetic-clinician@example.com`, development-only password `SyntheticLocalOnly123!`. Twenty fictional patient accounts and two contrasting profiles are listed in `documentation/synthetic-manifest.json`. No email is sent in unconfigured development mode. Never seed staging/production or reuse development credentials.
+
+Docker Compose starts API, PostgreSQL, Redis, worker and encrypted S3-compatible storage, with migration/bucket initialization jobs:
+
+```sh
+docker compose up -d --build
+docker compose exec api python scripts/seed_synthetic.py --manifest /tmp/synthetic-manifest.json
+docker compose ps
+# Optional local-only tracking service
+docker compose --profile ml up -d mlflow
+```
+
+API documentation: `/docs`; OpenAPI: `/api/v1/openapi.json`. The API listens on port 3000. A live preview can be started on request; no external deployment is authorized or performed.
+
+## Verify
+
+```sh
+uv run pytest -q
+uv run ruff check backend ml scripts
+uv run ruff format --check backend ml scripts
+uv run mypy backend/app ml
+uv run alembic check
+```
+
+Tests use an isolated `/tmp/betterhealth-tests.db` by default. To exercise PostgreSQL set `TEST_DATABASE_URL` to a **disposable test database**; fixtures drop its application tables. Never point tests at a data-bearing database. Detailed executed results and remaining requirements are in `IMPLEMENTATION.md` and `documentation/verification.md`.
+
+## Data and model tools
+
+- `scripts/bootstrap_admin.py` securely prompts for an initial organization administrator; invite clinical accounts through the API.
+- `scripts/import_swiss.py WORKBOOK --version 7.1 --mapping documentation/swiss-v7.1-mapping.json` imports licensed FSVO nutrition rows with attribution, immutable raw rows and unknown-value preservation. Review allergen metadata separately before planning.
+- `ml/glucose_prediction/training.py` and `ml/validation/evaluation.py` provide offline estimator comparison, splits, conformal calibration and evaluation. No trained clinical artifact is included.
+- `scripts/register_model.py` registers a trusted operator-provided experimental artifact; clinical use requires independent validation and approval gates. Never load arbitrary uploaded models.
+- `scripts/generate_artifacts.py` regenerates OpenAPI, ERD and installed license/dependency inventory.
+
+## Documentation
+
+- [Architecture](documentation/architecture.md) and [database ERD](documentation/database-erd.md)
+- [Frontend integration](documentation/frontend-integration.md) and [OpenAPI](documentation/openapi.json)
+- [Scientific definitions](documentation/scientific-methods.md) and [model validation](documentation/model-validation.md)
+- [Deployment/backup procedures](documentation/deployment.md)
+- [Security and regulatory readiness](documentation/security-and-regulatory-readiness.md)
+- [Third-party rights and restrictions](THIRD_PARTY.md)
+
+Official wearable/CGM OAuth, AI food/voice/PDF extraction, real clinical datasets and trained models remain provider/rights/validation gates. Advanced feature expansion, production hardening, instrument permissions and scientific validation remain explicitly tracked. Conventional OR-Tools candidate plans require complete constrained nutrient values, reviewed allergen metadata, verified onboarding and clinical approval. Therapeutic ketogenic planning additionally requires explicit clinical authorization and safety constraints. No psychiatric diagnosis, medication/insulin dosing or stimulation prescription is generated.
+
+## Phase 2 research engine
+
+Phase 2 extends this backend with public-data ingestion, dataset/evidence registries, experimental Bayesian/causal modelling, N-of-1 protocols, individual updates, value-of-information, empirical synthesis and `/api/v1/research` endpoints. It includes actual NHANES/Duke training and independent BUT CGM testing. The metabolic panel did not improve the initial NHANES baseline; predictive candidates remain unsuitable for clinical release.
+
+See [Phase 2 reproduction/API guide](documentation/phase2-research.md), [executed numerical results](documentation/phase2-results.md), [clinical roadmap](documentation/phase2-clinical-roadmap.md), [dataset registry](research/registry/datasets.json) and [primary evidence](research/evidence/studies.json). Install `uv sync --frozen --extra ml --extra research` for the optional research environment. Raw human research data are separate from synthetic clinical demonstration cases and are not committed or included in the default application image.

@@ -1,0 +1,134 @@
+{
+  "status": "experimental_observational",
+  "target": "PHQ9 symptom score, not diagnosis",
+  "train_cycle": "2013-2014",
+  "test_cycle": "2015-2016",
+  "n_train": 1751,
+  "n_calibration": 584,
+  "n_temporal_holdout": 2170,
+  "models": {
+    "conventional": {
+      "mae": 2.700637723813406,
+      "rmse": 3.8838854485458016,
+      "r2": 0.09232439167336048,
+      "interval90_radius": 5.651775569718683,
+      "interval90_coverage": 0.9108505564337795,
+      "features": [
+        "age",
+        "sex_code",
+        "race_code",
+        "education_code",
+        "income_ratio",
+        "ever_smoked_100",
+        "vigorous_activity_code",
+        "sedentary_minutes",
+        "sleep_hours",
+        "bmi",
+        "systolic_mmhg"
+      ],
+      "missing_fraction_train": 0.018171434504958207,
+      "interval_limitation": "Unweighted split conformal reference; survey/temporal shift breaks nominal coverage guarantees",
+      "missing20percent": {
+        "mae": 3.9094235710330794,
+        "rmse": 5.305369536014674,
+        "r2": -0.6936712633448483
+      }
+    },
+    "plus_metabolic": {
+      "mae": 2.7025295565854535,
+      "rmse": 3.8945192651677547,
+      "r2": 0.0873472781932596,
+      "interval90_radius": 5.723772046265257,
+      "interval90_coverage": 0.9101183804961248,
+      "features": [
+        "age",
+        "sex_code",
+        "race_code",
+        "education_code",
+        "income_ratio",
+        "ever_smoked_100",
+        "vigorous_activity_code",
+        "sedentary_minutes",
+        "sleep_hours",
+        "bmi",
+        "systolic_mmhg",
+        "fasting_glucose_mmol_l",
+        "fasting_insulin_uiu_ml",
+        "homa_ir",
+        "hba1c_percent",
+        "triglycerides_mg_dl",
+        "hdl_mg_dl",
+        "waist_cm"
+      ],
+      "missing_fraction_train": 0.0161177739704296,
+      "interval_limitation": "Unweighted split conformal reference; survey/temporal shift breaks nominal coverage guarantees",
+      "missing20percent": {
+        "mae": 4.964220071398762,
+        "rmse": 6.424673551146591,
+        "r2": -1.4837047672358517
+      }
+    }
+  },
+  "subgroups": {
+    "conventional": {
+      "female": {
+        "n": 1103,
+        "mae": 2.9259556239800038,
+        "rmse": 4.026957565382516,
+        "r2": 0.10187792445880861
+      },
+      "male": {
+        "n": 1067,
+        "mae": 2.4646052751287284,
+        "rmse": 3.7281260175294064,
+        "r2": 0.05395292381796912
+      },
+      "age_60plus": {
+        "n": 733,
+        "mae": 2.764055190501579,
+        "rmse": 3.8168716293617906,
+        "r2": 0.040441898285428546
+      }
+    },
+    "plus_metabolic": {
+      "female": {
+        "n": 1103,
+        "mae": 2.9307437183192744,
+        "rmse": 4.046722562795889,
+        "r2": 0.09304001463785982
+      },
+      "male": {
+        "n": 1067,
+        "mae": 2.463463120324833,
+        "rmse": 3.7284206531709225,
+        "r2": 0.053803384773241314
+      },
+      "age_60plus": {
+        "n": 733,
+        "mae": 2.7807227527250835,
+        "rmse": 3.8303561668643176,
+        "r2": 0.03364992058096983
+      }
+    }
+  },
+  "limitations": [
+    "Repeated cross-sectional survey, no individual trajectories",
+    "Prediction weights use fasting subsample weights; not full survey-design population inference",
+    "Unmeasured medication, psychiatric and socioeconomic confounding",
+    "Temporal NHANES cohort validation is not independent-study validation",
+    "No neuronal mitochondrial measurements or bipolar/schizophrenia outcome labels"
+  ],
+  "added_value_mae_reduction": -0.0018918327720475212,
+  "added_value_cluster_bootstrap_ci95": [
+    -0.015371060260328234,
+    0.009891398246274972
+  ],
+  "phenotypes": {
+    "method": "exploratory k-means on standardized metabolic features, not validated disease subtypes",
+    "counts": {
+      "0": 1029,
+      "1": 78,
+      "2": 1228
+    }
+  }
+}

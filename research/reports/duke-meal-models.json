@@ -1,0 +1,52 @@
+{
+  "n_meals": 268,
+  "n_subjects": 14,
+  "models": {
+    "carbohydrate": {
+      "mae": 83.32882958399819,
+      "rmse": 114.44830900238672,
+      "r2": -0.02245510756653757,
+      "pearson": 0.16130573045143923,
+      "spearman": 0.34220080795262753
+    },
+    "ridge": {
+      "mae": 80.03533727478998,
+      "rmse": 113.52577616240579,
+      "r2": -0.006038145118865135,
+      "pearson": 0.24349796848483446,
+      "spearman": 0.4473966627683957
+    },
+    "xgboost": {
+      "mae": 80.3231867157617,
+      "rmse": 113.54202837148415,
+      "r2": -0.006326212079080573,
+      "pearson": 0.32634035135057654,
+      "spearman": 0.4176718867415622
+    },
+    "catboost": {
+      "mae": 76.98786302986126,
+      "rmse": 110.95869099071861,
+      "r2": 0.03894523256549465,
+      "pearson": 0.34336870116273205,
+      "spearman": 0.4619604087776656
+    }
+  },
+  "target": "acute two-hour iAUC; not weeks/months metabolic change",
+  "microbiome_ablation": "unavailable: these meal observations have no harmonized microbiome features",
+  "quality": {
+    "unconfirmed_timezones": "Source timestamps interpreted on an arbitrary UTC analysis axis, not confirmed UTC",
+    "excluded_windows": {
+      "contaminated_window": 258,
+      "preceding_meal_under2h": 128,
+      "insufficient_coverage": 10,
+      "insufficient_data": 41
+    },
+    "files": 15,
+    "rejected_files": [
+      {
+        "subject": "003",
+        "reason": "Food log lacks documented header; no guessed column mapping"
+      }
+    ]
+  }
+}

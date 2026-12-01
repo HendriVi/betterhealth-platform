@@ -1,0 +1,19 @@
+{
+  "sheet": "Generic Foods", "header_row": 3, "name_column": "Name",
+  "nutrient_columns": {
+    "energy": {"column": "Energy, kilocalories (kcal)", "unit": "kcal"},
+    "carbohydrate": {"column": "Carbohydrates, available (g)", "unit": "g"},
+    "protein": {"column": "Protein (g)", "unit": "g"},
+    "fat": {"column": "Fat, total (g)", "unit": "g"},
+    "fiber": {"column": "Dietary fibres (g)", "unit": "g"},
+    "sugar": {"column": "Sugars (g)", "unit": "g"},
+    "saturated_fat": {"column": "Fatty acids, saturated (g)", "unit": "g"},
+    "monounsaturated_fat": {"column": "Fatty acids, monounsaturated (g)", "unit": "g"},
+    "polyunsaturated_fat": {"column": "Fatty acids, polyunsaturated (g)", "unit": "g"},
+    "calcium": {"column": "Calcium (Ca) (mg)", "unit": "mg"},
+    "magnesium": {"column": "Magnesium (Mg) (mg)", "unit": "mg"},
+    "iron": {"column": "Iron (Fe) (mg)", "unit": "mg"},
+    "vitamin_b12": {"column": "Vitamin B12 (cobalamin) (µg)", "unit": "µg"},
+    "vitamin_d": {"column": "Vitamin D (calciferol) (µg)", "unit": "µg"}
+  }
+}

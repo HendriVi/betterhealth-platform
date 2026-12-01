@@ -1,0 +1,32 @@
+{
+  "manifest": {
+    "synthetic": true,
+    "not_clinical_validation": true,
+    "assumptions": [],
+    "source_n": 2525
+  },
+  "fidelity": {
+    "ks_by_variable": {
+      "age": 0.025356435643564268,
+      "sex_code": 0.016148514851485107,
+      "bmi": 0.02090099009900981,
+      "fasting_glucose_mmol_l": 0.02429702970297032,
+      "fasting_insulin_uiu_ml": 0.02858415841584159,
+      "hba1c_percent": 0.01754455445544556,
+      "triglycerides_mg_dl": 0.02758415841584161,
+      "hdl_mg_dl": 0.037732673267326655,
+      "sleep_hours": 0.023297029702970304,
+      "phq9": 0.023762376237623728
+    },
+    "correlation_mae": 0.04806268489984454,
+    "minimum_scaled_nearest_neighbor_distance": 0.29260690732985406,
+    "exact_complete_row_matches": 0,
+    "representation": {
+      "real_female_fraction": 0.5251485148514852,
+      "synthetic_female_fraction": 0.509,
+      "real_age60plus_fraction": 0.30534653465346534,
+      "synthetic_age60plus_fraction": 0.291
+    },
+    "privacy_limitation": "Nearest-neighbor checks are diagnostics, not a privacy guarantee. No DP; membership/attribute attacks and disclosure review remain required."
+  }
+}

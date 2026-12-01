@@ -1,0 +1,79 @@
+name: betterhealth
+x-app: &app
+  build: .
+  environment: &environment
+    ENVIRONMENT: development
+    NO_PROXY: localhost,127.0.0.1,storage,db,redis,api
+    no_proxy: localhost,127.0.0.1,storage,db,redis,api
+    DATABASE_URL: postgresql+psycopg://betterhealth:development-only@db:5432/betterhealth
+    REDIS_URL: redis://redis:6379/0
+    SECRET_KEY: ${SECRET_KEY:-development-only-change-this-secret-key-123456}
+    S3_ENDPOINT: http://storage:9000
+    S3_ACCESS_KEY: development
+    S3_SECRET_KEY: development-only
+    S3_BUCKET: betterhealth
+    TRUSTED_HOSTS: '["localhost", "127.0.0.1", "api", "testserver"]'
+  depends_on:
+    db: {condition: service_healthy}
+    redis: {condition: service_healthy}
+  security_opt: [no-new-privileges:true]
+  cap_drop: [ALL]
+  read_only: true
+  tmpfs: [/tmp]
+services:
+  db:
+    image: postgres:17.6-alpine
+    environment:
+      POSTGRES_USER: betterhealth
+      POSTGRES_PASSWORD: development-only
+      POSTGRES_DB: betterhealth
+    volumes: [postgres-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U betterhealth -d betterhealth]
+      interval: 5s
+      retries: 20
+  redis:
+    image: redis:8.2.2-alpine
+    command: [redis-server, --save, '', --appendonly, 'no']
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 5s
+      retries: 10
+  migrate:
+    <<: *app
+    command: [alembic, upgrade, head]
+  api:
+    <<: *app
+    ports: ['127.0.0.1:3000:3000']
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+      storage-init: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://localhost:3000/health/ready')"]
+      interval: 10s
+      retries: 20
+  worker:
+    <<: *app
+    command: [celery, -A, app.workers.tasks.celery, worker, --loglevel=WARNING, --concurrency=2]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+  storage:
+    image: chrislusf/seaweedfs:3.97
+    command: server -dir=/data -s3 -s3.config=/etc/seaweedfs/s3.json -ip=127.0.0.1 -ip.bind=0.0.0.0 -s3.port=9000 -volume.max=8 -master.volumeSizeLimitMB=32 -volume.minFreeSpacePercent=1
+    volumes: [object-data:/data, './infrastructure/s3-development.json:/etc/seaweedfs/s3.json:ro']
+  storage-init:
+    <<: *app
+    depends_on: [storage]
+    command: [python, scripts/init_storage.py]
+  mlflow:
+    profiles: [ml]
+    image: ghcr.io/mlflow/mlflow:v3.18.0
+    command: [mlflow, server, --host, 0.0.0.0, --port, '5000', --backend-store-uri, sqlite:////data/mlflow.db]
+    volumes: [mlflow-data:/data]
+    ports: ['127.0.0.1:5000:5000']
+volumes:
+  postgres-data:
+  object-data:
+  mlflow-data:

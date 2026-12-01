@@ -1,0 +1,32 @@
+# Local development verification on small VFS-based Cloud hosts.
+# Mount only this workspace's locked site-packages read-only. Not a production image.
+x-cloud: &cloud
+  image: ${BH_CLOUD_PYTHON_IMAGE:-python:3.12.12-slim-bookworm}
+  build: !reset null
+  user: '1000:1000'
+  working_dir: /app
+  volumes:
+    - './:/app:ro'
+    - './.venv/lib/python3.12/site-packages:/opt/betterhealth-site-packages:ro'
+  environment:
+    PYTHONPATH: /app/backend:/app:/opt/betterhealth-site-packages
+    PYTHONDONTWRITEBYTECODE: '1'
+    XDG_CACHE_HOME: /tmp/betterhealth-cache
+    MPLCONFIGDIR: /tmp/betterhealth-mpl
+services:
+  db:
+    image: ${BH_CLOUD_DB_IMAGE:-postgres:17.6-alpine}
+  storage:
+    image: ${BH_CLOUD_STORAGE_IMAGE:-chrislusf/seaweedfs:3.97}
+  migrate:
+    <<: *cloud
+    command: [python, -m, alembic, upgrade, head]
+  storage-init:
+    <<: *cloud
+    command: [python, scripts/init_storage.py]
+  api:
+    <<: *cloud
+    command: [python, -m, uvicorn, app.main:app, --host, 0.0.0.0, --port, '3000', --no-access-log, --no-proxy-headers]
+  worker:
+    <<: *cloud
+    command: [python, -m, celery, -A, app.workers.tasks.celery, worker, --loglevel=WARNING, --concurrency=1]

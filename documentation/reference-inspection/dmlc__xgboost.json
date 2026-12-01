@@ -1,0 +1,20 @@
+{
+  "repository": "dmlc/xgboost",
+  "branch": "master",
+  "license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "sha_url": "https://api.github.com/repos/dmlc/xgboost/commits{/sha}",
+  "/license": {
+    "sha": "90c0ff9368463913b3dd7cb155578fdc78477adc",
+    "url": "https://github.com/dmlc/xgboost/blob/master/LICENSE"
+  },
+  "/readme": {
+    "sha": "7a0de4c5438f57c998ed3373e4b86524f07ff9f8",
+    "url": "https://github.com/dmlc/xgboost/blob/master/README.md"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "repository": "fastapi/full-stack-fastapi-template",
+  "branch": "master",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "sha_url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits{/sha}",
+  "/license": {
+    "sha": "f11987b50cfa15ae4f99d4c559137458c87d7a69",
+    "url": "https://github.com/fastapi/full-stack-fastapi-template/blob/master/LICENSE"
+  },
+  "/readme": {
+    "sha": "ff783583f7c758ba67b25cef7d828379951b8cce",
+    "url": "https://github.com/fastapi/full-stack-fastapi-template/blob/master/README.md"
+  }
+}

@@ -1,0 +1,5423 @@
+{
+  "recordings": {
+    "but-cgm": 63,
+    "shanghai": 125
+  },
+  "unique_subjects": {
+    "but-cgm": 58,
+    "shanghai": 112
+  },
+  "quarantined": 2,
+  "subjects": [
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:101",
+      "recording_id": "101001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 3016,
+        "unit": "mmol/L",
+        "mean": 5.9295092838196295,
+        "median": 5.8,
+        "sd": 0.9376187462645027,
+        "cv_percent": 15.81275450268819,
+        "coverage": 0.9984404579663662,
+        "duration_hours": 251.49833333333333,
+        "gaps_over_15min": 1,
+        "time_below_percent": 1.2609019745762522,
+        "time_in_range_percent": 98.73909802542373,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.3999999999999995,
+        "nocturnal_mean_utc": 5.628172942817295,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:102",
+      "recording_id": "102001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2986,
+        "unit": "mmol/L",
+        "mean": 5.701373074346952,
+        "median": 5.6,
+        "sd": 1.0425558676401054,
+        "cv_percent": 18.286048887609798,
+        "coverage": 0.9885189120412813,
+        "duration_hours": 251.50055555555554,
+        "gaps_over_15min": 3,
+        "time_below_percent": 3.2932986324033795,
+        "time_in_range_percent": 96.70670136759662,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.7,
+        "nocturnal_mean_utc": 5.0015691868758925,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:103",
+      "recording_id": "103001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2771,
+        "unit": "mmol/L",
+        "mean": 6.444388307470228,
+        "median": 6.2,
+        "sd": 0.9512257412915855,
+        "cv_percent": 14.760528011462942,
+        "coverage": 0.942236981084126,
+        "duration_hours": 244.8413888888889,
+        "gaps_over_15min": 9,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 99.30941690616473,
+        "time_above_percent": 0.6905830938352798,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.7,
+        "nocturnal_mean_utc": 5.9840228245363765,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:104",
+      "recording_id": "104001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2518,
+        "unit": "mmol/L",
+        "mean": 5.409650516282764,
+        "median": 5.3,
+        "sd": 0.8966266831856656,
+        "cv_percent": 16.57457686937199,
+        "coverage": 0.9771729234897313,
+        "duration_hours": 214.49916666666667,
+        "gaps_over_15min": 2,
+        "time_below_percent": 4.095439789806772,
+        "time_in_range_percent": 95.90456021019322,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 6.499999999999999,
+        "nocturnal_mean_utc": 4.921651090342679,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:105",
+      "recording_id": "105001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2959,
+        "unit": "mmol/L",
+        "mean": 5.721155795876986,
+        "median": 5.6,
+        "sd": 0.949117174080516,
+        "cv_percent": 16.589605456374876,
+        "coverage": 0.9789559137825345,
+        "duration_hours": 251.49583333333334,
+        "gaps_over_15min": 7,
+        "time_below_percent": 1.7737993107841419,
+        "time_in_range_percent": 98.1592648661674,
+        "time_above_percent": 0.06693582304845819,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.100000000000001,
+        "nocturnal_mean_utc": 5.5945040214477215,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:106",
+      "recording_id": "106001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2399,
+        "unit": "mmol/L",
+        "mean": 5.795664860358483,
+        "median": 5.7,
+        "sd": 0.8789814492078866,
+        "cv_percent": 15.166188356058917,
+        "coverage": 0.9822702599231581,
+        "duration_hours": 203.15833333333333,
+        "gaps_over_15min": 1,
+        "time_below_percent": 0.410999615158641,
+        "time_in_range_percent": 99.58900038484136,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 6.2,
+        "nocturnal_mean_utc": 5.5386809269162205,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:107",
+      "recording_id": "107001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2843,
+        "unit": "mmol/L",
+        "mean": 5.345726345409778,
+        "median": 5.3,
+        "sd": 0.7930946644390516,
+        "cv_percent": 14.836050579357833,
+        "coverage": 0.9949345088485276,
+        "duration_hours": 237.50027777777777,
+        "gaps_over_15min": 2,
+        "time_below_percent": 2.18221283585592,
+        "time_in_range_percent": 97.8177871641441,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 6.3,
+        "nocturnal_mean_utc": 5.075174337517434,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:108",
+      "recording_id": "108001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 3015,
+        "unit": "mmol/L",
+        "mean": 6.845008291873964,
+        "median": 6.8,
+        "sd": 1.277148757910247,
+        "cv_percent": 18.65810388318172,
+        "coverage": 0.9953555720985304,
+        "duration_hours": 251.4961111111111,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.3315712856174052,
+        "time_in_range_percent": 98.0777259643953,
+        "time_above_percent": 1.590702749987298,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.0,
+        "nocturnal_mean_utc": 6.285074626865671,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:109",
+      "recording_id": "109001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2971,
+        "unit": "mmol/L",
+        "mean": 5.869808145405586,
+        "median": 5.7,
+        "sd": 0.9886837474162355,
+        "cv_percent": 16.84354450647757,
+        "coverage": 0.9947600116617945,
+        "duration_hours": 248.67527777777778,
+        "gaps_over_15min": 1,
+        "time_below_percent": 0.7717844551425452,
+        "time_in_range_percent": 99.09399216135441,
+        "time_above_percent": 0.13422338350305135,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.2,
+        "nocturnal_mean_utc": 5.357932011331444,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:110",
+      "recording_id": "110001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1877,
+        "unit": "mmol/L",
+        "mean": 6.226638252530634,
+        "median": 6.2,
+        "sd": 0.7600387458468257,
+        "cv_percent": 12.206245409197015,
+        "coverage": 0.7149776940944337,
+        "duration_hours": 218.4897222222222,
+        "gaps_over_15min": 1,
+        "time_below_percent": 0.053158107144698506,
+        "time_in_range_percent": 99.78665642617511,
+        "time_above_percent": 0.1601854666801784,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 6.6000000000000005,
+        "nocturnal_mean_utc": 6.163425925925927,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:111",
+      "recording_id": "111001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2817,
+        "unit": "mmol/L",
+        "mean": 5.5567270145544905,
+        "median": 5.4,
+        "sd": 0.8789470681075565,
+        "cv_percent": 15.817711861773471,
+        "coverage": 0.9787279647319851,
+        "duration_hours": 239.7513888888889,
+        "gaps_over_15min": 1,
+        "time_below_percent": 0.7104762085200308,
+        "time_in_range_percent": 99.21847617062797,
+        "time_above_percent": 0.07104762085200307,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.4,
+        "nocturnal_mean_utc": 5.3445833333333335,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:112",
+      "recording_id": "112001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2997,
+        "unit": "mmol/L",
+        "mean": 6.278912245578912,
+        "median": 6.1,
+        "sd": 0.9381093487295395,
+        "cv_percent": 14.940634811229893,
+        "coverage": 0.9921669287999011,
+        "duration_hours": 251.49777777777777,
+        "gaps_over_15min": 3,
+        "time_below_percent": 0.467234070022783,
+        "time_in_range_percent": 99.53276592997723,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.6,
+        "nocturnal_mean_utc": 5.708611111111111,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:113",
+      "recording_id": "113001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2997,
+        "unit": "mmol/L",
+        "mean": 6.568301634968301,
+        "median": 6.4,
+        "sd": 1.0003385033422545,
+        "cv_percent": 15.22978935706387,
+        "coverage": 0.9951111918588549,
+        "duration_hours": 250.7427777777778,
+        "gaps_over_15min": 2,
+        "time_below_percent": 0.09989177465126771,
+        "time_in_range_percent": 99.70010244740403,
+        "time_above_percent": 0.20000577794469618,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.7,
+        "nocturnal_mean_utc": 6.30365682137834,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:114",
+      "recording_id": "114001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2822,
+        "unit": "mmol/L",
+        "mean": 5.15772501771793,
+        "median": 5.1,
+        "sd": 0.8740592947255456,
+        "cv_percent": 16.946605174237828,
+        "coverage": 0.9686690652838537,
+        "duration_hours": 242.50083333333333,
+        "gaps_over_15min": 9,
+        "time_below_percent": 4.790508450695958,
+        "time_in_range_percent": 95.20949154930403,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 6.999999999999999,
+        "nocturnal_mean_utc": 4.869479606188467,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:115",
+      "recording_id": "115001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2887,
+        "unit": "mmol/L",
+        "mean": 6.106962244544509,
+        "median": 5.8,
+        "sd": 1.2992254821201692,
+        "cv_percent": 21.27449671529896,
+        "coverage": 0.9676631458456063,
+        "duration_hours": 248.49527777777777,
+        "gaps_over_15min": 5,
+        "time_below_percent": 0.20801883142158523,
+        "time_in_range_percent": 98.82234313982538,
+        "time_above_percent": 0.9696380287530306,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.9,
+        "nocturnal_mean_utc": 5.360972222222222,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:116",
+      "recording_id": "116001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 3018,
+        "unit": "mmol/L",
+        "mean": 5.621802518223989,
+        "median": 5.3,
+        "sd": 1.2055260830818522,
+        "cv_percent": 21.443764329571216,
+        "coverage": 0.9937197408195931,
+        "duration_hours": 252.33388888888888,
+        "gaps_over_15min": 2,
+        "time_below_percent": 2.0258982866214326,
+        "time_in_range_percent": 97.60877579284028,
+        "time_above_percent": 0.36532592053829116,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.5,
+        "nocturnal_mean_utc": 4.76614730878187,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:117",
+      "recording_id": "117001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2882,
+        "unit": "mmol/L",
+        "mean": 5.3269257460097155,
+        "median": 5.2,
+        "sd": 0.7679022851316851,
+        "cv_percent": 14.415486938350963,
+        "coverage": 0.993478626434253,
+        "duration_hours": 241.17277777777778,
+        "gaps_over_15min": 2,
+        "time_below_percent": 1.0775996904261507,
+        "time_in_range_percent": 98.92240030957385,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.299999999999999,
+        "nocturnal_mean_utc": 5.1553191489361705,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:118",
+      "recording_id": "118001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2907,
+        "unit": "mmol/L",
+        "mean": 6.49250085999312,
+        "median": 6.5,
+        "sd": 1.0853235582061211,
+        "cv_percent": 16.71657165105514,
+        "coverage": 0.9584112560779741,
+        "duration_hours": 252.50555555555556,
+        "gaps_over_15min": 9,
+        "time_below_percent": 2.263215127575315,
+        "time_in_range_percent": 97.56781765499169,
+        "time_above_percent": 0.1689672174330041,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.600000000000001,
+        "nocturnal_mean_utc": 6.035493372606775,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:119",
+      "recording_id": "119001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 3004,
+        "unit": "mmol/L",
+        "mean": 5.376131824234354,
+        "median": 5.3,
+        "sd": 0.6685999237768876,
+        "cv_percent": 12.436449581890725,
+        "coverage": 0.9905270360656893,
+        "duration_hours": 252.50222222222223,
+        "gaps_over_15min": 3,
+        "time_below_percent": 1.26496879743633,
+        "time_in_range_percent": 98.73503120256366,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 4.9,
+        "nocturnal_mean_utc": 5.05514511873351,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:120",
+      "recording_id": "120001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2826,
+        "unit": "mmol/L",
+        "mean": 5.51514508138712,
+        "median": 5.1,
+        "sd": 1.1191387001937578,
+        "cv_percent": 20.29209900516855,
+        "coverage": 0.9853207146454395,
+        "duration_hours": 238.82861111111112,
+        "gaps_over_15min": 3,
+        "time_below_percent": 0.4959967327011991,
+        "time_in_range_percent": 99.14988851287148,
+        "time_above_percent": 0.3541147544273197,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.300000000000001,
+        "nocturnal_mean_utc": 5.088776978417266,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:121",
+      "recording_id": "121001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2984,
+        "unit": "mmol/L",
+        "mean": 6.508076407506702,
+        "median": 6.3,
+        "sd": 1.0602872112585313,
+        "cv_percent": 16.29186790178968,
+        "coverage": 0.8901311860492893,
+        "duration_hours": 279.0777777777778,
+        "gaps_over_15min": 3,
+        "time_below_percent": 0.5545881943235242,
+        "time_in_range_percent": 98.46606738638341,
+        "time_above_percent": 0.9793444192930525,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.0,
+        "nocturnal_mean_utc": 6.258635097493036,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:122",
+      "recording_id": "122001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2875,
+        "unit": "mmol/L",
+        "mean": 6.259965217391305,
+        "median": 6.0,
+        "sd": 1.3987047886443111,
+        "cv_percent": 22.343651123786735,
+        "coverage": 0.9590011218847665,
+        "duration_hours": 249.57999999999998,
+        "gaps_over_15min": 9,
+        "time_below_percent": 1.122358506182666,
+        "time_in_range_percent": 97.1423453086344,
+        "time_above_percent": 1.7352961851829176,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.7,
+        "nocturnal_mean_utc": 5.723446327683615,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:123",
+      "recording_id": "123001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2870,
+        "unit": "mmol/L",
+        "mean": 6.26411149825784,
+        "median": 6.0,
+        "sd": 1.0155472290290013,
+        "cv_percent": 16.212151225460193,
+        "coverage": 0.9991382444110738,
+        "duration_hours": 239.17583333333332,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.24389309120556357,
+        "time_in_range_percent": 99.44264621681167,
+        "time_above_percent": 0.31346069198276955,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.2,
+        "nocturnal_mean_utc": 5.85625,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:124",
+      "recording_id": "124001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2861,
+        "unit": "mmol/L",
+        "mean": 6.683746941628802,
+        "median": 6.5,
+        "sd": 0.8324944051106099,
+        "cv_percent": 12.455504560256951,
+        "coverage": 0.9941205797101449,
+        "duration_hours": 239.58333333333334,
+        "gaps_over_15min": 4,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 99.82487457706218,
+        "time_above_percent": 0.17512542293781355,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 6.8999999999999995,
+        "nocturnal_mean_utc": 6.458055555555556,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:125",
+      "recording_id": "125001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2853,
+        "unit": "mmol/L",
+        "mean": 5.408727655099894,
+        "median": 5.3,
+        "sd": 0.967655869963397,
+        "cv_percent": 17.89063771866926,
+        "coverage": 0.9892628755824139,
+        "duration_hours": 240.08083333333335,
+        "gaps_over_15min": 4,
+        "time_below_percent": 3.7046875709986478,
+        "time_in_range_percent": 96.12066303852656,
+        "time_above_percent": 0.17464939047479236,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.100000000000001,
+        "nocturnal_mean_utc": 5.040529247910864,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:126",
+      "recording_id": "126001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2908,
+        "unit": "mmol/L",
+        "mean": 5.7058115543328745,
+        "median": 5.7,
+        "sd": 0.8318793889508191,
+        "cv_percent": 14.579510399692525,
+        "coverage": 0.9859625192137382,
+        "duration_hours": 245.5925,
+        "gaps_over_15min": 3,
+        "time_below_percent": 1.2957790016069386,
+        "time_in_range_percent": 98.70422099839307,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.7,
+        "nocturnal_mean_utc": 5.48581560283688,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:127",
+      "recording_id": "127001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2950,
+        "unit": "mmol/L",
+        "mean": 5.566338983050846,
+        "median": 5.4,
+        "sd": 0.9915149447838503,
+        "cv_percent": 17.81269426463159,
+        "coverage": 0.9766122948909527,
+        "duration_hours": 251.50916666666666,
+        "gaps_over_15min": 6,
+        "time_below_percent": 2.16134435618955,
+        "time_in_range_percent": 97.70357162154859,
+        "time_above_percent": 0.13508402226184688,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.8999999999999995,
+        "nocturnal_mean_utc": 5.108392603129445,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:128",
+      "recording_id": "128001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2793,
+        "unit": "mmol/L",
+        "mean": 5.077121374865736,
+        "median": 4.9,
+        "sd": 1.1756769762069892,
+        "cv_percent": 23.156369316423522,
+        "coverage": 0.9248488837887897,
+        "duration_hours": 251.50805555555556,
+        "gaps_over_15min": 9,
+        "time_below_percent": 10.755115873541564,
+        "time_in_range_percent": 88.92473769240539,
+        "time_above_percent": 0.3201464340530396,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.899999999999999,
+        "nocturnal_mean_utc": 4.372222222222222,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:129",
+      "recording_id": "129001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2761,
+        "unit": "mmol/L",
+        "mean": 6.183737776168055,
+        "median": 6.2,
+        "sd": 1.1839261363915994,
+        "cv_percent": 19.145801119743727,
+        "coverage": 0.9799423575160211,
+        "duration_hours": 234.58777777777777,
+        "gaps_over_15min": 5,
+        "time_below_percent": 2.597482242341089,
+        "time_in_range_percent": 97.29441458947852,
+        "time_above_percent": 0.1081031681803916,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.2,
+        "nocturnal_mean_utc": 5.5806993006993,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:130",
+      "recording_id": "130001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2860,
+        "unit": "mmol/L",
+        "mean": 6.9306293706293705,
+        "median": 6.9,
+        "sd": 1.0162989433203584,
+        "cv_percent": 14.663876669371923,
+        "coverage": 0.9966202744007003,
+        "duration_hours": 238.92472222222221,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.13963021825795896,
+        "time_in_range_percent": 99.23278950017962,
+        "time_above_percent": 0.6275802815624167,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.4,
+        "nocturnal_mean_utc": 6.405594405594406,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:131",
+      "recording_id": "131001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 3017,
+        "unit": "mmol/L",
+        "mean": 6.3608220086178315,
+        "median": 6.2,
+        "sd": 0.8559917467457806,
+        "cv_percent": 13.457250424332853,
+        "coverage": 0.9987961321603905,
+        "duration_hours": 251.50416666666666,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0332444238277475,
+        "time_in_range_percent": 99.86735364446137,
+        "time_above_percent": 0.09940193171087292,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 6.800000000000001,
+        "nocturnal_mean_utc": 6.217966573816156,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:132",
+      "recording_id": "132001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2818,
+        "unit": "mmol/L",
+        "mean": 6.245599716110716,
+        "median": 6.3,
+        "sd": 1.3220382114274092,
+        "cv_percent": 21.167514274364574,
+        "coverage": 0.9791433818584871,
+        "duration_hours": 239.58555555555554,
+        "gaps_over_15min": 10,
+        "time_below_percent": 4.782845445772488,
+        "time_in_range_percent": 94.61463320139521,
+        "time_above_percent": 0.6025213528322991,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.100000000000001,
+        "nocturnal_mean_utc": 5.840948275862069,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:133",
+      "recording_id": "133001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2781,
+        "unit": "mmol/L",
+        "mean": 6.405465659834591,
+        "median": 6.1,
+        "sd": 1.0529911014351563,
+        "cv_percent": 16.438946945542565,
+        "coverage": 0.9290242986404664,
+        "duration_hours": 249.24805555555557,
+        "gaps_over_15min": 6,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 99.4338227228173,
+        "time_above_percent": 0.5661772771827018,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.199999999999999,
+        "nocturnal_mean_utc": 5.95135520684736,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:134",
+      "recording_id": "134001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1644,
+        "unit": "mmol/L",
+        "mean": 5.824817518248175,
+        "median": 5.9,
+        "sd": 1.5469262407866289,
+        "cv_percent": 26.557505637564933,
+        "coverage": 0.988189300494154,
+        "duration_hours": 138.3397222222222,
+        "gaps_over_15min": 4,
+        "time_below_percent": 8.919557829708648,
+        "time_in_range_percent": 90.4087163500793,
+        "time_above_percent": 0.6717258202120446,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.3,
+        "nocturnal_mean_utc": 5.604807692307692,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:135",
+      "recording_id": "135001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2829,
+        "unit": "mmol/L",
+        "mean": 5.97055496641923,
+        "median": 5.9,
+        "sd": 1.2452650389461726,
+        "cv_percent": 20.85677204129327,
+        "coverage": 0.9824027045313413,
+        "duration_hours": 239.76222222222222,
+        "gaps_over_15min": 4,
+        "time_below_percent": 5.638589494526842,
+        "time_in_range_percent": 93.87106791945305,
+        "time_above_percent": 0.4903425860200994,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.8,
+        "nocturnal_mean_utc": 5.2913105413105415,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:136",
+      "recording_id": "136001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2874,
+        "unit": "mmol/L",
+        "mean": 5.473347251217815,
+        "median": 5.3,
+        "sd": 1.2164549956765924,
+        "cv_percent": 22.2250652086058,
+        "coverage": 0.9799722954453802,
+        "duration_hours": 243.8427777777778,
+        "gaps_over_15min": 8,
+        "time_below_percent": 9.251377631644543,
+        "time_in_range_percent": 90.64427829260629,
+        "time_above_percent": 0.10434407574916148,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.399999999999999,
+        "nocturnal_mean_utc": 5.469498607242341,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:137",
+      "recording_id": "137001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2998,
+        "unit": "mmol/L",
+        "mean": 5.78545697131421,
+        "median": 5.4,
+        "sd": 1.5220069469167663,
+        "cv_percent": 26.30746291024667,
+        "coverage": 0.9925671168365295,
+        "duration_hours": 251.51000000000002,
+        "gaps_over_15min": 3,
+        "time_below_percent": 4.230459620156889,
+        "time_in_range_percent": 93.67124306739133,
+        "time_above_percent": 2.0982973124517708,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.3,
+        "nocturnal_mean_utc": 4.735604113110539,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:138",
+      "recording_id": "138001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2922,
+        "unit": "mmol/L",
+        "mean": 5.603559206023272,
+        "median": 5.5,
+        "sd": 0.9353499280668888,
+        "cv_percent": 16.692068267280554,
+        "coverage": 0.9671124424003853,
+        "duration_hours": 251.49666666666664,
+        "gaps_over_15min": 2,
+        "time_below_percent": 2.3554408897801165,
+        "time_in_range_percent": 97.43970847478461,
+        "time_above_percent": 0.20485063543529056,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.299999999999999,
+        "nocturnal_mean_utc": 5.626183844011143,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:139",
+      "recording_id": "139001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 3021,
+        "unit": "mmol/L",
+        "mean": 6.878086726249586,
+        "median": 6.7,
+        "sd": 1.2487622138134435,
+        "cv_percent": 18.155662519457007,
+        "coverage": 0.9995052025521829,
+        "duration_hours": 251.50583333333333,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.5964076379938174,
+        "time_in_range_percent": 97.4487006596931,
+        "time_above_percent": 1.9548917023130679,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.3,
+        "nocturnal_mean_utc": 6.145406125166445,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:140",
+      "recording_id": "140001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2795,
+        "unit": "mmol/L",
+        "mean": 5.400787119856887,
+        "median": 5.2,
+        "sd": 1.2012994438254183,
+        "cv_percent": 22.243043785389027,
+        "coverage": 0.9706054437453004,
+        "duration_hours": 239.7552777777778,
+        "gaps_over_15min": 3,
+        "time_below_percent": 5.910683931082244,
+        "time_in_range_percent": 93.73943417300325,
+        "time_above_percent": 0.3498818959145081,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.100000000000001,
+        "nocturnal_mean_utc": 4.496164772727273,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:141",
+      "recording_id": "141001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 3017,
+        "unit": "mmol/L",
+        "mean": 5.2122969837587005,
+        "median": 5.1,
+        "sd": 0.7771764557270054,
+        "cv_percent": 14.91044079316,
+        "coverage": 0.9994772481369367,
+        "duration_hours": 251.34083333333334,
+        "gaps_over_15min": 0,
+        "time_below_percent": 1.8235530106860205,
+        "time_in_range_percent": 98.17644698931397,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 6.199999999999999,
+        "nocturnal_mean_utc": 4.786111111111111,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:142",
+      "recording_id": "142001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 3346,
+        "unit": "mmol/L",
+        "mean": 5.926808129109384,
+        "median": 5.7,
+        "sd": 1.4437645227859262,
+        "cv_percent": 24.35989982019005,
+        "coverage": 0.8912237275124567,
+        "duration_hours": 312.6422222222222,
+        "gaps_over_15min": 15,
+        "time_below_percent": 4.966696226229185,
+        "time_in_range_percent": 93.40733077150458,
+        "time_above_percent": 1.6259730022662329,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.8,
+        "nocturnal_mean_utc": 5.319082125603865,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:143",
+      "recording_id": "143001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2810,
+        "unit": "mmol/L",
+        "mean": 5.6210676156583625,
+        "median": 5.2,
+        "sd": 1.5469135541523649,
+        "cv_percent": 27.519924326175964,
+        "coverage": 0.9756654239086862,
+        "duration_hours": 239.75944444444445,
+        "gaps_over_15min": 4,
+        "time_below_percent": 6.625866197332031,
+        "time_in_range_percent": 91.92888546339354,
+        "time_above_percent": 1.445248339274427,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.600000000000001,
+        "nocturnal_mean_utc": 4.768583450210379,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:144",
+      "recording_id": "144001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2678,
+        "unit": "mmol/L",
+        "mean": 5.526138909634056,
+        "median": 5.3,
+        "sd": 1.0026580803648308,
+        "cv_percent": 18.14391742156238,
+        "coverage": 0.9301599701432337,
+        "duration_hours": 239.66277777777776,
+        "gaps_over_15min": 11,
+        "time_below_percent": 3.197902527008684,
+        "time_in_range_percent": 96.69065372481202,
+        "time_above_percent": 0.11144374817927692,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.100000000000001,
+        "nocturnal_mean_utc": 5.0204236006051435,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:145",
+      "recording_id": "145001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 3007,
+        "unit": "mmol/L",
+        "mean": 6.03175922846691,
+        "median": 5.9,
+        "sd": 0.8476096469876157,
+        "cv_percent": 14.052444981346715,
+        "coverage": 0.9955986693291864,
+        "duration_hours": 251.50222222222223,
+        "gaps_over_15min": 2,
+        "time_below_percent": 0.2989892634162985,
+        "time_in_range_percent": 99.70101073658371,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 6.8999999999999995,
+        "nocturnal_mean_utc": 5.597755960729313,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:146",
+      "recording_id": "146001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2815,
+        "unit": "mmol/L",
+        "mean": 5.752184724689165,
+        "median": 5.7,
+        "sd": 0.925602065716906,
+        "cv_percent": 16.091313301259174,
+        "coverage": 0.9763172509545298,
+        "duration_hours": 240.08333333333334,
+        "gaps_over_15min": 8,
+        "time_below_percent": 1.1284686512325472,
+        "time_in_range_percent": 98.87153134876746,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.3999999999999995,
+        "nocturnal_mean_utc": 5.455093256814921,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:147",
+      "recording_id": "147001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2332,
+        "unit": "mmol/L",
+        "mean": 6.146912521440823,
+        "median": 5.9,
+        "sd": 0.9126941581969575,
+        "cv_percent": 14.848009549727966,
+        "coverage": 0.9740126362493695,
+        "duration_hours": 199.3383333333333,
+        "gaps_over_15min": 3,
+        "time_below_percent": 0.29886108156672125,
+        "time_in_range_percent": 99.44456546965613,
+        "time_above_percent": 0.256573448777147,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.3,
+        "nocturnal_mean_utc": 5.624436090225563,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:148",
+      "recording_id": "148001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 3000,
+        "unit": "mmol/L",
+        "mean": 5.3367,
+        "median": 5.2,
+        "sd": 1.1144552242309267,
+        "cv_percent": 20.88285315327687,
+        "coverage": 0.9924931525004419,
+        "duration_hours": 251.5111111111111,
+        "gaps_over_15min": 1,
+        "time_below_percent": 4.914982177253305,
+        "time_in_range_percent": 95.01859764872584,
+        "time_above_percent": 0.06642017402085594,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.999999999999999,
+        "nocturnal_mean_utc": 5.1726190476190474,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:149",
+      "recording_id": "149001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 3815,
+        "unit": "mmol/L",
+        "mean": 6.158794233289647,
+        "median": 5.9,
+        "sd": 1.295903599355901,
+        "cv_percent": 21.0415147879313,
+        "coverage": 0.9176975665174105,
+        "duration_hours": 346.22305555555556,
+        "gaps_over_15min": 2,
+        "time_below_percent": 2.195267684342735,
+        "time_in_range_percent": 96.86387842237563,
+        "time_above_percent": 0.9408538932816308,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.5,
+        "nocturnal_mean_utc": 6.627938144329898,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:151",
+      "recording_id": "151001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1239,
+        "unit": "mmol/L",
+        "mean": 6.516222760290558,
+        "median": 6.4,
+        "sd": 0.8779399823999438,
+        "cv_percent": 13.473142565813642,
+        "coverage": 0.9931326912787588,
+        "duration_hours": 103.83333333333333,
+        "gaps_over_15min": 1,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 99.91935483870968,
+        "time_above_percent": 0.08064516129032258,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 6.6,
+        "nocturnal_mean_utc": 5.960416666666666,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:152",
+      "recording_id": "152001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2764,
+        "unit": "mmol/L",
+        "mean": 6.5792691751085375,
+        "median": 6.4,
+        "sd": 1.3308448716092776,
+        "cv_percent": 20.22785261080799,
+        "coverage": 0.9091478152196992,
+        "duration_hours": 252.49805555555557,
+        "gaps_over_15min": 16,
+        "time_below_percent": 1.8737314595616745,
+        "time_in_range_percent": 96.06368057925643,
+        "time_above_percent": 2.062587961181909,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.600000000000001,
+        "nocturnal_mean_utc": 6.027987421383648,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:153",
+      "recording_id": "153001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2969,
+        "unit": "mmol/L",
+        "mean": 6.378140788144156,
+        "median": 6.1,
+        "sd": 1.5150003933208454,
+        "cv_percent": 23.75300959390807,
+        "coverage": 0.9772106976391137,
+        "duration_hours": 252.5063888888889,
+        "gaps_over_15min": 6,
+        "time_below_percent": 2.5960316335560303,
+        "time_in_range_percent": 95.06079985537926,
+        "time_above_percent": 2.3431685110647145,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.7,
+        "nocturnal_mean_utc": 5.495137976346912,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:154",
+      "recording_id": "154001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2361,
+        "unit": "mmol/L",
+        "mean": 5.888055908513342,
+        "median": 5.8,
+        "sd": 0.9922930080485635,
+        "cv_percent": 16.852642425046277,
+        "coverage": 0.8776018382913712,
+        "duration_hours": 224.00027777777777,
+        "gaps_over_15min": 20,
+        "time_below_percent": 1.3258377590447965,
+        "time_in_range_percent": 98.6741622409552,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.6000000000000005,
+        "nocturnal_mean_utc": 5.524630541871921,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:154",
+      "recording_id": "154002",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2794,
+        "unit": "mmol/L",
+        "mean": 6.020329277022191,
+        "median": 5.8,
+        "sd": 0.9259680677738024,
+        "cv_percent": 15.380688084752233,
+        "coverage": 0.9548083611773159,
+        "duration_hours": 243.5861111111111,
+        "gaps_over_15min": 8,
+        "time_below_percent": 0.244008248362714,
+        "time_in_range_percent": 99.47685934168949,
+        "time_above_percent": 0.2791324099478139,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.100000000000001,
+        "nocturnal_mean_utc": 5.483286516853933,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:154",
+      "recording_id": "154003",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2311,
+        "unit": "mmol/L",
+        "mean": 4.298615318044137,
+        "median": 4.2,
+        "sd": 1.10256598962581,
+        "cv_percent": 25.649329099014977,
+        "coverage": 0.927256795815565,
+        "duration_hours": 207.01055555555556,
+        "gaps_over_15min": 7,
+        "time_below_percent": 36.98390982826115,
+        "time_in_range_percent": 62.76157316691873,
+        "time_above_percent": 0.2545170048201192,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.7,
+        "nocturnal_mean_utc": 4.04910536779324,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:154",
+      "recording_id": "154004",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2734,
+        "unit": "mmol/L",
+        "mean": 6.476188734455011,
+        "median": 6.3,
+        "sd": 1.0617901966674594,
+        "cv_percent": 16.39529421090616,
+        "coverage": 0.9978650070638672,
+        "duration_hours": 228.07777777777775,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 99.08693428167778,
+        "time_above_percent": 0.9130657183222097,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.1,
+        "nocturnal_mean_utc": 5.81875968992248,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:155",
+      "recording_id": "155001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2872,
+        "unit": "mmol/L",
+        "mean": 6.092096100278551,
+        "median": 5.9,
+        "sd": 0.7683822025218467,
+        "cv_percent": 12.612772186681587,
+        "coverage": 0.9949086518221059,
+        "duration_hours": 240.1677777777778,
+        "gaps_over_15min": 1,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 100.0,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 5.6,
+        "nocturnal_mean_utc": 5.707637906647808,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:155",
+      "recording_id": "155002",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2887,
+        "unit": "mmol/L",
+        "mean": 7.105334257014202,
+        "median": 6.9,
+        "sd": 1.018093051928265,
+        "cv_percent": 14.328573647653943,
+        "coverage": 0.9994082505134467,
+        "duration_hours": 240.34194444444444,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.10413404050479004,
+        "time_in_range_percent": 98.75177842680164,
+        "time_above_percent": 1.1440875326935815,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.2,
+        "nocturnal_mean_utc": 6.82236111111111,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:155",
+      "recording_id": "155003",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2649,
+        "unit": "mmol/L",
+        "mean": 7.102944507361268,
+        "median": 7.2,
+        "sd": 1.5687946660559782,
+        "cv_percent": 22.08653980655669,
+        "coverage": 0.9818651984286556,
+        "duration_hours": 224.50694444444443,
+        "gaps_over_15min": 4,
+        "time_below_percent": 2.301940190560045,
+        "time_in_range_percent": 94.37766107984025,
+        "time_above_percent": 3.320398729599698,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.3,
+        "nocturnal_mean_utc": 6.341225165562914,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:156",
+      "recording_id": "156001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2806,
+        "unit": "mmol/L",
+        "mean": 5.250213827512473,
+        "median": 5.1,
+        "sd": 1.224310329589071,
+        "cv_percent": 23.319246983301316,
+        "coverage": 0.9389453919923734,
+        "duration_hours": 248.83916666666667,
+        "gaps_over_15min": 13,
+        "time_below_percent": 11.72110975372249,
+        "time_in_range_percent": 88.17254179871696,
+        "time_above_percent": 0.10634844756053657,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.100000000000001,
+        "nocturnal_mean_utc": 4.97583081570997,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:157",
+      "recording_id": "157001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2627,
+        "unit": "mmol/L",
+        "mean": 5.840768937952037,
+        "median": 5.6,
+        "sd": 1.0635989942373858,
+        "cv_percent": 18.209913892096512,
+        "coverage": 0.9961644078306316,
+        "duration_hours": 219.50833333333333,
+        "gaps_over_15min": 1,
+        "time_below_percent": 0.9497940655924209,
+        "time_in_range_percent": 98.746023521244,
+        "time_above_percent": 0.30418241316358574,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.3,
+        "nocturnal_mean_utc": 5.592391304347826,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:159",
+      "recording_id": "159001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2866,
+        "unit": "mmol/L",
+        "mean": 5.813119330076763,
+        "median": 5.6,
+        "sd": 1.0903490183954498,
+        "cv_percent": 18.7566942373614,
+        "coverage": 0.9957600934008409,
+        "duration_hours": 239.58861111111113,
+        "gaps_over_15min": 1,
+        "time_below_percent": 1.9876319439519416,
+        "time_in_range_percent": 97.55859363646194,
+        "time_above_percent": 0.4537744195861271,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.7,
+        "nocturnal_mean_utc": 5.31952580195258,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "but-cgm",
+      "subject_id": "but:160",
+      "recording_id": "160001",
+      "time_basis": "deidentified shifted naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 2914,
+        "unit": "mmol/L",
+        "mean": 5.8299588194921075,
+        "median": 5.4,
+        "sd": 1.2928457973672316,
+        "cv_percent": 22.175899305577968,
+        "coverage": 0.9965276034415866,
+        "duration_hours": 243.42777777777778,
+        "gaps_over_15min": 2,
+        "time_below_percent": 0.7550558199121522,
+        "time_in_range_percent": 98.18070552708637,
+        "time_above_percent": 1.064238653001464,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.6,
+        "nocturnal_mean_utc": 5.3721059972106,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1001",
+      "recording_id": "1001_0_20210730",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 658,
+        "unit": "mmol/L",
+        "mean": 10.923909121405412,
+        "median": 10.839040525690692,
+        "sd": 2.782851875636584,
+        "cv_percent": 25.474872087534877,
+        "coverage": 1.0,
+        "duration_hours": 164.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.76103500761035,
+        "time_in_range_percent": 38.35616438356164,
+        "time_above_percent": 60.882800608828006,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.385454706907462,
+        "nocturnal_mean_utc": 10.551830926507643,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1002",
+      "recording_id": "1002_0_20210504",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 948,
+        "unit": "mmol/L",
+        "mean": 7.549012679022575,
+        "median": 6.693232398352777,
+        "sd": 3.324224753837288,
+        "cv_percent": 44.035225468288644,
+        "coverage": 1.0,
+        "duration_hours": 236.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 8.236536430834214,
+        "time_in_range_percent": 73.60084477296726,
+        "time_above_percent": 18.162618796198522,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 19.280505266896807,
+        "nocturnal_mean_utc": 9.359702967000032,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1002",
+      "recording_id": "1002_1_20210521",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 933,
+        "unit": "mmol/L",
+        "mean": 6.425228995862382,
+        "median": 6.193737443251822,
+        "sd": 3.044892689794891,
+        "cv_percent": 47.38963687917884,
+        "coverage": 0.9989281886387996,
+        "duration_hours": 233.25,
+        "gaps_over_15min": 1,
+        "time_below_percent": 26.208378088077335,
+        "time_in_range_percent": 62.83566058002148,
+        "time_above_percent": 10.955961331901182,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 16.882929482412226,
+        "nocturnal_mean_utc": 7.073182954157601,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1002",
+      "recording_id": "1002_2_20210909",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 357,
+        "unit": "mmol/L",
+        "mean": 6.609003837296537,
+        "median": 6.693232398352777,
+        "sd": 2.2015451207205654,
+        "cv_percent": 33.31130038534104,
+        "coverage": 1.0,
+        "duration_hours": 89.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 13.764044943820224,
+        "time_in_range_percent": 77.24719101123596,
+        "time_above_percent": 8.98876404494382,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.98989910201907,
+        "nocturnal_mean_utc": 7.514277230799969,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1003",
+      "recording_id": "1003_0_20210831",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 8.381741707366187,
+        "median": 7.392525335494111,
+        "sd": 3.5306279920184367,
+        "cv_percent": 42.122844097135435,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 5.381165919282512,
+        "time_in_range_percent": 67.1150971599402,
+        "time_above_percent": 27.50373692077728,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 21.378384078320806,
+        "nocturnal_mean_utc": 6.117326607858404,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1004",
+      "recording_id": "1004_0_20210425",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 917,
+        "unit": "mmol/L",
+        "mean": 10.165403218195218,
+        "median": 9.890000110998878,
+        "sd": 2.9308456287538145,
+        "cv_percent": 28.831572794946755,
+        "coverage": 1.0,
+        "duration_hours": 229.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.32751091703056767,
+        "time_in_range_percent": 51.09170305676856,
+        "time_above_percent": 48.580786026200876,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.38545470690746,
+        "nocturnal_mean_utc": 7.374210520473743,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1005",
+      "recording_id": "1005_0_20210522",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1256,
+        "unit": "mmol/L",
+        "mean": 9.849276955423768,
+        "median": 9.890000110998878,
+        "sd": 4.70679091953014,
+        "cv_percent": 47.78818730382253,
+        "coverage": 1.0,
+        "duration_hours": 313.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 14.02390438247012,
+        "time_in_range_percent": 37.13147410358566,
+        "time_above_percent": 48.844621513944226,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 20.3793941681189,
+        "nocturnal_mean_utc": 7.385481175870893,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1006",
+      "recording_id": "1006_0_20210114",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1236,
+        "unit": "mmol/L",
+        "mean": 8.682240707427107,
+        "median": 8.291616254675828,
+        "sd": 3.646027588286598,
+        "cv_percent": 41.994085526420065,
+        "coverage": 1.0,
+        "duration_hours": 308.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 8.502024291497976,
+        "time_in_range_percent": 58.46153846153846,
+        "time_above_percent": 33.036437246963565,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 16.683131500371843,
+        "nocturnal_mean_utc": 8.851626944721703,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1006",
+      "recording_id": "1006_1_20210209",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 11.293659272353521,
+        "median": 11.58828295834212,
+        "sd": 4.7198322053638115,
+        "cv_percent": 41.79187711920612,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 6.576980568011958,
+        "time_in_range_percent": 33.333333333333336,
+        "time_above_percent": 60.08968609865471,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 22.677070961583286,
+        "nocturnal_mean_utc": 14.061972259794459,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1006",
+      "recording_id": "1006_2_20210303",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1135,
+        "unit": "mmol/L",
+        "mean": 11.147671197067165,
+        "median": 11.788080940382502,
+        "sd": 3.975815285515879,
+        "cv_percent": 35.66498522634821,
+        "coverage": 1.0,
+        "duration_hours": 283.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 3.615520282186949,
+        "time_in_range_percent": 31.040564373897706,
+        "time_above_percent": 65.34391534391534,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 23.676060871785193,
+        "nocturnal_mean_utc": 13.233841338202485,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1007",
+      "recording_id": "1007_0_20210726",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1337,
+        "unit": "mmol/L",
+        "mean": 5.705450303149395,
+        "median": 5.194747533049916,
+        "sd": 2.280101194320653,
+        "cv_percent": 39.963562438919894,
+        "coverage": 1.0,
+        "duration_hours": 334.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 22.230538922155688,
+        "time_in_range_percent": 71.63173652694611,
+        "time_above_percent": 6.137724550898204,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.387474886503647,
+        "nocturnal_mean_utc": 4.814774585062405,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1008",
+      "recording_id": "1008_0_20210713",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 766,
+        "unit": "mmol/L",
+        "mean": 10.279814842277403,
+        "median": 9.890000110998878,
+        "sd": 3.797806794791066,
+        "cv_percent": 36.94431128440145,
+        "coverage": 1.0,
+        "duration_hours": 191.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.7450980392156863,
+        "time_in_range_percent": 48.49673202614379,
+        "time_above_percent": 48.75816993464052,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 20.27949517709871,
+        "nocturnal_mean_utc": 11.363510228546692,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1009",
+      "recording_id": "1009_0_20210803",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 681,
+        "unit": "mmol/L",
+        "mean": 9.701350915034173,
+        "median": 9.090808182837353,
+        "sd": 3.038713758706895,
+        "cv_percent": 31.32258368262717,
+        "coverage": 1.0,
+        "duration_hours": 170.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.8823529411764706,
+        "time_in_range_percent": 62.64705882352941,
+        "time_above_percent": 36.470588235294116,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 15.484343608129556,
+        "nocturnal_mean_utc": 7.989540734210013,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1010",
+      "recording_id": "1010_0_20210915",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 918,
+        "unit": "mmol/L",
+        "mean": 10.57188145929138,
+        "median": 10.489394057120023,
+        "sd": 3.5064281149535272,
+        "cv_percent": 33.167493680813166,
+        "coverage": 1.0,
+        "duration_hours": 229.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 1.6357688113413305,
+        "time_in_range_percent": 43.402399127589966,
+        "time_above_percent": 54.961832061068705,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 17.682121410573753,
+        "nocturnal_mean_utc": 8.352388140879777,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1011",
+      "recording_id": "1011_0_20210622",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 536,
+        "unit": "mmol/L",
+        "mean": 8.139903980999643,
+        "median": 7.19272735345373,
+        "sd": 4.026637410364101,
+        "cv_percent": 49.46787357397795,
+        "coverage": 1.0,
+        "duration_hours": 133.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 12.897196261682243,
+        "time_in_range_percent": 58.504672897196265,
+        "time_above_percent": 28.598130841121495,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 18.081717374654513,
+        "nocturnal_mean_utc": 8.202123408553572,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:1012",
+      "recording_id": "1012_0_20210923",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 9.868438640942989,
+        "median": 9.690202128958497,
+        "sd": 3.7639995648570914,
+        "cv_percent": 38.14179427777664,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 4.260089686098655,
+        "time_in_range_percent": 48.729446935724965,
+        "time_above_percent": 47.01046337817638,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 18.980808293836233,
+        "nocturnal_mean_utc": 10.724999207628484,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2000",
+      "recording_id": "2000_0_20201230",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 6.602211659708541,
+        "median": 6.293636434272013,
+        "sd": 1.9934396811979922,
+        "cv_percent": 30.19351368819936,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 5.530642750373692,
+        "time_in_range_percent": 87.96711509715993,
+        "time_above_percent": 6.502242152466367,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.788080940382502,
+        "nocturnal_mean_utc": 5.371949314740492,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2001",
+      "recording_id": "2001_0_20201102",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1195,
+        "unit": "mmol/L",
+        "mean": 7.850221549582432,
+        "median": 7.792121299574874,
+        "sd": 1.634861825548634,
+        "cv_percent": 20.825677533083066,
+        "coverage": 1.0,
+        "duration_hours": 298.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.33500837520938026,
+        "time_in_range_percent": 90.78726968174205,
+        "time_above_percent": 8.877721943048575,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.987878922422883,
+        "nocturnal_mean_utc": 7.2173552297121795,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2001",
+      "recording_id": "2001_1_20201117",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 7.975729527282634,
+        "median": 7.991919281615256,
+        "sd": 1.9940820346866202,
+        "cv_percent": 25.001876353322285,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 1.7937219730941705,
+        "time_in_range_percent": 83.18385650224215,
+        "time_above_percent": 15.022421524663677,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.788080940382502,
+        "nocturnal_mean_utc": 7.099369367797956,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2002",
+      "recording_id": "2002_0_20210513",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 571,
+        "unit": "mmol/L",
+        "mean": 9.632117251517686,
+        "median": 9.090808182837351,
+        "sd": 3.3405536303992336,
+        "cv_percent": 34.68140537712909,
+        "coverage": 1.0,
+        "duration_hours": 142.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.3508771929824561,
+        "time_in_range_percent": 61.05263157894737,
+        "time_above_percent": 38.59649122807018,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 19.380404257916997,
+        "nocturnal_mean_utc": 7.534742649099245,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2003",
+      "recording_id": "2003_0_20210615",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 669,
+        "unit": "mmol/L",
+        "mean": 10.953050809164406,
+        "median": 10.789091030180595,
+        "sd": 2.279024126220624,
+        "cv_percent": 20.807208566162835,
+        "coverage": 1.0,
+        "duration_hours": 167.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 39.82035928143713,
+        "time_above_percent": 60.17964071856287,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.187676904463261,
+        "nocturnal_mean_utc": 9.996440107383487,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2004",
+      "recording_id": "2004_0_20211028",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 484,
+        "unit": "mmol/L",
+        "mean": 10.169882408154619,
+        "median": 9.690202128958497,
+        "sd": 2.875932454224315,
+        "cv_percent": 28.278915515466306,
+        "coverage": 1.0,
+        "duration_hours": 120.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.6211180124223602,
+        "time_in_range_percent": 52.5879917184265,
+        "time_above_percent": 46.79089026915114,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.984848653028607,
+        "nocturnal_mean_utc": 9.850873006182637,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2005",
+      "recording_id": "2005_0_20211201",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 691,
+        "unit": "mmol/L",
+        "mean": 8.188825831209321,
+        "median": 7.692222308554683,
+        "sd": 2.518694735663215,
+        "cv_percent": 30.757703089299376,
+        "coverage": 1.0,
+        "duration_hours": 172.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.14492753623188406,
+        "time_in_range_percent": 82.17391304347827,
+        "time_above_percent": 17.681159420289855,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.18565672486708,
+        "nocturnal_mean_utc": 7.2938156181765414,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2006",
+      "recording_id": "2006_0_20211112",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 480,
+        "unit": "mmol/L",
+        "mean": 8.759892775082971,
+        "median": 8.591313227736398,
+        "sd": 1.722838540254385,
+        "cv_percent": 19.667347357891224,
+        "coverage": 1.0,
+        "duration_hours": 119.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 78.49686847599165,
+        "time_above_percent": 21.50313152400835,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.989899102019066,
+        "nocturnal_mean_utc": 8.043533760309021,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2007",
+      "recording_id": "2007_0_20220108",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 831,
+        "unit": "mmol/L",
+        "mean": 9.170510987947324,
+        "median": 8.191717263655637,
+        "sd": 3.351471163988362,
+        "cv_percent": 36.5461768531018,
+        "coverage": 1.0,
+        "duration_hours": 207.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.6024096385542169,
+        "time_in_range_percent": 70.24096385542168,
+        "time_above_percent": 29.156626506024097,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 17.08272746445261,
+        "nocturnal_mean_utc": 7.300026269734676,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2008",
+      "recording_id": "2008_0_20220118",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 533,
+        "unit": "mmol/L",
+        "mean": 7.743764939944087,
+        "median": 7.3925253354941125,
+        "sd": 2.9001548890749547,
+        "cv_percent": 37.4514840205867,
+        "coverage": 1.0,
+        "duration_hours": 133.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 6.7669172932330826,
+        "time_in_range_percent": 70.86466165413533,
+        "time_above_percent": 22.36842105263158,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.8869698416046,
+        "nocturnal_mean_utc": 5.04489904651963,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2009",
+      "recording_id": "2009_0_20211103",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 494,
+        "unit": "mmol/L",
+        "mean": 10.1035493711554,
+        "median": 9.390505155897927,
+        "sd": 3.0345813198796536,
+        "cv_percent": 30.034804685005774,
+        "coverage": 1.0,
+        "duration_hours": 123.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 60.24340770791075,
+        "time_above_percent": 39.75659229208925,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 13.885959751806503,
+        "nocturnal_mean_utc": 7.745501770432118,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2010",
+      "recording_id": "2010_0_20220111",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 539,
+        "unit": "mmol/L",
+        "mean": 7.732441382861514,
+        "median": 6.893030380393158,
+        "sd": 2.9857756003034988,
+        "cv_percent": 38.61362087944551,
+        "coverage": 1.0,
+        "duration_hours": 134.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.37174721189591076,
+        "time_in_range_percent": 80.85501858736059,
+        "time_above_percent": 18.773234200743495,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 18.880909302816043,
+        "nocturnal_mean_utc": 6.673807594543295,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2011",
+      "recording_id": "2011_0_20220123",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 462,
+        "unit": "mmol/L",
+        "mean": 8.508496531717498,
+        "median": 7.692222308554683,
+        "sd": 2.4963237924084365,
+        "cv_percent": 29.339187988180758,
+        "coverage": 1.0,
+        "duration_hours": 115.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 83.73101952277658,
+        "time_above_percent": 16.268980477223426,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 16.483333518331463,
+        "nocturnal_mean_utc": 7.56818106137128,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2012",
+      "recording_id": "2012_0_20220126",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 288,
+        "unit": "mmol/L",
+        "mean": 7.262101652773307,
+        "median": 6.593333407332586,
+        "sd": 2.3939407485043374,
+        "cv_percent": 32.964847684142796,
+        "coverage": 1.0,
+        "duration_hours": 71.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.4390243902439024,
+        "time_in_range_percent": 81.88153310104529,
+        "time_above_percent": 15.679442508710801,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.789091030180593,
+        "nocturnal_mean_utc": 6.013364265020924,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2013",
+      "recording_id": "2013_0_20220123",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 350,
+        "unit": "mmol/L",
+        "mean": 8.031308026646073,
+        "median": 7.142777857943635,
+        "sd": 2.624434678242641,
+        "cv_percent": 32.67754977813524,
+        "coverage": 1.0,
+        "duration_hours": 87.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 83.6676217765043,
+        "time_above_percent": 16.332378223495702,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 13.9858587428267,
+        "nocturnal_mean_utc": 6.2124685040681085,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2014",
+      "recording_id": "2014_0_20201224",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1333,
+        "unit": "mmol/L",
+        "mean": 6.676445171054561,
+        "median": 6.493434416312395,
+        "sd": 1.270700100361045,
+        "cv_percent": 19.03258497306486,
+        "coverage": 1.0,
+        "duration_hours": 333.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.07507507507507508,
+        "time_in_range_percent": 97.82282282282283,
+        "time_above_percent": 2.1021021021021022,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.092828362433541,
+        "nocturnal_mean_utc": 6.294231071123324,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2014",
+      "recording_id": "2014_1_20210317",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 6.509624170645017,
+        "median": 6.393535425292205,
+        "sd": 1.1054661373283146,
+        "cv_percent": 16.982027047174025,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 99.47683109118087,
+        "time_above_percent": 0.523168908819133,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.092828362433538,
+        "nocturnal_mean_utc": 6.3982925201026895,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2015",
+      "recording_id": "2015_0_20210203",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 10.416204430390518,
+        "median": 9.89000011099888,
+        "sd": 2.4202905918585054,
+        "cv_percent": 23.23582076401092,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 53.21375186846039,
+        "time_above_percent": 46.78624813153961,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 13.486363787725745,
+        "nocturnal_mean_utc": 9.620926935780805,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2015",
+      "recording_id": "2015_1_20210219",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1318,
+        "unit": "mmol/L",
+        "mean": 9.524588096045662,
+        "median": 8.891010200796973,
+        "sd": 2.322807911520219,
+        "cv_percent": 24.387489391636606,
+        "coverage": 1.0,
+        "duration_hours": 329.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 64.2369020501139,
+        "time_above_percent": 35.7630979498861,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.287575895483458,
+        "nocturnal_mean_utc": 8.402315136617121,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2016",
+      "recording_id": "2016_0_20201224",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 8.091072201007215,
+        "median": 7.692222308554683,
+        "sd": 1.8286841052608969,
+        "cv_percent": 22.601258026510425,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 86.02391629297459,
+        "time_above_percent": 13.976083707025412,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.589293048140213,
+        "nocturnal_mean_utc": 6.740208709606319,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2017",
+      "recording_id": "2017_0_20210102",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1337,
+        "unit": "mmol/L",
+        "mean": 7.919367359191466,
+        "median": 7.692222308554683,
+        "sd": 2.3217449157274506,
+        "cv_percent": 29.317302890776507,
+        "coverage": 1.0,
+        "duration_hours": 334.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 87.6497005988024,
+        "time_above_percent": 12.350299401197605,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.785050670988221,
+        "nocturnal_mean_utc": 6.027239124884839,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2017",
+      "recording_id": "2017_1_20201118",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1337,
+        "unit": "mmol/L",
+        "mean": 7.927362267223749,
+        "median": 7.991919281615256,
+        "sd": 2.166147649205939,
+        "cv_percent": 27.32494840259833,
+        "coverage": 1.0,
+        "duration_hours": 334.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.37425149700598803,
+        "time_in_range_percent": 84.73053892215569,
+        "time_above_percent": 14.895209580838323,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.38848497630174,
+        "nocturnal_mean_utc": 6.33407174016114,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2018",
+      "recording_id": "2018_0_20210420",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1231,
+        "unit": "mmol/L",
+        "mean": 8.091655967207307,
+        "median": 8.091818272635447,
+        "sd": 2.498981734503636,
+        "cv_percent": 30.883440233138277,
+        "coverage": 1.0,
+        "duration_hours": 307.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.7642276422764227,
+        "time_in_range_percent": 76.09756097560975,
+        "time_above_percent": 21.13821138211382,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 15.983838563230513,
+        "nocturnal_mean_utc": 7.707911573170035,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2019",
+      "recording_id": "2019_0_20210513",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 751,
+        "unit": "mmol/L",
+        "mean": 8.053641161553163,
+        "median": 7.292626344473921,
+        "sd": 3.2930144741990817,
+        "cv_percent": 40.88851748100503,
+        "coverage": 1.0,
+        "duration_hours": 187.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 6.533333333333333,
+        "time_in_range_percent": 68.93333333333334,
+        "time_above_percent": 24.533333333333335,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 15.98383856323051,
+        "nocturnal_mean_utc": 5.51057403070229,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2020",
+      "recording_id": "2020_0_20210423",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 539,
+        "unit": "mmol/L",
+        "mean": 7.6047411884034215,
+        "median": 6.493434416312395,
+        "sd": 2.536880878556024,
+        "cv_percent": 33.35920073683178,
+        "coverage": 1.0,
+        "duration_hours": 134.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 79.73977695167287,
+        "time_above_percent": 20.260223048327138,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.68818194936231,
+        "nocturnal_mean_utc": 5.665799025429844,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2021",
+      "recording_id": "2021_0_20211013",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1135,
+        "unit": "mmol/L",
+        "mean": 10.454275380981649,
+        "median": 10.389495066099832,
+        "sd": 3.8408851360398364,
+        "cv_percent": 36.73985040634332,
+        "coverage": 1.0,
+        "duration_hours": 283.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.0282186948853616,
+        "time_in_range_percent": 44.17989417989418,
+        "time_above_percent": 53.791887125220455,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 23.27646490770443,
+        "nocturnal_mean_utc": 8.209407709982129,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2022",
+      "recording_id": "2022_0_20210419",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 945,
+        "unit": "mmol/L",
+        "mean": 7.665582577615966,
+        "median": 7.092828362433539,
+        "sd": 2.0956320983628176,
+        "cv_percent": 27.338197418709036,
+        "coverage": 1.0,
+        "duration_hours": 236.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 87.60593220338983,
+        "time_above_percent": 12.39406779661017,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.987878922422883,
+        "nocturnal_mean_utc": 6.409769011332985,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2023",
+      "recording_id": "2023_0_20210812",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 541,
+        "unit": "mmol/L",
+        "mean": 9.324028932668224,
+        "median": 8.791111209776782,
+        "sd": 2.508382287679611,
+        "cv_percent": 26.902343458964324,
+        "coverage": 0.994475138121547,
+        "duration_hours": 135.75,
+        "gaps_over_15min": 1,
+        "time_below_percent": 0.37105751391465674,
+        "time_in_range_percent": 66.97588126159555,
+        "time_above_percent": 32.6530612244898,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 13.086767823644982,
+        "nocturnal_mean_utc": 9.16850739807528,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2024",
+      "recording_id": "2024_0_20210429",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 729,
+        "unit": "mmol/L",
+        "mean": 6.114393800178173,
+        "median": 5.694242488150869,
+        "sd": 1.7734994338037375,
+        "cv_percent": 29.00531911686908,
+        "coverage": 1.0,
+        "duration_hours": 182.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 6.593406593406593,
+        "time_in_range_percent": 89.97252747252747,
+        "time_above_percent": 3.434065934065934,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.890000110998878,
+        "nocturnal_mean_utc": 5.385179984682154,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2025",
+      "recording_id": "2025_0_20210506",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 761,
+        "unit": "mmol/L",
+        "mean": 10.006439539428458,
+        "median": 9.790101119978688,
+        "sd": 3.0742689973897304,
+        "cv_percent": 30.722905837547533,
+        "coverage": 1.0,
+        "duration_hours": 190.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 52.36842105263158,
+        "time_above_percent": 47.63157894736842,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.68515167996803,
+        "nocturnal_mean_utc": 7.621980830493612,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2026",
+      "recording_id": "2026_0_20210916",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1136,
+        "unit": "mmol/L",
+        "mean": 7.948301412296581,
+        "median": 7.692222308554683,
+        "sd": 2.3005918123862767,
+        "cv_percent": 28.944446027513496,
+        "coverage": 1.0,
+        "duration_hours": 283.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 1.145374449339207,
+        "time_in_range_percent": 82.6431718061674,
+        "time_above_percent": 16.211453744493394,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.98686883262479,
+        "nocturnal_mean_utc": 6.613798825631861,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2027",
+      "recording_id": "2027_0_20210521",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1133,
+        "unit": "mmol/L",
+        "mean": 8.391603417797537,
+        "median": 8.191717263655637,
+        "sd": 1.8182812043863998,
+        "cv_percent": 21.667863861750828,
+        "coverage": 1.0,
+        "duration_hours": 283.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 86.39575971731449,
+        "time_above_percent": 13.604240282685513,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.187676904463265,
+        "nocturnal_mean_utc": 7.988450566649277,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2028",
+      "recording_id": "2028_0_20210426",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 823,
+        "unit": "mmol/L",
+        "mean": 6.954329275247589,
+        "median": 6.693232398352777,
+        "sd": 1.7964698838293938,
+        "cv_percent": 25.832396090641478,
+        "coverage": 1.0,
+        "duration_hours": 205.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.6082725060827251,
+        "time_in_range_percent": 93.91727493917276,
+        "time_above_percent": 5.474452554744525,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.988889012220978,
+        "nocturnal_mean_utc": 6.455972294679824,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2029",
+      "recording_id": "2029_0_20210526",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 832,
+        "unit": "mmol/L",
+        "mean": 6.370001528369179,
+        "median": 6.0938384522316325,
+        "sd": 2.0553810668605936,
+        "cv_percent": 32.26657101582837,
+        "coverage": 0.984441636392355,
+        "duration_hours": 211.03333333333333,
+        "gaps_over_15min": 1,
+        "time_below_percent": 10.240963855421686,
+        "time_in_range_percent": 84.09638554216868,
+        "time_above_percent": 5.662650602409639,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.487373877523835,
+        "nocturnal_mean_utc": 5.298808982029281,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2030",
+      "recording_id": "2030_0_20210531",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 946,
+        "unit": "mmol/L",
+        "mean": 7.872695221507651,
+        "median": 7.392525335494111,
+        "sd": 2.777381694097237,
+        "cv_percent": 35.278663989298416,
+        "coverage": 1.0,
+        "duration_hours": 236.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 1.693121693121693,
+        "time_in_range_percent": 77.77777777777777,
+        "time_above_percent": 20.52910052910053,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.785050670988223,
+        "nocturnal_mean_utc": 5.985198299497175,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2031",
+      "recording_id": "2031_0_20210601",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 922,
+        "unit": "mmol/L",
+        "mean": 9.959994414902397,
+        "median": 9.740151624468592,
+        "sd": 2.7591026578693914,
+        "cv_percent": 27.70184944824017,
+        "coverage": 1.0,
+        "duration_hours": 230.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.3257328990228013,
+        "time_in_range_percent": 53.420195439739416,
+        "time_above_percent": 46.25407166123779,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.984848653028603,
+        "nocturnal_mean_utc": 9.256057763816584,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2032",
+      "recording_id": "2032_0_20210727",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 281,
+        "unit": "mmol/L",
+        "mean": 8.70827681508744,
+        "median": 8.191717263655637,
+        "sd": 2.598456242325597,
+        "cv_percent": 29.838925627899965,
+        "coverage": 1.0,
+        "duration_hours": 70.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 70.35714285714286,
+        "time_above_percent": 29.642857142857142,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.087777913443073,
+        "nocturnal_mean_utc": 6.8125561931824485,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2033",
+      "recording_id": "2033_0_20210615",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 726,
+        "unit": "mmol/L",
+        "mean": 9.19373441600967,
+        "median": 8.491414236716208,
+        "sd": 2.990802564672691,
+        "cv_percent": 32.530878415028006,
+        "coverage": 1.0,
+        "duration_hours": 181.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 64.96551724137932,
+        "time_above_percent": 35.03448275862069,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.58525268894784,
+        "nocturnal_mean_utc": 7.898784284778723,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2034",
+      "recording_id": "2034_0_20210624",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 387,
+        "unit": "mmol/L",
+        "mean": 8.426105594007918,
+        "median": 8.391515245696018,
+        "sd": 2.0749390676173634,
+        "cv_percent": 24.625125385242274,
+        "coverage": 1.0,
+        "duration_hours": 96.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 79.79274611398964,
+        "time_above_percent": 20.207253886010363,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.390505155897927,
+        "nocturnal_mean_utc": 7.574632871208,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2035",
+      "recording_id": "2035_0_20210629",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 247,
+        "unit": "mmol/L",
+        "mean": 6.618004818070366,
+        "median": 6.693232398352777,
+        "sd": 1.4402277334841396,
+        "cv_percent": 21.76226480753865,
+        "coverage": 1.0,
+        "duration_hours": 61.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.845528455284553,
+        "time_in_range_percent": 96.34146341463415,
+        "time_above_percent": 0.8130081300813008,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 6.992929371413347,
+        "nocturnal_mean_utc": 6.342198443795717,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2036",
+      "recording_id": "2036_0_20210803",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 531,
+        "unit": "mmol/L",
+        "mean": 11.979412906234732,
+        "median": 12.187676904463265,
+        "sd": 2.2049935823079996,
+        "cv_percent": 18.406524589868692,
+        "coverage": 1.0,
+        "duration_hours": 132.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 21.32075471698113,
+        "time_above_percent": 78.67924528301887,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.788080940382503,
+        "nocturnal_mean_utc": 11.640313682831803,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2037",
+      "recording_id": "2037_0_20201221",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1338,
+        "unit": "mmol/L",
+        "mean": 6.944846448979117,
+        "median": 6.393535425292205,
+        "sd": 1.6877478617509203,
+        "cv_percent": 24.302162389767695,
+        "coverage": 1.0,
+        "duration_hours": 334.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 91.99700822737472,
+        "time_above_percent": 8.00299177262528,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.390505155897927,
+        "nocturnal_mean_utc": 5.710297683136257,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2038",
+      "recording_id": "2038_0_20210608",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 546,
+        "unit": "mmol/L",
+        "mean": 7.720215981862539,
+        "median": 7.092828362433539,
+        "sd": 2.1904925411798457,
+        "cv_percent": 28.373461912543263,
+        "coverage": 1.0,
+        "duration_hours": 136.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 86.23853211009174,
+        "time_above_percent": 13.761467889908257,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 13.985858742826696,
+        "nocturnal_mean_utc": 6.53852771087012,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2039",
+      "recording_id": "2039_0_20210615",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 633,
+        "unit": "mmol/L",
+        "mean": 9.164351515879073,
+        "median": 8.791111209776782,
+        "sd": 2.412018367941996,
+        "cv_percent": 26.319574972246446,
+        "coverage": 1.0,
+        "duration_hours": 158.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 65.66455696202532,
+        "time_above_percent": 34.335443037974684,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.587272868544026,
+        "nocturnal_mean_utc": 7.438907009896344,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2040",
+      "recording_id": "2040_0_20210729",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1024,
+        "unit": "mmol/L",
+        "mean": 6.603869629041746,
+        "median": 6.193737443251822,
+        "sd": 2.0998021801093767,
+        "cv_percent": 31.796541998271827,
+        "coverage": 0.9990234375,
+        "duration_hours": 256.0,
+        "gaps_over_15min": 1,
+        "time_below_percent": 5.088062622309198,
+        "time_in_range_percent": 87.67123287671232,
+        "time_above_percent": 7.240704500978474,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.587272868544026,
+        "nocturnal_mean_utc": 5.864146453938997,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2041",
+      "recording_id": "2041_0_20210813",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 392,
+        "unit": "mmol/L",
+        "mean": 10.954739867331423,
+        "median": 10.289596075079642,
+        "sd": 2.829209052394071,
+        "cv_percent": 25.826346281678223,
+        "coverage": 1.0,
+        "duration_hours": 97.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 44.75703324808184,
+        "time_above_percent": 55.24296675191816,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.287575895483457,
+        "nocturnal_mean_utc": 7.977350678758145,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2042",
+      "recording_id": "2042_0_20211019",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 400,
+        "unit": "mmol/L",
+        "mean": 8.396010700291928,
+        "median": 7.742171804064778,
+        "sd": 3.074570592111177,
+        "cv_percent": 36.61942203103999,
+        "coverage": 1.0,
+        "duration_hours": 99.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 77.44360902255639,
+        "time_above_percent": 22.55639097744361,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 16.683131500371847,
+        "nocturnal_mean_utc": 7.141737243453839,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2043",
+      "recording_id": "2043_0_20210513",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 825,
+        "unit": "mmol/L",
+        "mean": 7.6279236852435055,
+        "median": 7.19272735345373,
+        "sd": 2.399179686345566,
+        "cv_percent": 31.45259162708806,
+        "coverage": 1.0,
+        "duration_hours": 206.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 1.4563106796116505,
+        "time_in_range_percent": 82.8883495145631,
+        "time_above_percent": 15.655339805825243,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.788080940382502,
+        "nocturnal_mean_utc": 6.6187706504164305,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2044",
+      "recording_id": "2044_0_20211101",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 641,
+        "unit": "mmol/L",
+        "mean": 8.351462140091979,
+        "median": 7.092828362433539,
+        "sd": 3.911188150606065,
+        "cv_percent": 46.83237599593536,
+        "coverage": 1.0,
+        "duration_hours": 160.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 1.09375,
+        "time_in_range_percent": 70.3125,
+        "time_above_percent": 28.59375,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 18.781010311795853,
+        "nocturnal_mean_utc": 6.978063450130581,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2045",
+      "recording_id": "2045_0_20201216",
+      "metrics": {
+        "status": "quarantined_missing_explicit_unit"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2046",
+      "recording_id": "2046_0_20201216",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1147,
+        "unit": "mmol/L",
+        "mean": 6.217863006035253,
+        "median": 5.694242488150869,
+        "sd": 1.739972857898177,
+        "cv_percent": 27.983454383110484,
+        "coverage": 1.0,
+        "duration_hours": 286.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.268760907504363,
+        "time_in_range_percent": 92.40837696335079,
+        "time_above_percent": 5.322862129144852,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.189697084059452,
+        "nocturnal_mean_utc": 5.341474176110821,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2047",
+      "recording_id": "2047_0_20210420",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1217,
+        "unit": "mmol/L",
+        "mean": 5.396515585578781,
+        "median": 5.094848542029725,
+        "sd": 1.142073032582586,
+        "cv_percent": 21.163156382510433,
+        "coverage": 1.0,
+        "duration_hours": 304.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.8782894736842106,
+        "time_in_range_percent": 97.1217105263158,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 5.69424248815087,
+        "nocturnal_mean_utc": 4.51338518404041,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2048",
+      "recording_id": "2048_0_20210426",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1235,
+        "unit": "mmol/L",
+        "mean": 7.643364826306753,
+        "median": 7.592323317534493,
+        "sd": 1.894981973062475,
+        "cv_percent": 24.792509792812332,
+        "coverage": 1.0,
+        "duration_hours": 308.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.4311183144246353,
+        "time_in_range_percent": 86.38573743922204,
+        "time_above_percent": 11.183144246353322,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.48838396732193,
+        "nocturnal_mean_utc": 7.376195692731194,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2049",
+      "recording_id": "2049_0_20210426",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1133,
+        "unit": "mmol/L",
+        "mean": 10.40078109509417,
+        "median": 9.290606164877735,
+        "sd": 4.31204962189002,
+        "cv_percent": 41.45890181194107,
+        "coverage": 1.0,
+        "duration_hours": 283.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.4416961130742049,
+        "time_in_range_percent": 56.360424028268554,
+        "time_above_percent": 43.197879858657245,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 19.580202239957373,
+        "nocturnal_mean_utc": 8.567379094471145,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2050",
+      "recording_id": "2050_0_20210510",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1278,
+        "unit": "mmol/L",
+        "mean": 7.444429036618843,
+        "median": 6.992929371413348,
+        "sd": 1.9651132655148162,
+        "cv_percent": 26.397098499408138,
+        "coverage": 1.0,
+        "duration_hours": 319.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.07830853563038372,
+        "time_in_range_percent": 87.39232576350823,
+        "time_above_percent": 12.529365700861394,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.89000011099888,
+        "nocturnal_mean_utc": 5.871627235026464,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2051",
+      "recording_id": "2051_0_20210512",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1218,
+        "unit": "mmol/L",
+        "mean": 6.314551247662941,
+        "median": 5.894040470191251,
+        "sd": 1.5847859192557177,
+        "cv_percent": 25.09736412135792,
+        "coverage": 1.0,
+        "duration_hours": 304.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 1.0682004930156122,
+        "time_in_range_percent": 94.74116680361544,
+        "time_above_percent": 4.19063270336894,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.390505155897925,
+        "nocturnal_mean_utc": 6.393870656805696,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2052",
+      "recording_id": "2052_0_20210511",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1249,
+        "unit": "mmol/L",
+        "mean": 8.66473778638855,
+        "median": 8.291616254675828,
+        "sd": 3.034834738015554,
+        "cv_percent": 35.0251191996021,
+        "coverage": 1.0,
+        "duration_hours": 312.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 3.6858974358974357,
+        "time_in_range_percent": 65.30448717948718,
+        "time_above_percent": 31.009615384615383,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 15.784040581190128,
+        "nocturnal_mean_utc": 7.1446989923863296,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2053",
+      "recording_id": "2053_0_20210518",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1222,
+        "unit": "mmol/L",
+        "mean": 9.704998951687346,
+        "median": 9.390505155897925,
+        "sd": 3.2613521130646697,
+        "cv_percent": 33.604868267375124,
+        "coverage": 1.0,
+        "duration_hours": 305.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.4095004095004095,
+        "time_in_range_percent": 59.21375921375921,
+        "time_above_percent": 40.37674037674038,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 19.180606275876613,
+        "nocturnal_mean_utc": 7.3502603777548,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2054",
+      "recording_id": "2054_0_20210524",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 525,
+        "unit": "mmol/L",
+        "mean": 5.234326561873154,
+        "median": 4.994949551009535,
+        "sd": 1.0483272720712344,
+        "cv_percent": 20.02793023475556,
+        "coverage": 1.0,
+        "duration_hours": 131.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.3816793893129771,
+        "time_in_range_percent": 98.47328244274809,
+        "time_above_percent": 1.1450381679389312,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.392525335494112,
+        "nocturnal_mean_utc": 4.9291827152545755,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2055",
+      "recording_id": "2055_0_20210524",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1045,
+        "unit": "mmol/L",
+        "mean": 7.771376724406088,
+        "median": 7.4924243265143025,
+        "sd": 1.3967048007359388,
+        "cv_percent": 17.972424324117156,
+        "coverage": 1.0,
+        "duration_hours": 261.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 91.7624521072797,
+        "time_above_percent": 8.237547892720306,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.4924243265143025,
+        "nocturnal_mean_utc": 6.642904497573666,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2055",
+      "recording_id": "2055_1_20201207",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 7.715947386332443,
+        "median": 7.292626344473921,
+        "sd": 1.4969322617164988,
+        "cv_percent": 19.400498561823696,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 90.50822122571002,
+        "time_above_percent": 9.491778774289985,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.391515245696016,
+        "nocturnal_mean_utc": 6.540708045991592,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2056",
+      "recording_id": "2056_0_20210524",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 567,
+        "unit": "mmol/L",
+        "mean": 4.610682003540335,
+        "median": 4.395555604888391,
+        "sd": 1.1529454297244426,
+        "cv_percent": 25.005962867080136,
+        "coverage": 1.0,
+        "duration_hours": 141.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 21.908127208480565,
+        "time_in_range_percent": 77.73851590106007,
+        "time_above_percent": 0.35335689045936397,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.491414236716208,
+        "nocturnal_mean_utc": 3.7940804297876585,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2057",
+      "recording_id": "2057_0_20210525",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1225,
+        "unit": "mmol/L",
+        "mean": 7.646798848964277,
+        "median": 7.092828362433539,
+        "sd": 2.63660782485108,
+        "cv_percent": 34.47988991116454,
+        "coverage": 1.0,
+        "duration_hours": 306.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.5326797385620914,
+        "time_in_range_percent": 80.22875816993464,
+        "time_above_percent": 17.23856209150327,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.585252688947842,
+        "nocturnal_mean_utc": 5.721778748496178,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2058",
+      "recording_id": "2058_0_20210524",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1282,
+        "unit": "mmol/L",
+        "mean": 6.3863663869350615,
+        "median": 5.993939461211442,
+        "sd": 1.2406668196886537,
+        "cv_percent": 19.426803044478525,
+        "coverage": 1.0,
+        "duration_hours": 320.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 1.014832162373146,
+        "time_in_range_percent": 97.42388758782201,
+        "time_above_percent": 1.56128024980484,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.891010200796972,
+        "nocturnal_mean_utc": 5.546635325137062,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2059",
+      "recording_id": "2059_0_20210525",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1257,
+        "unit": "mmol/L",
+        "mean": 7.895278730238524,
+        "median": 7.792121299574874,
+        "sd": 2.0817496118065244,
+        "cv_percent": 26.36701860611364,
+        "coverage": 1.0,
+        "duration_hours": 314.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 1.035031847133758,
+        "time_in_range_percent": 81.28980891719745,
+        "time_above_percent": 17.67515923566879,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.289596075079642,
+        "nocturnal_mean_utc": 5.658061122813429,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2060",
+      "recording_id": "2060_0_20201214",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1333,
+        "unit": "mmol/L",
+        "mean": 6.039504792449458,
+        "median": 5.894040470191251,
+        "sd": 1.5416251415906463,
+        "cv_percent": 25.525687859673102,
+        "coverage": 1.0,
+        "duration_hours": 333.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 5.7807807807807805,
+        "time_in_range_percent": 93.3933933933934,
+        "time_above_percent": 0.8258258258258259,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.690202128958497,
+        "nocturnal_mean_utc": 4.648870903546731,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2061",
+      "recording_id": "2061_0_20210601",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 934,
+        "unit": "mmol/L",
+        "mean": 6.911534154961138,
+        "median": 6.7931313893729675,
+        "sd": 1.6444797594591802,
+        "cv_percent": 23.79326677100718,
+        "coverage": 1.0,
+        "duration_hours": 233.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 3.536977491961415,
+        "time_in_range_percent": 92.17577706323686,
+        "time_above_percent": 4.287245444801715,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.590303137938307,
+        "nocturnal_mean_utc": 6.107158317700991,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2062",
+      "recording_id": "2062_0_20210601",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1205,
+        "unit": "mmol/L",
+        "mean": 6.481330472172189,
+        "median": 5.894040470191251,
+        "sd": 1.858960740093822,
+        "cv_percent": 28.68177680609456,
+        "coverage": 1.0,
+        "duration_hours": 301.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 1.5780730897009967,
+        "time_in_range_percent": 92.0265780730897,
+        "time_above_percent": 6.395348837209302,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.38848497630174,
+        "nocturnal_mean_utc": 5.170578422319225,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2063",
+      "recording_id": "2063_0_20210608",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1223,
+        "unit": "mmol/L",
+        "mean": 6.6965814242169035,
+        "median": 6.193737443251822,
+        "sd": 1.7873710624713668,
+        "cv_percent": 26.69079862163225,
+        "coverage": 1.0,
+        "duration_hours": 305.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.5728314238952537,
+        "time_in_range_percent": 93.69885433715221,
+        "time_above_percent": 5.728314238952537,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.98989910201907,
+        "nocturnal_mean_utc": 5.199230180082873,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2064",
+      "recording_id": "2064_0_20210608",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1220,
+        "unit": "mmol/L",
+        "mean": 7.722765196792825,
+        "median": 7.19272735345373,
+        "sd": 1.9865825940261206,
+        "cv_percent": 25.723721276041456,
+        "coverage": 1.0,
+        "duration_hours": 304.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.41017227235438886,
+        "time_in_range_percent": 86.13617719442166,
+        "time_above_percent": 13.453650533223954,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 13.08676782364498,
+        "nocturnal_mean_utc": 6.166521371980296,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2065",
+      "recording_id": "2065_0_20210615",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 847,
+        "unit": "mmol/L",
+        "mean": 8.965904957937257,
+        "median": 8.191717263655637,
+        "sd": 3.684507291253944,
+        "cv_percent": 41.094650328544425,
+        "coverage": 1.0,
+        "duration_hours": 211.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.8274231678486997,
+        "time_in_range_percent": 65.01182033096927,
+        "time_above_percent": 34.160756501182036,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 19.78000022199776,
+        "nocturnal_mean_utc": 6.414810210416874,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2066",
+      "recording_id": "2066_0_20210615",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1220,
+        "unit": "mmol/L",
+        "mean": 5.614405179753586,
+        "median": 5.3945455150902974,
+        "sd": 1.607153713475871,
+        "cv_percent": 28.625538450119635,
+        "coverage": 1.0,
+        "duration_hours": 304.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 16.16078753076292,
+        "time_in_range_percent": 83.51107465135357,
+        "time_above_percent": 0.3281378178835111,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.091818272635447,
+        "nocturnal_mean_utc": 4.093297119237557,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2067",
+      "recording_id": "2067_0_20210615",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1224,
+        "unit": "mmol/L",
+        "mean": 5.923748993664576,
+        "median": 5.494444506110488,
+        "sd": 1.367288567669952,
+        "cv_percent": 23.08147372774,
+        "coverage": 1.0,
+        "duration_hours": 305.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.8176614881439084,
+        "time_in_range_percent": 97.79231398201145,
+        "time_above_percent": 1.3900245298446443,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.191717263655638,
+        "nocturnal_mean_utc": 5.1768169449180865,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2068",
+      "recording_id": "2068_0_20210616",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1264,
+        "unit": "mmol/L",
+        "mean": 7.296499011056191,
+        "median": 6.893030380393158,
+        "sd": 1.873560911887837,
+        "cv_percent": 25.677532595411577,
+        "coverage": 1.0,
+        "duration_hours": 315.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.4750593824228028,
+        "time_in_range_percent": 90.73634204275534,
+        "time_above_percent": 8.788598574821853,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.887979931402693,
+        "nocturnal_mean_utc": 6.422352441932643,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2069",
+      "recording_id": "2069_0_20210621",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1243,
+        "unit": "mmol/L",
+        "mean": 12.312892212596376,
+        "median": 11.887979931402691,
+        "sd": 2.3067569355553044,
+        "cv_percent": 18.734484926258336,
+        "coverage": 1.0,
+        "duration_hours": 310.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 15.780998389694043,
+        "time_above_percent": 84.21900161030595,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.98686883262479,
+        "nocturnal_mean_utc": 10.464419309364976,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2069",
+      "recording_id": "2069_1_20210705",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1244,
+        "unit": "mmol/L",
+        "mean": 9.880283247724405,
+        "median": 9.590303137938307,
+        "sd": 2.412713152213251,
+        "cv_percent": 24.419473528443017,
+        "coverage": 1.0,
+        "duration_hours": 310.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 57.11987127916331,
+        "time_above_percent": 42.88012872083669,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 13.186666814665172,
+        "nocturnal_mean_utc": 8.730915663905641,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2069",
+      "recording_id": "2069_2_20210825",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1237,
+        "unit": "mmol/L",
+        "mean": 9.50001447830971,
+        "median": 9.590303137938307,
+        "sd": 3.19417213439555,
+        "cv_percent": 33.62281333032108,
+        "coverage": 1.0,
+        "duration_hours": 309.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 3.559870550161812,
+        "time_in_range_percent": 51.29449838187702,
+        "time_above_percent": 45.14563106796116,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 16.982828473432416,
+        "nocturnal_mean_utc": 10.30419170688454,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2070",
+      "recording_id": "2070_0_20210629",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1230,
+        "unit": "mmol/L",
+        "mean": 7.484627332093214,
+        "median": 7.092828362433539,
+        "sd": 1.627828602028411,
+        "cv_percent": 21.748959965561287,
+        "coverage": 1.0,
+        "duration_hours": 307.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.08136696501220504,
+        "time_in_range_percent": 92.18877135882832,
+        "time_above_percent": 7.729861676159479,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.088788003241168,
+        "nocturnal_mean_utc": 6.5206504875839215,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2071",
+      "recording_id": "2071_0_20210705",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1292,
+        "unit": "mmol/L",
+        "mean": 8.119112656404894,
+        "median": 7.792121299574874,
+        "sd": 1.8456363125284942,
+        "cv_percent": 22.731995362480088,
+        "coverage": 1.0,
+        "duration_hours": 322.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 85.90240123934935,
+        "time_above_percent": 14.097598760650659,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.28858598528155,
+        "nocturnal_mean_utc": 6.434839815810167,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2072",
+      "recording_id": "2072_0_20210706",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1220,
+        "unit": "mmol/L",
+        "mean": 6.588993533132529,
+        "median": 6.0938384522316325,
+        "sd": 1.9750839089743415,
+        "cv_percent": 29.97550231370997,
+        "coverage": 1.0,
+        "duration_hours": 304.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.543068088597211,
+        "time_in_range_percent": 90.23789991796555,
+        "time_above_percent": 7.219031993437244,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.884949662008413,
+        "nocturnal_mean_utc": 5.7253008283077875,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2073",
+      "recording_id": "2073_0_20210703",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 9.161013523053933,
+        "median": 9.290606164877735,
+        "sd": 2.975489004384492,
+        "cv_percent": 32.47991062229736,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.523168908819133,
+        "time_in_range_percent": 59.04334828101644,
+        "time_above_percent": 40.43348281016443,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 15.684141590169938,
+        "nocturnal_mean_utc": 6.1595458243014605,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2074",
+      "recording_id": "2074_0_20210707",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1145,
+        "unit": "mmol/L",
+        "mean": 6.961781825741552,
+        "median": 6.293636434272014,
+        "sd": 2.116796304392764,
+        "cv_percent": 30.40595579375669,
+        "coverage": 1.0,
+        "duration_hours": 286.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.5244755244755245,
+        "time_in_range_percent": 88.02447552447552,
+        "time_above_percent": 11.451048951048952,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.389495066099832,
+        "nocturnal_mean_utc": 6.765381669645136,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2074",
+      "recording_id": "2074_1_20210720",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 978,
+        "unit": "mmol/L",
+        "mean": 5.601085146831428,
+        "median": 5.2946465240701075,
+        "sd": 1.2341294577667556,
+        "cv_percent": 22.033756413521246,
+        "coverage": 1.0,
+        "duration_hours": 244.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.8188331627430911,
+        "time_in_range_percent": 98.36233367451382,
+        "time_above_percent": 0.8188331627430911,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.090808182837351,
+        "nocturnal_mean_utc": 5.2421995537845065,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2075",
+      "recording_id": "2075_0_20210720",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 938,
+        "unit": "mmol/L",
+        "mean": 5.048839625056674,
+        "median": 5.194747533049916,
+        "sd": 1.6858133212856519,
+        "cv_percent": 33.39011429317738,
+        "coverage": 1.0,
+        "duration_hours": 234.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 24.119530416221984,
+        "time_in_range_percent": 75.66702241195304,
+        "time_above_percent": 0.21344717182497333,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.091818272635447,
+        "nocturnal_mean_utc": 4.236965956643838,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2076",
+      "recording_id": "2076_0_20210720",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1218,
+        "unit": "mmol/L",
+        "mean": 8.7507579227637,
+        "median": 8.091818272635447,
+        "sd": 3.3018095772904155,
+        "cv_percent": 37.73169828754244,
+        "coverage": 1.0,
+        "duration_hours": 304.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 68.69350862777321,
+        "time_above_percent": 31.306491372226787,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 16.68313150037185,
+        "nocturnal_mean_utc": 7.301911827613617,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2077",
+      "recording_id": "2077_0_20210803",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1023,
+        "unit": "mmol/L",
+        "mean": 3.8182312305859782,
+        "median": 3.096868721625911,
+        "sd": 1.7589700600007925,
+        "cv_percent": 46.067667298683894,
+        "coverage": 1.0,
+        "duration_hours": 255.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 68.39530332681018,
+        "time_in_range_percent": 31.40900195694716,
+        "time_above_percent": 0.19569471624266144,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.191717263655637,
+        "nocturnal_mean_utc": 2.5860216084544816,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2078",
+      "recording_id": "2078_0_20210803",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 7.306652491084672,
+        "median": 6.7931313893729675,
+        "sd": 1.8994195825382463,
+        "cv_percent": 25.995756399470935,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 89.46188340807174,
+        "time_above_percent": 10.538116591928251,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.690202128958497,
+        "nocturnal_mean_utc": 5.8482534326403295,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2078",
+      "recording_id": "2078_1_20210817",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1333,
+        "unit": "mmol/L",
+        "mean": 5.912776214943725,
+        "median": 5.594343497130679,
+        "sd": 1.3597078032363965,
+        "cv_percent": 22.99609783640928,
+        "coverage": 1.0,
+        "duration_hours": 333.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.22522522522522523,
+        "time_in_range_percent": 98.42342342342343,
+        "time_above_percent": 1.3513513513513513,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.991919281615257,
+        "nocturnal_mean_utc": 4.8543179356745645,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2079",
+      "recording_id": "2079_0_20210809",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1333,
+        "unit": "mmol/L",
+        "mean": 6.508198183177345,
+        "median": 6.193737443251822,
+        "sd": 2.266404322054804,
+        "cv_percent": 34.82383692483578,
+        "coverage": 1.0,
+        "duration_hours": 333.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 10.285285285285285,
+        "time_in_range_percent": 81.23123123123123,
+        "time_above_percent": 8.483483483483484,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 13.386464796705553,
+        "nocturnal_mean_utc": 5.0550078729919115,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2080",
+      "recording_id": "2080_0_20210816",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1329,
+        "unit": "mmol/L",
+        "mean": 5.802710692847736,
+        "median": 5.094848542029725,
+        "sd": 2.0264235058898237,
+        "cv_percent": 34.922015126267425,
+        "coverage": 0.9977460555972952,
+        "duration_hours": 332.75,
+        "gaps_over_15min": 2,
+        "time_below_percent": 7.541478129713424,
+        "time_in_range_percent": 87.10407239819004,
+        "time_above_percent": 5.3544494720965305,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.687171859564218,
+        "nocturnal_mean_utc": 4.535295264946395,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2081",
+      "recording_id": "2081_0_20210817",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1221,
+        "unit": "mmol/L",
+        "mean": 7.841784434340849,
+        "median": 7.4924243265143025,
+        "sd": 1.9091315869790373,
+        "cv_percent": 24.345626980238606,
+        "coverage": 1.0,
+        "duration_hours": 305.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.16393442622950818,
+        "time_in_range_percent": 86.55737704918033,
+        "time_above_percent": 13.278688524590164,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.488383967321932,
+        "nocturnal_mean_utc": 6.784806473454618,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2082",
+      "recording_id": "2082_0_20210907",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1047,
+        "unit": "mmol/L",
+        "mean": 7.739738734082912,
+        "median": 7.292626344473921,
+        "sd": 2.0290994686266597,
+        "cv_percent": 26.216640358818125,
+        "coverage": 1.0,
+        "duration_hours": 261.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.09560229445506692,
+        "time_in_range_percent": 87.95411089866157,
+        "time_above_percent": 11.950286806883366,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 13.985858742826696,
+        "nocturnal_mean_utc": 6.86805563263811,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2083",
+      "recording_id": "2083_0_20201214",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1331,
+        "unit": "mmol/L",
+        "mean": 6.539818771271432,
+        "median": 6.193737443251822,
+        "sd": 1.6734447078629846,
+        "cv_percent": 25.588548649302155,
+        "coverage": 1.0,
+        "duration_hours": 332.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.6315789473684212,
+        "time_in_range_percent": 93.83458646616542,
+        "time_above_percent": 3.5338345864661656,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.188686994261358,
+        "nocturnal_mean_utc": 5.4736322163146145,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2084",
+      "recording_id": "2084_0_20211013",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 663,
+        "unit": "mmol/L",
+        "mean": 5.802730080208995,
+        "median": 5.2946465240701075,
+        "sd": 2.0042103954478567,
+        "cv_percent": 34.53909397377436,
+        "coverage": 0.9969879518072289,
+        "duration_hours": 166.0,
+        "gaps_over_15min": 1,
+        "time_below_percent": 11.649016641452345,
+        "time_in_range_percent": 83.66111951588502,
+        "time_above_percent": 4.689863842662632,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.387474886503647,
+        "nocturnal_mean_utc": 5.063927425761571,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2085",
+      "recording_id": "2085_0_20200907",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 4.916164387068294,
+        "median": 4.6952525779489624,
+        "sd": 0.9281110589206829,
+        "cv_percent": 18.878763724053435,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 9.715994020926756,
+        "time_in_range_percent": 90.28400597907324,
+        "time_above_percent": 0.0,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.492424326514302,
+        "nocturnal_mean_utc": 4.2691952739848755,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2086",
+      "recording_id": "2086_0_20200914",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1338,
+        "unit": "mmol/L",
+        "mean": 8.747732051493724,
+        "median": 8.191717263655637,
+        "sd": 3.227752757191681,
+        "cv_percent": 36.898166727003535,
+        "coverage": 1.0,
+        "duration_hours": 334.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 1.5706806282722514,
+        "time_in_range_percent": 67.38967838444279,
+        "time_above_percent": 31.039640987284965,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 15.284545626089177,
+        "nocturnal_mean_utc": 5.924366949608094,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2087",
+      "recording_id": "2087_0_20201012",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 5.666040980603721,
+        "median": 5.3945455150902974,
+        "sd": 1.254109894924917,
+        "cv_percent": 22.133794994036393,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.391629297458894,
+        "time_in_range_percent": 97.08520179372198,
+        "time_above_percent": 0.523168908819133,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 7.991919281615255,
+        "nocturnal_mean_utc": 4.67057514861957,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2088",
+      "recording_id": "2088_0_20201123",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1332,
+        "unit": "mmol/L",
+        "mean": 8.615237986096341,
+        "median": 8.191717263655637,
+        "sd": 1.8882896639543685,
+        "cv_percent": 21.918020918305164,
+        "coverage": 1.0,
+        "duration_hours": 332.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 81.29226145755071,
+        "time_above_percent": 18.707738542449285,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 13.686161769766123,
+        "nocturnal_mean_utc": 7.407688575202534,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2089",
+      "recording_id": "2089_0_20201019",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1334,
+        "unit": "mmol/L",
+        "mean": 7.730863897285132,
+        "median": 6.893030380393158,
+        "sd": 2.6452681186078473,
+        "cv_percent": 34.21697954787166,
+        "coverage": 1.0,
+        "duration_hours": 333.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.8252063015753939,
+        "time_in_range_percent": 81.62040510127532,
+        "time_above_percent": 17.554388597149288,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 16.982828473432416,
+        "nocturnal_mean_utc": 6.141706718762141,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2090",
+      "recording_id": "2090_0_20201130",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1330,
+        "unit": "mmol/L",
+        "mean": 11.165402267031089,
+        "median": 10.789091030180595,
+        "sd": 2.4403930437116474,
+        "cv_percent": 21.856740897885757,
+        "coverage": 1.0,
+        "duration_hours": 332.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 37.246049661399546,
+        "time_above_percent": 62.753950338600454,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 14.185656724867076,
+        "nocturnal_mean_utc": 9.573058669250296,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2091",
+      "recording_id": "2091_0_20201029",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 7.364323827946963,
+        "median": 6.992929371413348,
+        "sd": 2.215448188095076,
+        "cv_percent": 30.08352484022558,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 2.1674140508221225,
+        "time_in_range_percent": 83.25859491778775,
+        "time_above_percent": 14.573991031390134,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.188686994261356,
+        "nocturnal_mean_utc": 5.680863158996379,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2092",
+      "recording_id": "2092_0_20201109",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1333,
+        "unit": "mmol/L",
+        "mean": 6.3458716906419115,
+        "median": 5.794141479171061,
+        "sd": 1.8716081020383943,
+        "cv_percent": 29.493317754886302,
+        "coverage": 1.0,
+        "duration_hours": 333.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.15015015015015015,
+        "time_in_range_percent": 94.36936936936937,
+        "time_above_percent": 5.48048048048048,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.68717185956422,
+        "nocturnal_mean_utc": 4.844209109202283,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2093",
+      "recording_id": "2093_0_20201109",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1339,
+        "unit": "mmol/L",
+        "mean": 5.726547389653292,
+        "median": 5.3945455150902974,
+        "sd": 1.5724212410745275,
+        "cv_percent": 27.458451560456364,
+        "coverage": 1.0,
+        "duration_hours": 334.5,
+        "gaps_over_15min": 0,
+        "time_below_percent": 9.940209267563528,
+        "time_in_range_percent": 88.49028400597908,
+        "time_above_percent": 1.5695067264573992,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 9.390505155897925,
+        "nocturnal_mean_utc": 4.678008109260953,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2094",
+      "recording_id": "2094_0_20211109",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1338,
+        "unit": "mmol/L",
+        "mean": 8.670530589076028,
+        "median": 8.391515245696018,
+        "sd": 3.4076867970550087,
+        "cv_percent": 39.30194077566996,
+        "coverage": 1.0,
+        "duration_hours": 334.25,
+        "gaps_over_15min": 0,
+        "time_below_percent": 6.806282722513089,
+        "time_in_range_percent": 63.20119670905011,
+        "time_above_percent": 29.9925205684368,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 19.480303248937187,
+        "nocturnal_mean_utc": 8.053761514151565,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2095",
+      "recording_id": "2095_0_20201116",
+      "metrics": {
+        "status": "quarantined_missing_explicit_unit"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2096",
+      "recording_id": "2096_0_20201116",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1328,
+        "unit": "mmol/L",
+        "mean": 8.15169748713249,
+        "median": 7.792121299574874,
+        "sd": 1.9318783956257881,
+        "cv_percent": 23.699093332097657,
+        "coverage": 1.0,
+        "duration_hours": 331.75,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.15071590052750566,
+        "time_in_range_percent": 80.25621703089676,
+        "time_above_percent": 19.593067068575735,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 11.188686994261356,
+        "nocturnal_mean_utc": 6.58352189928596,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2097",
+      "recording_id": "2097_0_20201116",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1337,
+        "unit": "mmol/L",
+        "mean": 9.551673535576722,
+        "median": 9.390505155897925,
+        "sd": 2.3369475351909164,
+        "cv_percent": 24.466367348994762,
+        "coverage": 1.0,
+        "duration_hours": 334.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 59.58083832335329,
+        "time_above_percent": 40.41916167664671,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 12.487373877523838,
+        "nocturnal_mean_utc": 7.208485230013462,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2098",
+      "recording_id": "2098_0_20201106",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1325,
+        "unit": "mmol/L",
+        "mean": 8.011446707029767,
+        "median": 7.692222308554683,
+        "sd": 1.6518538436819867,
+        "cv_percent": 20.618671060153744,
+        "coverage": 1.0,
+        "duration_hours": 331.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 0.0,
+        "time_in_range_percent": 88.29305135951661,
+        "time_above_percent": 11.706948640483384,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 8.89101020079697,
+        "nocturnal_mean_utc": 7.2700301441241155,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    },
+    {
+      "dataset": "shanghai",
+      "subject_id": "shanghai:2099",
+      "recording_id": "2099_0_20201116",
+      "time_basis": "source local naive time assigned UTC analysis axis",
+      "metrics": {
+        "status": "ok",
+        "n": 1329,
+        "unit": "mmol/L",
+        "mean": 5.630574733903991,
+        "median": 5.3945455150902974,
+        "sd": 1.4331156403833982,
+        "cv_percent": 25.452386445632687,
+        "coverage": 1.0,
+        "duration_hours": 332.0,
+        "gaps_over_15min": 0,
+        "time_below_percent": 5.421686746987952,
+        "time_in_range_percent": 92.69578313253012,
+        "time_above_percent": 1.8825301204819278,
+        "range": [
+          3.9,
+          10.0
+        ],
+        "excursion_range": 10.289596075079642,
+        "nocturnal_mean_utc": 4.8766168175987135,
+        "fasting_estimate": null,
+        "fasting_reason": "Requires confirmed fasting interval; overnight alone is insufficient"
+      }
+    }
+  ]
+}

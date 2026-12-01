@@ -1,0 +1,42 @@
+{
+  "research_only": true,
+  "n_train": 600,
+  "n_temporal_holdout": 2170,
+  "features": [
+    "homa_ir",
+    "hba1c_percent",
+    "bmi",
+    "sleep_hours",
+    "age"
+  ],
+  "mae": 2.8105814498897095,
+  "interval95_coverage": 0.9101382488479263,
+  "diagnostics": {
+    "chains": 4,
+    "draws_per_chain": 1000,
+    "max_rhat": 1.0,
+    "min_ess_bulk": 1016.0,
+    "divergences": 0,
+    "prior": "weakly regularizing standardized Normal(0,0.5) slopes; no case-report effects borrowed",
+    "usable_for_research": true
+  },
+  "transport": {
+    "status": "requires_review",
+    "standardized_mean_differences": {
+      "homa_ir": 0.16719525682562225,
+      "hba1c_percent": 0.21731261258073326,
+      "bmi": 0.056145731257085316,
+      "sleep_hours": 0.5010201153883356,
+      "age": 0.09098256861556708
+    },
+    "transfer_validated": false,
+    "limitation": "Marginal similarity does not establish conditional effect or model transportability"
+  },
+  "limitations": [
+    "600-person training subset; unweighted exploratory Student-t regression, not NHANES population inference",
+    "Outcome is depression symptom burden only; do not transfer to bipolar/schizophrenia",
+    "Normal/Student-t continuous score model; not validated diagnostic probability"
+  ],
+  "prediction_release_eligible": false,
+  "release_reason": "Experimental observational model; imperfect calibration and no clinical transport validation"
+}

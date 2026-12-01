@@ -1,0 +1,20 @@
+{
+  "repository": "tcriess/dietry",
+  "branch": "main",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "sha_url": "https://api.github.com/repos/tcriess/dietry/commits{/sha}",
+  "/license": {
+    "sha": "83d3a6d9309c0525bafea157c29daedafc531f6a",
+    "url": "https://github.com/tcriess/dietry/blob/main/LICENSE"
+  },
+  "/readme": {
+    "sha": "d8171c9366d3c725ed41febf5ba63fcf6c96307e",
+    "url": "https://github.com/tcriess/dietry/blob/main/README.md"
+  }
+}

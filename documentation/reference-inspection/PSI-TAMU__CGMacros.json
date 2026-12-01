@@ -1,0 +1,11 @@
+{
+  "repository": "PSI-TAMU/CGMacros",
+  "branch": "main",
+  "license": null,
+  "sha_url": "https://api.github.com/repos/PSI-TAMU/CGMacros/commits{/sha}",
+  "/license": "HTTP Error 404: Not Found",
+  "/readme": {
+    "sha": "33d19090c3d2dd3992b689745fc321de205bf8e4",
+    "url": "https://github.com/PSI-TAMU/CGMacros/blob/main/README.md"
+  }
+}

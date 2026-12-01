@@ -1,0 +1,20 @@
+{
+  "repository": "biobakery/humann",
+  "branch": "master",
+  "license": {
+    "key": "other",
+    "name": "Other",
+    "spdx_id": "NOASSERTION",
+    "url": null,
+    "node_id": "MDc6TGljZW5zZTA="
+  },
+  "sha_url": "https://api.github.com/repos/biobakery/humann/commits{/sha}",
+  "/license": {
+    "sha": "789b6675f26ffe8c726d7df52b38a252cf84ef63",
+    "url": "https://github.com/biobakery/humann/blob/master/LICENSE"
+  },
+  "/readme": {
+    "sha": "12b7721376f18cc8a5ba010b0eb174a821ae0b60",
+    "url": "https://github.com/biobakery/humann/blob/master/readme.md"
+  }
+}

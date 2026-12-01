@@ -1,0 +1,23 @@
+{
+  "synthetic_only": true,
+  "ready": {
+    "status": "ready",
+    "clinical_activation": false
+  },
+  "clinician_workspaces": 3,
+  "patient_isolation": "passed",
+  "reviewed_measurement_visibility": "passed",
+  "real_celery_job_status": "completed",
+  "encrypted_s3_upload_readback": "passed",
+  "upload_id": "29c8de4f-e158-4be4-8dbd-4cf89763c139",
+  "export_top_level_keys": [
+    "schema_version",
+    "synthetic",
+    "patient",
+    "records",
+    "documents"
+  ],
+  "openapi_paths": 104,
+  "production_image_build": "not_verified_VFS_disk_limit",
+  "runtime": "Full development Compose services, read-only host site-packages override and flattened local public images"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "notebook": "01_data_and_rights.ipynb",
+    "status": "executed",
+    "code_cells": 3,
+    "seconds": 58.53
+  },
+  {
+    "notebook": "02_real_world_baselines.ipynb",
+    "status": "executed",
+    "code_cells": 3,
+    "seconds": 10.74
+  },
+  {
+    "notebook": "03_bayesian_and_synthetic.ipynb",
+    "status": "executed",
+    "code_cells": 3,
+    "seconds": 34.98
+  },
+  {
+    "notebook": "04_identification_and_information.ipynb",
+    "status": "executed",
+    "code_cells": 4,
+    "seconds": 1.64
+  }
+]

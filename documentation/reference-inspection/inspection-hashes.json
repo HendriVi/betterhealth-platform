@@ -1,0 +1,98 @@
+[
+  {
+    "file": "NilBrahim__Interpretable-Machine-Learning-for-Postprandial-Glucose-Prediction_readme.txt",
+    "sha256": "a45a71321c5f7ca8622025365b621686728c5e4a07a2830150e47367156bbb19",
+    "bytes": 2016,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "fastapi__full-stack-fastapi-template_readme.txt",
+    "sha256": "0efd6a53be63b7de181bff854f601a87e6be5b4ab39e69ad696505122455931d",
+    "bytes": 3193,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "dmlc__xgboost_readme.txt",
+    "sha256": "e59e190ef0d17e289c86a2b8b76c623f86128d724300fecaec2a4c46075e2367",
+    "bytes": 4608,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "biobakery__humann_readme.txt",
+    "sha256": "96260519b594ae22cba9f28d1f64622de001f2abf11d406c9da572bfaf145727",
+    "bytes": 92687,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "tcriess__dietry_readme.txt",
+    "sha256": "487b96fef0675383a79a036655acd6406481ab61262cf8fc40a14b79693f9bc7",
+    "bytes": 8550,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "PSI-TAMU__CGMacros_readme.txt",
+    "sha256": "8701e9177ed11fc544cf578b36188f3f951d286d5636d4d86fbb94e04cd8e00a",
+    "bytes": 2218,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "science-2.html",
+    "sha256": "d186e3e5eecd4416c7957249c0aade445f1ea7c87129b3d6d033af512b8fe5fd",
+    "bytes": 323512,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "shap__shap_readme.txt",
+    "sha256": "9078dc466e9c9338e47960131b42d474f221415fce2bd3226366afaeb6b9f9f6",
+    "bytes": 22009,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "biobakery__MetaPhlAn_readme.txt",
+    "sha256": "7ef7fc29f86a2d3b8e7de03003bb0b9726ad18b2227f87842acdb774d4736d49",
+    "bytes": 3947,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "catboost__catboost_readme.txt",
+    "sha256": "9c874adb3b5ce9e14a0de3f6b646b11b13532b37c84a16450315d017ac47333e",
+    "bytes": 5279,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "brinnaebent__glucose-prediction_readme.txt",
+    "sha256": "3646304fd55e5439ba6af26138023fe17c30c9e2d9523c04126e23b79184f497",
+    "bytes": 8996,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "science-4.html",
+    "sha256": "3868b2d08e5b3871abce9b307a1396c7c7ae2fd79c443e0ddeeb69fb04a53ff6",
+    "bytes": 63753,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "google__or-tools_readme.txt",
+    "sha256": "6bafeb347989b71c5f6e7ede39579ed5cce6828337bfb348e89cbcb342d6b664",
+    "bytes": 5902,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "science-3.html",
+    "sha256": "eef5d78571d4ac642fe1a8b1563ee2038eb620d24f81e05e7b3501a4923efc54",
+    "bytes": 35605,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "nightscout__cgm-remote-monitor_readme.txt",
+    "sha256": "01aee16081655ef2af32fad8f0d40fccb4ee409c943acdd5a3c79b11170c33c6",
+    "bytes": 82318,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  },
+  {
+    "file": "science-5.html",
+    "sha256": "3a07d03aa2425848d9efbef6978f568b0137794d2221340481ffd5055c84d3c6",
+    "bytes": 62451,
+    "content": "Inspected transiently; not redistributed. See THIRD_PARTY.md for URLs, access restrictions and findings."
+  }
+]

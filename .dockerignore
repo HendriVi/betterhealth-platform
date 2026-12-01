@@ -1,0 +1,17 @@
+.venv
+.git
+.env
+*.db
+**/__pycache__
+.pytest_cache
+.mypy_cache
+.ruff_cache
+documentation/reference-inspection
+artifacts
+documentation
+backend/tests
+.github
+research/raw
+research/processed
+research/artifacts
+research/phase3

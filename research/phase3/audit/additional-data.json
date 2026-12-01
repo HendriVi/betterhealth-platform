@@ -1,0 +1,28 @@
+[
+  {
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RXQ_RX_H.xpt",
+    "path": "research/raw/nhanes/RXQ_RX_H.xpt",
+    "bytes": 9897680,
+    "sha256": "ca9801043c20b2074e20baf73130e1ce25c4115f2270649997f6c2ef936b23b6",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/HSCRP_H.xpt",
+    "status": "unavailable",
+    "error_type": "HTTPError"
+  },
+  {
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/RXQ_RX_I.xpt",
+    "path": "research/raw/nhanes/RXQ_RX_I.xpt",
+    "bytes": 9629600,
+    "sha256": "a148b3c38e6823f3750b5835385a85ac1d65aeeefd8d8b351ba8ad9c9f6095aa",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/HSCRP_I.xpt",
+    "path": "research/raw/nhanes/HSCRP_I.xpt",
+    "bytes": 221200,
+    "sha256": "fe171120e6aa16d1d6fe04232c0d7ba54b25f9b3855783d78516437f173aa396",
+    "status": "downloaded"
+  }
+]

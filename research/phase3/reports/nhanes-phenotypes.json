@@ -1,0 +1,676 @@
+{
+  "status": "experimental_not_clinically_validated",
+  "n_development": 4505,
+  "n_untouched_2017_test": 2222,
+  "test_cycle": "2017-2018",
+  "models": {
+    "conventional": {
+      "mae": 2.552585071467446,
+      "rmse": 3.685616952266808,
+      "r2": 0.14753600667277722
+    },
+    "metabolic": {
+      "mae": 2.556298251848121,
+      "rmse": 3.691146628326537,
+      "r2": 0.14497611725190163
+    },
+    "inflammation_reference_2015": {
+      "mae": 2.6075614852444553,
+      "rmse": 3.7077690524259075,
+      "r2": 0.137257880659579
+    },
+    "inflammation_2015": {
+      "mae": 2.6075234033133827,
+      "rmse": 3.712165681852141,
+      "r2": 0.13521060841773247
+    }
+  },
+  "subgroups": {
+    "obese": {
+      "0.0": {
+        "n": 1290,
+        "status": "eligible",
+        "conventional": {
+          "mae": 2.397405006751692,
+          "rmse": 3.517863535815282,
+          "r2": 0.09794770528462104
+        },
+        "metabolic": {
+          "mae": 2.410385341841867,
+          "rmse": 3.5283651411955543,
+          "r2": 0.09255401298409693
+        },
+        "added_value": {
+          "mae_reduction": -0.012980335090174905,
+          "psu_bootstrap_ci95": [
+            -0.027998709030319275,
+            0.0018460787451712814
+          ],
+          "replicates": 300,
+          "clinical_use": false
+        }
+      },
+      "1.0": {
+        "n": 905,
+        "status": "eligible",
+        "conventional": {
+          "mae": 2.807859273249138,
+          "rmse": 3.9466980811910433,
+          "r2": 0.1764809853026067
+        },
+        "metabolic": {
+          "mae": 2.7983177177748817,
+          "rmse": 3.946131547813425,
+          "r2": 0.17671739432783629
+        },
+        "added_value": {
+          "mae_reduction": 0.00954155547425658,
+          "psu_bootstrap_ci95": [
+            -0.008823060028277189,
+            0.03214323330292814
+          ],
+          "replicates": 300,
+          "clinical_use": false
+        }
+      }
+    },
+    "high_homa": {
+      "0.0": {
+        "n": 1528,
+        "status": "eligible",
+        "conventional": {
+          "mae": 2.4434386788667766,
+          "rmse": 3.576711264142917,
+          "r2": 0.1370675465864294
+        },
+        "metabolic": {
+          "mae": 2.442615847763516,
+          "rmse": 3.582449298299612,
+          "r2": 0.13429656098362097
+        },
+        "added_value": {
+          "mae_reduction": 0.0008228311032608115,
+          "psu_bootstrap_ci95": [
+            -0.008066685340215467,
+            0.010226528564386187
+          ],
+          "replicates": 300,
+          "clinical_use": false
+        }
+      },
+      "1.0": {
+        "n": 649,
+        "status": "eligible",
+        "conventional": {
+          "mae": 2.8319577555837445,
+          "rmse": 3.930763303423993,
+          "r2": 0.1728755427994505
+        },
+        "metabolic": {
+          "mae": 2.8234282724274533,
+          "rmse": 3.9217445596890705,
+          "r2": 0.17666669747386166
+        },
+        "added_value": {
+          "mae_reduction": 0.008529483156291845,
+          "psu_bootstrap_ci95": [
+            -0.012516791482684551,
+            0.03401519086465015
+          ],
+          "replicates": 300,
+          "clinical_use": false
+        }
+      }
+    },
+    "measured_metabolic_proxy": {
+      "0.0": {
+        "n": 1331,
+        "status": "eligible",
+        "conventional": {
+          "mae": 2.471104066190898,
+          "rmse": 3.5800584350987963,
+          "r2": 0.1132220978550681
+        },
+        "metabolic": {
+          "mae": 2.473955669633554,
+          "rmse": 3.5835265202263664,
+          "r2": 0.11150318129245018
+        },
+        "added_value": {
+          "mae_reduction": -0.0028516034426561993,
+          "psu_bootstrap_ci95": [
+            -0.01164411955706997,
+            0.006055615058899382
+          ],
+          "replicates": 300,
+          "clinical_use": false
+        }
+      },
+      "1.0": {
+        "n": 765,
+        "status": "eligible",
+        "conventional": {
+          "mae": 2.8365091861486875,
+          "rmse": 4.039020685712005,
+          "r2": 0.17868859400766313
+        },
+        "metabolic": {
+          "mae": 2.841400583157095,
+          "rmse": 4.050807966919104,
+          "r2": 0.1738878486902118
+        },
+        "added_value": {
+          "mae_reduction": -0.004891397008407881,
+          "psu_bootstrap_ci95": [
+            -0.02461568087254018,
+            0.020805932514525477
+          ],
+          "replicates": 300,
+          "clinical_use": false
+        }
+      }
+    },
+    "psychiatric_medication_proxy": {
+      "0.0": {
+        "n": 1903,
+        "status": "eligible",
+        "conventional": {
+          "mae": 2.2795304518368558,
+          "rmse": 3.3739578301342923,
+          "r2": 0.055976437977818594
+        },
+        "metabolic": {
+          "mae": 2.2899212533900424,
+          "rmse": 3.3905485845783847,
+          "r2": 0.04666952223708587
+        },
+        "added_value": {
+          "mae_reduction": -0.010390801553186734,
+          "psu_bootstrap_ci95": [
+            -0.025025126731784326,
+            0.0036796919148576693
+          ],
+          "replicates": 300,
+          "clinical_use": false
+        }
+      },
+      "1.0": {
+        "n": 288,
+        "status": "eligible",
+        "conventional": {
+          "mae": 3.9820628454914364,
+          "rmse": 4.997638942816711,
+          "r2": 0.07824847931306333
+        },
+        "metabolic": {
+          "mae": 3.95571214603861,
+          "rmse": 4.974626612552997,
+          "r2": 0.08671760429222752
+        },
+        "added_value": {
+          "mae_reduction": 0.026350699452826414,
+          "psu_bootstrap_ci95": [
+            0.014394578336630765,
+            0.04105310025720961
+          ],
+          "replicates": 300,
+          "clinical_use": false
+        }
+      }
+    }
+  },
+  "interactions": {
+    "obese": {
+      "status": "exploratory_survey_association",
+      "n": 3772,
+      "interaction": -0.06534031081906022,
+      "se": 0.32730694983069397,
+      "interval95": [
+        -0.7337902792142575,
+        0.6031096575761371
+      ],
+      "p_value": 0.8431168934829696,
+      "design_df": 30,
+      "n_psus": 60,
+      "n_strata": 30,
+      "method": "Fasting-weight WLS with stratum-centered PSU score sandwich and design degrees of freedom",
+      "adjustment": [
+        "intercept",
+        "age",
+        "bmi",
+        "sleep_hours",
+        "income_ratio",
+        "homa_ir",
+        "sedentary_minutes",
+        "sex_code_2.0",
+        "race_code_2.0",
+        "race_code_3.0",
+        "race_code_4.0",
+        "race_code_6.0",
+        "race_code_7.0",
+        "education_code_2.0",
+        "education_code_3.0",
+        "education_code_4.0",
+        "education_code_5.0",
+        "ever_smoked_100_2.0",
+        "vigorous_activity_code_2.0",
+        "medication",
+        "group",
+        "interaction",
+        "cycle"
+      ],
+      "selection_limit": "Complete-case covariate analysis; missing-not-at-random selection remains possible",
+      "causal_effect": null,
+      "bh_q_value": 0.9508502361972474
+    },
+    "high_homa": {
+      "status": "exploratory_survey_association",
+      "n": 3772,
+      "interaction": -0.07809441255417937,
+      "se": 1.2564096306088672,
+      "interval95": [
+        -2.6440251949782816,
+        2.487836369869923
+      ],
+      "p_value": 0.9508502361972474,
+      "design_df": 30,
+      "n_psus": 60,
+      "n_strata": 30,
+      "method": "Fasting-weight WLS with stratum-centered PSU score sandwich and design degrees of freedom",
+      "adjustment": [
+        "intercept",
+        "age",
+        "bmi",
+        "sleep_hours",
+        "income_ratio",
+        "homa_ir",
+        "sedentary_minutes",
+        "sex_code_2.0",
+        "race_code_2.0",
+        "race_code_3.0",
+        "race_code_4.0",
+        "race_code_6.0",
+        "race_code_7.0",
+        "education_code_2.0",
+        "education_code_3.0",
+        "education_code_4.0",
+        "education_code_5.0",
+        "ever_smoked_100_2.0",
+        "vigorous_activity_code_2.0",
+        "medication",
+        "group",
+        "interaction",
+        "cycle"
+      ],
+      "selection_limit": "Complete-case covariate analysis; missing-not-at-random selection remains possible",
+      "causal_effect": null,
+      "bh_q_value": 0.9508502361972474
+    },
+    "measured_metabolic_proxy": {
+      "status": "exploratory_survey_association",
+      "n": 3701,
+      "interaction": -0.10996028389571055,
+      "se": 0.1486724660047336,
+      "interval95": [
+        -0.4135899662275601,
+        0.193669398436139
+      ],
+      "p_value": 0.4652826578576224,
+      "design_df": 30,
+      "n_psus": 60,
+      "n_strata": 30,
+      "method": "Fasting-weight WLS with stratum-centered PSU score sandwich and design degrees of freedom",
+      "adjustment": [
+        "intercept",
+        "age",
+        "bmi",
+        "sleep_hours",
+        "income_ratio",
+        "homa_ir",
+        "sedentary_minutes",
+        "sex_code_2.0",
+        "race_code_2.0",
+        "race_code_3.0",
+        "race_code_4.0",
+        "race_code_6.0",
+        "race_code_7.0",
+        "education_code_2.0",
+        "education_code_3.0",
+        "education_code_4.0",
+        "education_code_5.0",
+        "ever_smoked_100_2.0",
+        "vigorous_activity_code_2.0",
+        "medication",
+        "group",
+        "interaction",
+        "cycle"
+      ],
+      "selection_limit": "Complete-case covariate analysis; missing-not-at-random selection remains possible",
+      "causal_effect": null,
+      "bh_q_value": 0.7754710964293707
+    },
+    "psychiatric_medication_proxy": {
+      "status": "exploratory_survey_association",
+      "n": 3772,
+      "interaction": 0.36232454752163024,
+      "se": 0.3238462805251189,
+      "interval95": [
+        -0.299057791270424,
+        1.0237068863136844
+      ],
+      "p_value": 0.2720971949625168,
+      "design_df": 30,
+      "n_psus": 60,
+      "n_strata": 30,
+      "method": "Fasting-weight WLS with stratum-centered PSU score sandwich and design degrees of freedom",
+      "adjustment": [
+        "intercept",
+        "age",
+        "bmi",
+        "sleep_hours",
+        "income_ratio",
+        "homa_ir",
+        "sedentary_minutes",
+        "sex_code_2.0",
+        "race_code_2.0",
+        "race_code_3.0",
+        "race_code_4.0",
+        "race_code_6.0",
+        "race_code_7.0",
+        "education_code_2.0",
+        "education_code_3.0",
+        "education_code_4.0",
+        "education_code_5.0",
+        "ever_smoked_100_2.0",
+        "vigorous_activity_code_2.0",
+        "group",
+        "interaction",
+        "cycle"
+      ],
+      "selection_limit": "Complete-case covariate analysis; missing-not-at-random selection remains possible",
+      "causal_effect": null,
+      "bh_q_value": 0.7754710964293707
+    },
+    "high_inflammation": {
+      "status": "exploratory_survey_association",
+      "n": 1785,
+      "interaction": -0.18195042389453586,
+      "se": 0.21166177318109497,
+      "interval95": [
+        -0.6330968141537572,
+        0.2691959663646854
+      ],
+      "p_value": 0.4035238610523499,
+      "design_df": 15,
+      "n_psus": 30,
+      "n_strata": 15,
+      "method": "Fasting-weight WLS with stratum-centered PSU score sandwich and design degrees of freedom",
+      "adjustment": [
+        "intercept",
+        "age",
+        "bmi",
+        "sleep_hours",
+        "income_ratio",
+        "homa_ir",
+        "sedentary_minutes",
+        "sex_code_2.0",
+        "race_code_2.0",
+        "race_code_3.0",
+        "race_code_4.0",
+        "race_code_6.0",
+        "race_code_7.0",
+        "education_code_2.0",
+        "education_code_3.0",
+        "education_code_4.0",
+        "education_code_5.0",
+        "ever_smoked_100_2.0",
+        "vigorous_activity_code_2.0",
+        "medication",
+        "group",
+        "interaction"
+      ],
+      "selection_limit": "Complete-case covariate analysis; missing-not-at-random selection remains possible",
+      "causal_effect": null,
+      "bh_q_value": 0.7754710964293707
+    }
+  },
+  "independent_cycle_interactions": {
+    "obese": {
+      "status": "exploratory_survey_association",
+      "n": 1783,
+      "interaction": 0.3834890401562969,
+      "se": 0.23414528707717466,
+      "interval95": [
+        -0.11557982557931029,
+        0.8825579058919042
+      ],
+      "p_value": 0.12225967464832013,
+      "design_df": 15,
+      "n_psus": 30,
+      "n_strata": 15,
+      "method": "Fasting-weight WLS with stratum-centered PSU score sandwich and design degrees of freedom",
+      "adjustment": [
+        "intercept",
+        "age",
+        "bmi",
+        "sleep_hours",
+        "income_ratio",
+        "homa_ir",
+        "sedentary_minutes",
+        "sex_code_2.0",
+        "race_code_2.0",
+        "race_code_3.0",
+        "race_code_4.0",
+        "race_code_6.0",
+        "race_code_7.0",
+        "education_code_2.0",
+        "education_code_3.0",
+        "education_code_4.0",
+        "education_code_5.0",
+        "ever_smoked_100_2.0",
+        "vigorous_activity_code_2.0",
+        "medication",
+        "group",
+        "interaction"
+      ],
+      "selection_limit": "Complete-case covariate analysis; missing-not-at-random selection remains possible",
+      "causal_effect": null,
+      "bh_q_value": 0.231787229251902
+    },
+    "high_homa": {
+      "status": "exploratory_survey_association",
+      "n": 1783,
+      "interaction": 1.8990894105056384,
+      "se": 1.0535703395745188,
+      "interval95": [
+        -0.3465426109957286,
+        4.144721432007005
+      ],
+      "p_value": 0.09158807380217228,
+      "design_df": 15,
+      "n_psus": 30,
+      "n_strata": 15,
+      "method": "Fasting-weight WLS with stratum-centered PSU score sandwich and design degrees of freedom",
+      "adjustment": [
+        "intercept",
+        "age",
+        "bmi",
+        "sleep_hours",
+        "income_ratio",
+        "homa_ir",
+        "sedentary_minutes",
+        "sex_code_2.0",
+        "race_code_2.0",
+        "race_code_3.0",
+        "race_code_4.0",
+        "race_code_6.0",
+        "race_code_7.0",
+        "education_code_2.0",
+        "education_code_3.0",
+        "education_code_4.0",
+        "education_code_5.0",
+        "ever_smoked_100_2.0",
+        "vigorous_activity_code_2.0",
+        "medication",
+        "group",
+        "interaction"
+      ],
+      "selection_limit": "Complete-case covariate analysis; missing-not-at-random selection remains possible",
+      "causal_effect": null,
+      "bh_q_value": 0.231787229251902
+    },
+    "measured_metabolic_proxy": {
+      "status": "exploratory_survey_association",
+      "n": 1714,
+      "interaction": 0.7326663338385302,
+      "se": 0.46897591215148465,
+      "interval95": [
+        -0.2669321609952332,
+        1.7322648286722937
+      ],
+      "p_value": 0.1390723375511412,
+      "design_df": 15,
+      "n_psus": 30,
+      "n_strata": 15,
+      "method": "Fasting-weight WLS with stratum-centered PSU score sandwich and design degrees of freedom",
+      "adjustment": [
+        "intercept",
+        "age",
+        "bmi",
+        "sleep_hours",
+        "income_ratio",
+        "homa_ir",
+        "sedentary_minutes",
+        "sex_code_2.0",
+        "race_code_2.0",
+        "race_code_3.0",
+        "race_code_4.0",
+        "race_code_6.0",
+        "race_code_7.0",
+        "education_code_2.0",
+        "education_code_3.0",
+        "education_code_4.0",
+        "education_code_5.0",
+        "ever_smoked_100_2.0",
+        "vigorous_activity_code_2.0",
+        "medication",
+        "group",
+        "interaction"
+      ],
+      "selection_limit": "Complete-case covariate analysis; missing-not-at-random selection remains possible",
+      "causal_effect": null,
+      "bh_q_value": 0.231787229251902
+    },
+    "psychiatric_medication_proxy": {
+      "status": "exploratory_survey_association",
+      "n": 1783,
+      "interaction": 0.15113368285704365,
+      "se": 0.2381764660463083,
+      "interval95": [
+        -0.3565274374603936,
+        0.6587948031744809
+      ],
+      "p_value": 0.53528417211658,
+      "design_df": 15,
+      "n_psus": 30,
+      "n_strata": 15,
+      "method": "Fasting-weight WLS with stratum-centered PSU score sandwich and design degrees of freedom",
+      "adjustment": [
+        "intercept",
+        "age",
+        "bmi",
+        "sleep_hours",
+        "income_ratio",
+        "homa_ir",
+        "sedentary_minutes",
+        "sex_code_2.0",
+        "race_code_2.0",
+        "race_code_3.0",
+        "race_code_4.0",
+        "race_code_6.0",
+        "race_code_7.0",
+        "education_code_2.0",
+        "education_code_3.0",
+        "education_code_4.0",
+        "education_code_5.0",
+        "ever_smoked_100_2.0",
+        "vigorous_activity_code_2.0",
+        "group",
+        "interaction"
+      ],
+      "selection_limit": "Complete-case covariate analysis; missing-not-at-random selection remains possible",
+      "causal_effect": null,
+      "bh_q_value": 0.669105215145725
+    },
+    "high_inflammation": {
+      "status": "exploratory_survey_association",
+      "n": 1780,
+      "interaction": -0.06148591712493623,
+      "se": 0.2860465593524036,
+      "interval95": [
+        -0.6711797260655543,
+        0.5482078918156819
+      ],
+      "p_value": 0.8327008464000433,
+      "design_df": 15,
+      "n_psus": 30,
+      "n_strata": 15,
+      "method": "Fasting-weight WLS with stratum-centered PSU score sandwich and design degrees of freedom",
+      "adjustment": [
+        "intercept",
+        "age",
+        "bmi",
+        "sleep_hours",
+        "income_ratio",
+        "homa_ir",
+        "sedentary_minutes",
+        "sex_code_2.0",
+        "race_code_2.0",
+        "race_code_3.0",
+        "race_code_4.0",
+        "race_code_6.0",
+        "race_code_7.0",
+        "education_code_2.0",
+        "education_code_3.0",
+        "education_code_4.0",
+        "education_code_5.0",
+        "ever_smoked_100_2.0",
+        "vigorous_activity_code_2.0",
+        "medication",
+        "group",
+        "interaction"
+      ],
+      "selection_limit": "Complete-case covariate analysis; missing-not-at-random selection remains possible",
+      "causal_effect": null,
+      "bh_q_value": 0.8327008464000433
+    }
+  },
+  "added_metabolic_value": {
+    "mae_reduction": -0.0037131803806752573,
+    "psu_bootstrap_ci95": [
+      -0.016112193849328608,
+      0.008028815935005783
+    ],
+    "replicates": 300,
+    "clinical_use": false
+  },
+  "added_crp_value_same_training_cycle": {
+    "mae_reduction": 3.8081931071915845e-05,
+    "psu_bootstrap_ci95": [
+      -0.01081203398822911,
+      0.0093318357878788
+    ],
+    "replicates": 300,
+    "clinical_use": false
+  },
+  "homa_cutpoint": 4.097647233229611,
+  "methodological_notes": [
+    "2013 glucose forward bridge sensitivity uses CDC C501\u2192C311 equation",
+    "2015\u21922017 inflammation comparison excludes unavailable 2013 hsCRP rather than zero-imputing it",
+    "Formal interactions adjust age, BMI, sleep, income, HOMA, sedentary time, categorical sex/race/education/smoking/activity and medication proxy, with cycle fixed effect",
+    "Five development interaction tests and five 2017 replication tests each form a separate BH family; no test-cycle feature selection",
+    "Metabolic-syndrome and medication flags are incomplete analytic proxies, not diagnoses or complete medication histories",
+    "Association and temporal predictive validation do not establish intervention efficacy",
+    "2017 labels were not used for cutpoints, feature selection or hyperparameter tuning"
+  ]
+}

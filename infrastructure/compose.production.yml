@@ -1,0 +1,32 @@
+# Use a separate production deployment, never overlay local credentials into production.
+name: betterhealth-production
+x-runtime: &runtime
+  image: ${APP_IMAGE:?Set immutable reviewed application image digest}
+  env_file: ${PRODUCTION_ENV_FILE:?Set protected env file path}
+  read_only: true
+  tmpfs: [/tmp]
+  user: '10001:10001'
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  restart: unless-stopped
+services:
+  api:
+    <<: *runtime
+    expose: ['3000']
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://localhost:3000/health/ready')"]
+      interval: 30s
+      retries: 3
+  worker:
+    <<: *runtime
+    command: [celery, -A, app.workers.tasks.celery, worker, --loglevel=WARNING, --concurrency=2]
+  proxy:
+    image: caddy:2.10.2-alpine
+    environment:
+      DOMAIN: ${DOMAIN:?Set approved domain}
+    ports: ['443:443', '80:80']
+    volumes: ['./Caddyfile:/etc/caddy/Caddyfile:ro', 'caddy-data:/data', 'caddy-config:/config']
+    depends_on: [api]
+volumes:
+  caddy-data:
+  caddy-config:

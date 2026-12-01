@@ -1,0 +1,189 @@
+{
+  "synthetic": true,
+  "not_clinical_validation": true,
+  "generator": "v1-seed42",
+  "cases": [
+    {
+      "patient_id": "918339e1-4507-42b9-96bd-5a8f061a93af",
+      "label": "SYNTHETIC Patient 01",
+      "synthetic": true,
+      "profile": "lower_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-01@example.com"
+    },
+    {
+      "patient_id": "24f63cb9-78b1-4934-9a46-efca28d660c3",
+      "label": "SYNTHETIC Patient 02",
+      "synthetic": true,
+      "profile": "higher_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-02@example.com"
+    },
+    {
+      "patient_id": "83831b16-cb36-4d81-9eae-79b9fddfae01",
+      "label": "SYNTHETIC Patient 03",
+      "synthetic": true,
+      "profile": "lower_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-03@example.com"
+    },
+    {
+      "patient_id": "84c5249e-b03f-488f-b9a1-9a321c6db5fd",
+      "label": "SYNTHETIC Patient 04",
+      "synthetic": true,
+      "profile": "higher_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-04@example.com"
+    },
+    {
+      "patient_id": "7342cf05-97bd-4bce-b35d-93c3fe14ae87",
+      "label": "SYNTHETIC Patient 05",
+      "synthetic": true,
+      "profile": "lower_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-05@example.com"
+    },
+    {
+      "patient_id": "219ddfcf-e0e5-4949-ab65-dc75b2c1e000",
+      "label": "SYNTHETIC Patient 06",
+      "synthetic": true,
+      "profile": "higher_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-06@example.com"
+    },
+    {
+      "patient_id": "6d593bad-ecc9-4435-bc6d-b7134daad7f4",
+      "label": "SYNTHETIC Patient 07",
+      "synthetic": true,
+      "profile": "lower_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-07@example.com"
+    },
+    {
+      "patient_id": "11ca11a0-df77-400e-b7b0-6b07585bf748",
+      "label": "SYNTHETIC Patient 08",
+      "synthetic": true,
+      "profile": "higher_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-08@example.com"
+    },
+    {
+      "patient_id": "c651cc9e-e030-4f20-9de1-ef6a3b6f3185",
+      "label": "SYNTHETIC Patient 09",
+      "synthetic": true,
+      "profile": "lower_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-09@example.com"
+    },
+    {
+      "patient_id": "c7369eac-b397-44ee-b033-74fffb5d4300",
+      "label": "SYNTHETIC Patient 10",
+      "synthetic": true,
+      "profile": "higher_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-10@example.com"
+    },
+    {
+      "patient_id": "a3e87d3d-15b4-4ddd-a0df-51eecfb58e32",
+      "label": "SYNTHETIC Patient 11",
+      "synthetic": true,
+      "profile": "lower_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-11@example.com"
+    },
+    {
+      "patient_id": "bd64114f-f0d1-466e-b449-74d5f472d1be",
+      "label": "SYNTHETIC Patient 12",
+      "synthetic": true,
+      "profile": "higher_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-12@example.com"
+    },
+    {
+      "patient_id": "44421fa8-5f4c-4f57-9615-b8e41f184f7f",
+      "label": "SYNTHETIC Patient 13",
+      "synthetic": true,
+      "profile": "lower_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-13@example.com"
+    },
+    {
+      "patient_id": "13c0220a-8284-4efc-ab4a-b6a4a7a38640",
+      "label": "SYNTHETIC Patient 14",
+      "synthetic": true,
+      "profile": "higher_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-14@example.com"
+    },
+    {
+      "patient_id": "94049773-e3da-438c-8201-7d143cea67bd",
+      "label": "SYNTHETIC Patient 15",
+      "synthetic": true,
+      "profile": "lower_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-15@example.com"
+    },
+    {
+      "patient_id": "2d37f82e-3035-41b6-9674-70efeeb7d31f",
+      "label": "SYNTHETIC Patient 16",
+      "synthetic": true,
+      "profile": "higher_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-16@example.com"
+    },
+    {
+      "patient_id": "966aee29-745e-4835-ad97-8eace1d2ba81",
+      "label": "SYNTHETIC Patient 17",
+      "synthetic": true,
+      "profile": "lower_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-17@example.com"
+    },
+    {
+      "patient_id": "2f313296-7280-43e3-8c7a-67db1312ffcd",
+      "label": "SYNTHETIC Patient 18",
+      "synthetic": true,
+      "profile": "higher_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-18@example.com"
+    },
+    {
+      "patient_id": "4a7da28a-d753-41dc-a582-16a3967bd565",
+      "label": "SYNTHETIC Patient 19",
+      "synthetic": true,
+      "profile": "lower_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-19@example.com"
+    },
+    {
+      "patient_id": "ba637850-2cab-4338-95a9-015873de5e96",
+      "label": "SYNTHETIC Patient 20",
+      "synthetic": true,
+      "profile": "higher_excursion",
+      "days": 14,
+      "glucose_readings": 4033,
+      "email": "synthetic-patient-20@example.com"
+    }
+  ],
+  "clinician_email": "synthetic-clinician@example.com",
+  "development_password": "SyntheticLocalOnly123!"
+}

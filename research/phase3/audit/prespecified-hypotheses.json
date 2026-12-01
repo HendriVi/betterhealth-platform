@@ -1,0 +1,17 @@
+{
+  "version":"phase3-prespecified-v1",
+  "defined_before_2017_outcome_ingestion":true,
+  "training_cycles":["2013-2014","2015-2016"],
+  "untouched_temporal_test":"2017-2018",
+  "hypotheses":[
+    "Incremental metabolic prediction differs in BMI>=30 obesity",
+    "Incremental prediction differs above training 75th-percentile HOMA-IR, an analytic cutpoint not a diagnosis",
+    "Incremental prediction differs with >=3 measured metabolic syndrome criteria, excluding medication-based qualification",
+    "Metabolic relationships differ with self-reported psychiatric medication proxy",
+    "hsCRP adds prediction within 2015-trained/2017-tested inflammation analysis"
+  ],
+  "correction":"Benjamini-Hochberg across the five predefined interaction tests",
+  "minimum_test_subgroup":50,
+  "no_disease_diagnosis_inference":true,
+  "limitations":"Cross-sectional association and temporal survey validation, not intervention efficacy; prior cycles are development data"
+}

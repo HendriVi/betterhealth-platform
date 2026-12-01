@@ -1,0 +1,20 @@
+{
+  "repository": "shap/shap",
+  "branch": "main",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "sha_url": "https://api.github.com/repos/shap/shap/commits{/sha}",
+  "/license": {
+    "sha": "10ad600d6ac6ced9c6cc4ab9798f9d1d39e4c0a0",
+    "url": "https://github.com/shap/shap/blob/main/LICENSE"
+  },
+  "/readme": {
+    "sha": "eed325739fdd484895396d307cee59369689516b",
+    "url": "https://github.com/shap/shap/blob/main/README.md"
+  }
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "patient_id": "918339e1-4507-42b9-96bd-5a8f061a93af",
+    "label": "SYNTHETIC Patient 01",
+    "synthetic": true,
+    "not_clinical_validation": true,
+    "observed_meal_response": {
+      "status": "ok",
+      "convention": "iauc-v1-premeal15min-positive-linear-maxgap15",
+      "iauc": 64.94390658895568,
+      "unit": "mmol/L*min",
+      "baseline": 4.8236584658335255,
+      "peak_mmol_l": 5.979456244213237,
+      "time_to_peak_minutes": 45.0,
+      "n_pre": 4,
+      "n_post": 25,
+      "coverage": 1.0
+    },
+    "longitudinal": {
+      "status": "exploratory",
+      "version": "longitudinal-v1",
+      "n": 14,
+      "start": "2026-01-01T00:00:00+00:00",
+      "end": "2026-01-14T00:00:00+00:00",
+      "effect": 33.81978008882003,
+      "ci95": [
+        -45.478468451973676,
+        113.11802862961375
+      ],
+      "p_value": 0.4032101337747369,
+      "spearman": 0.27912087912087913,
+      "adjustments": [],
+      "lag_days": 0,
+      "autocorrelation": "HAC maxlag<=3",
+      "interpretation": "glucose and subsequent fatigue show an exploratory association; sleep, activity, medication and unmeasured confounding may influence it. This is not a causal or validated clinical finding.",
+      "rolling_7d": [
+        4.947833424530592,
+        4.946196721873826,
+        4.944669449861869,
+        4.9448694415463885,
+        4.946378131210834,
+        4.946830218826046,
+        4.948056332296544,
+        4.94796328227652,
+        4.95076103713348,
+        4.951690653310917,
+        4.938906269377465
+      ]
+    }
+  },
+  {
+    "patient_id": "24f63cb9-78b1-4934-9a46-efca28d660c3",
+    "label": "SYNTHETIC Patient 02",
+    "synthetic": true,
+    "not_clinical_validation": true,
+    "observed_meal_response": {
+      "status": "ok",
+      "convention": "iauc-v1-premeal15min-positive-linear-maxgap15",
+      "iauc": 148.40084296898013,
+      "unit": "mmol/L*min",
+      "baseline": 6.559389046164044,
+      "peak_mmol_l": 9.325380524644295,
+      "time_to_peak_minutes": 45.0,
+      "n_pre": 4,
+      "n_post": 25,
+      "coverage": 1.0
+    },
+    "longitudinal": {
+      "status": "exploratory",
+      "version": "longitudinal-v1",
+      "n": 14,
+      "start": "2026-01-01T00:00:00+00:00",
+      "end": "2026-01-14T00:00:00+00:00",
+      "effect": 4.746846577844973,
+      "ci95": [
+        -109.1325757354162,
+        118.62626889110615
+      ],
+      "p_value": 0.9348873765613525,
+      "spearman": -0.059340659340659345,
+      "adjustments": [],
+      "lag_days": 0,
+      "autocorrelation": "HAC maxlag<=3",
+      "interpretation": "glucose and subsequent fatigue show an exploratory association; sleep, activity, medication and unmeasured confounding may influence it. This is not a causal or validated clinical finding.",
+      "rolling_7d": [
+        6.598687530083199,
+        6.599732702626479,
+        6.600545191062916,
+        6.601357838598575,
+        6.601711291025664,
+        6.6024502585697045,
+        6.604577931477432,
+        6.6019739364867664,
+        6.600179795786036,
+        6.599946715077969,
+        6.5595076925884666
+      ]
+    }
+  }
+]

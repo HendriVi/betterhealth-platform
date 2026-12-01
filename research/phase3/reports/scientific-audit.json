@@ -1,0 +1,1081 @@
+{
+  "research_only": true,
+  "nhanes": {
+    "2013": {
+      "n_adults": 6113,
+      "n_eligible": 2335,
+      "eligible_fraction": 0.3819728447570751,
+      "phq_zero_fraction": 0.3203426124197002,
+      "features": {
+        "age": {
+          "n_observed": 2335,
+          "missing_fraction": 0.0,
+          "mean": 48.01584582441114,
+          "sd": 18.362021805205675
+        },
+        "sex_code": {
+          "n_observed": 2335,
+          "missing_fraction": 0.0,
+          "mean": 1.521627408993576,
+          "sd": 0.4996390367345803
+        },
+        "race_code": {
+          "n_observed": 2335,
+          "missing_fraction": 0.0,
+          "mean": 3.254389721627409,
+          "sd": 1.4634789263417234
+        },
+        "education_code": {
+          "n_observed": 2203,
+          "missing_fraction": 0.05653104925053533,
+          "mean": 3.5560599182932364,
+          "sd": 1.219696549583441
+        },
+        "income_ratio": {
+          "n_observed": 2185,
+          "missing_fraction": 0.06423982869379015,
+          "mean": 2.4894462242562927,
+          "sd": 1.6554322042704135
+        },
+        "ever_smoked_100": {
+          "n_observed": 2334,
+          "missing_fraction": 0.00042826552462526765,
+          "mean": 1.5809768637532133,
+          "sd": 0.49350490884039666
+        },
+        "vigorous_activity_code": {
+          "n_observed": 2335,
+          "missing_fraction": 0.0,
+          "mean": 1.767880085653105,
+          "sd": 0.42227553395160644
+        },
+        "sedentary_minutes": {
+          "n_observed": 2331,
+          "missing_fraction": 0.0017130620985010706,
+          "mean": 414.33075933075935,
+          "sd": 193.09135908876155
+        },
+        "sleep_hours": {
+          "n_observed": 2334,
+          "missing_fraction": 0.00042826552462526765,
+          "mean": 6.929305912596401,
+          "sd": 1.3970355417832956
+        },
+        "bmi": {
+          "n_observed": 2318,
+          "missing_fraction": 0.007280513918629551,
+          "mean": 28.990077653149267,
+          "sd": 7.441406040597226
+        },
+        "systolic_mmhg": {
+          "n_observed": 2165,
+          "missing_fraction": 0.0728051391862955,
+          "mean": 121.789376443418,
+          "sd": 17.795926184143326
+        },
+        "fasting_glucose_mmol_l": {
+          "n_observed": 2335,
+          "missing_fraction": 0.0,
+          "mean": 5.892780739873841,
+          "sd": 1.7666035834899854
+        },
+        "fasting_insulin_uiu_ml": {
+          "n_observed": 2279,
+          "missing_fraction": 0.02398286937901499,
+          "mean": 12.629210179903467,
+          "sd": 19.342763747321374
+        },
+        "homa_ir": {
+          "n_observed": 2279,
+          "missing_fraction": 0.02398286937901499,
+          "mean": 3.638122384699179,
+          "sd": 8.131672671426502
+        },
+        "hba1c_percent": {
+          "n_observed": 2333,
+          "missing_fraction": 0.0008565310492505353,
+          "mean": 5.694127732533219,
+          "sd": 1.0232983930277206
+        },
+        "triglycerides_mg_dl": {
+          "n_observed": 2317,
+          "missing_fraction": 0.007708779443254818,
+          "mean": 118.36858006042296,
+          "sd": 126.59052894092231
+        },
+        "hdl_mg_dl": {
+          "n_observed": 2318,
+          "missing_fraction": 0.007280513918629551,
+          "mean": 53.84037963761864,
+          "sd": 15.686326174692221
+        },
+        "waist_cm": {
+          "n_observed": 2276,
+          "missing_fraction": 0.025267665952890792,
+          "mean": 98.58172231985941,
+          "sd": 17.027474884562253
+        },
+        "psychiatric_medication_proxy": {
+          "n_observed": 2316,
+          "missing_fraction": 0.008137044967880086,
+          "mean": 0.12607944732297063,
+          "sd": 0.33201056566867554
+        },
+        "hscrp_mg_l": {
+          "n_observed": 0,
+          "missing_fraction": 1.0,
+          "mean": null,
+          "sd": null
+        }
+      },
+      "homa_glucose_insulin_correlations": {
+        "homa_ir": {
+          "homa_ir": 1.0,
+          "fasting_glucose_mmol_l": 0.35321626522932587,
+          "fasting_insulin_uiu_ml": 0.9549754847365328
+        },
+        "fasting_glucose_mmol_l": {
+          "homa_ir": 0.35321626522932587,
+          "fasting_glucose_mmol_l": 1.0,
+          "fasting_insulin_uiu_ml": 0.22065639121751993
+        },
+        "fasting_insulin_uiu_ml": {
+          "homa_ir": 0.9549754847365328,
+          "fasting_glucose_mmol_l": 0.22065639121751993,
+          "fasting_insulin_uiu_ml": 1.0
+        }
+      }
+    },
+    "2015": {
+      "n_adults": 5992,
+      "n_eligible": 2170,
+      "eligible_fraction": 0.3621495327102804,
+      "phq_zero_fraction": 0.3009216589861751,
+      "features": {
+        "age": {
+          "n_observed": 2170,
+          "missing_fraction": 0.0,
+          "mean": 49.02672811059908,
+          "sd": 18.2779933002049
+        },
+        "sex_code": {
+          "n_observed": 2170,
+          "missing_fraction": 0.0,
+          "mean": 1.508294930875576,
+          "sd": 0.5000464207331928
+        },
+        "race_code": {
+          "n_observed": 2170,
+          "missing_fraction": 0.0,
+          "mean": 3.182488479262673,
+          "sd": 1.5903313447751275
+        },
+        "education_code": {
+          "n_observed": 2072,
+          "missing_fraction": 0.04516129032258064,
+          "mean": 3.476833976833977,
+          "sd": 1.285601282325272
+        },
+        "income_ratio": {
+          "n_observed": 1961,
+          "missing_fraction": 0.09631336405529954,
+          "mean": 2.425996940336563,
+          "sd": 1.6051952128695144
+        },
+        "ever_smoked_100": {
+          "n_observed": 2167,
+          "missing_fraction": 0.0013824884792626728,
+          "mean": 1.5666820489155515,
+          "sd": 0.49564793111772865
+        },
+        "vigorous_activity_code": {
+          "n_observed": 2170,
+          "missing_fraction": 0.0,
+          "mean": 1.7672811059907834,
+          "sd": 0.42266196233564146
+        },
+        "sedentary_minutes": {
+          "n_observed": 2152,
+          "missing_fraction": 0.008294930875576038,
+          "mean": 368.8736059479554,
+          "sd": 200.4566562786213
+        },
+        "sleep_hours": {
+          "n_observed": 2159,
+          "missing_fraction": 0.005069124423963134,
+          "mean": 7.6852709587772114,
+          "sd": 1.5470519089945816
+        },
+        "bmi": {
+          "n_observed": 2156,
+          "missing_fraction": 0.0064516129032258064,
+          "mean": 29.477922077922074,
+          "sd": 7.077991413895487
+        },
+        "systolic_mmhg": {
+          "n_observed": 2076,
+          "missing_fraction": 0.04331797235023042,
+          "mean": 125.41329479768787,
+          "sd": 18.63807985693629
+        },
+        "fasting_glucose_mmol_l": {
+          "n_observed": 2170,
+          "missing_fraction": 0.0,
+          "mean": 6.294915223199563,
+          "sd": 2.2879857404937365
+        },
+        "fasting_insulin_uiu_ml": {
+          "n_observed": 2136,
+          "missing_fraction": 0.01566820276497696,
+          "mean": 14.035374531835206,
+          "sd": 19.950953968732186
+        },
+        "homa_ir": {
+          "n_observed": 2136,
+          "missing_fraction": 0.01566820276497696,
+          "mean": 4.386511020832947,
+          "sd": 9.176865570371863
+        },
+        "hba1c_percent": {
+          "n_observed": 2169,
+          "missing_fraction": 0.0004608294930875576,
+          "mean": 5.882618718303366,
+          "sd": 1.2904765284640485
+        },
+        "triglycerides_mg_dl": {
+          "n_observed": 2157,
+          "missing_fraction": 0.005990783410138249,
+          "mean": 113.34028743625406,
+          "sd": 95.46394434671522
+        },
+        "hdl_mg_dl": {
+          "n_observed": 2158,
+          "missing_fraction": 0.005529953917050691,
+          "mean": 55.054680259499534,
+          "sd": 17.33010848352395
+        },
+        "waist_cm": {
+          "n_observed": 2111,
+          "missing_fraction": 0.027188940092165898,
+          "mean": 100.15319753671245,
+          "sd": 16.890608118552606
+        },
+        "psychiatric_medication_proxy": {
+          "n_observed": 2138,
+          "missing_fraction": 0.014746543778801843,
+          "mean": 0.11880261927034612,
+          "sd": 0.32363180543144854
+        },
+        "hscrp_mg_l": {
+          "n_observed": 2153,
+          "missing_fraction": 0.00783410138248848,
+          "mean": 4.237008824895495,
+          "sd": 8.461510536862939
+        }
+      },
+      "homa_glucose_insulin_correlations": {
+        "homa_ir": {
+          "homa_ir": 1.0,
+          "fasting_glucose_mmol_l": 0.38888764018277744,
+          "fasting_insulin_uiu_ml": 0.9176637071949695
+        },
+        "fasting_glucose_mmol_l": {
+          "homa_ir": 0.38888764018277744,
+          "fasting_glucose_mmol_l": 1.0,
+          "fasting_insulin_uiu_ml": 0.23176606531265717
+        },
+        "fasting_insulin_uiu_ml": {
+          "homa_ir": 0.9176637071949695,
+          "fasting_glucose_mmol_l": 0.23176606531265717,
+          "fasting_insulin_uiu_ml": 1.0
+        }
+      }
+    },
+    "2017": {
+      "n_adults": 5856,
+      "n_eligible": 2222,
+      "eligible_fraction": 0.37943989071038253,
+      "phq_zero_fraction": 0.324032403240324,
+      "features": {
+        "age": {
+          "n_observed": 2222,
+          "missing_fraction": 0.0,
+          "mean": 49.82268226822682,
+          "sd": 18.191068269807435
+        },
+        "sex_code": {
+          "n_observed": 2222,
+          "missing_fraction": 0.0,
+          "mean": 1.5157515751575157,
+          "sd": 0.4998643196680591
+        },
+        "race_code": {
+          "n_observed": 2222,
+          "missing_fraction": 0.0,
+          "mean": 3.4495949594959496,
+          "sd": 1.6788343433979753
+        },
+        "education_code": {
+          "n_observed": 2137,
+          "missing_fraction": 0.038253825382538256,
+          "mean": 3.523631258773982,
+          "sd": 1.2006272980863262
+        },
+        "income_ratio": {
+          "n_observed": 1946,
+          "missing_fraction": 0.12421242124212421,
+          "mean": 2.552862281603289,
+          "sd": 1.605282692526835
+        },
+        "ever_smoked_100": {
+          "n_observed": 2222,
+          "missing_fraction": 0.0,
+          "mean": 1.5832583258325832,
+          "sd": 0.4931302992060362
+        },
+        "vigorous_activity_code": {
+          "n_observed": 2222,
+          "missing_fraction": 0.0,
+          "mean": 1.7466246624662467,
+          "sd": 0.4350418968725225
+        },
+        "sedentary_minutes": {
+          "n_observed": 2208,
+          "missing_fraction": 0.0063006300630063005,
+          "mean": 330.50588768115944,
+          "sd": 195.87361719193646
+        },
+        "sleep_hours": {
+          "n_observed": 2204,
+          "missing_fraction": 0.008100810081008101,
+          "mean": 7.570553539019964,
+          "sd": 1.5995884236701436
+        },
+        "bmi": {
+          "n_observed": 2195,
+          "missing_fraction": 0.012151215121512151,
+          "mean": 29.753120728929385,
+          "sd": 7.435573360241723
+        },
+        "systolic_mmhg": {
+          "n_observed": 1990,
+          "missing_fraction": 0.10441044104410441,
+          "mean": 125.27537688442212,
+          "sd": 19.515693411328115
+        },
+        "fasting_glucose_mmol_l": {
+          "n_observed": 2222,
+          "missing_fraction": 0.0,
+          "mean": 6.307478823716806,
+          "sd": 2.067037322462693
+        },
+        "fasting_insulin_uiu_ml": {
+          "n_observed": 2177,
+          "missing_fraction": 0.02025202520252025,
+          "mean": 14.338713826366558,
+          "sd": 20.152428547896786
+        },
+        "homa_ir": {
+          "n_observed": 2177,
+          "missing_fraction": 0.02025202520252025,
+          "mean": 4.474095359179362,
+          "sd": 8.918428031020142
+        },
+        "hba1c_percent": {
+          "n_observed": 2219,
+          "missing_fraction": 0.0013501350135013501,
+          "mean": 5.843262730959892,
+          "sd": 1.0886799233825006
+        },
+        "triglycerides_mg_dl": {
+          "n_observed": 2185,
+          "missing_fraction": 0.01665166516651665,
+          "mean": 112.87139588100686,
+          "sd": 103.56499096947128
+        },
+        "hdl_mg_dl": {
+          "n_observed": 2185,
+          "missing_fraction": 0.01665166516651665,
+          "mean": 53.36521739130435,
+          "sd": 15.484048221416149
+        },
+        "waist_cm": {
+          "n_observed": 2148,
+          "missing_fraction": 0.0333033303330333,
+          "mean": 100.19338919925514,
+          "sd": 17.17063526710181
+        },
+        "psychiatric_medication_proxy": {
+          "n_observed": 2191,
+          "missing_fraction": 0.01395139513951395,
+          "mean": 0.13144682793245094,
+          "sd": 0.3379655176511532
+        },
+        "hscrp_mg_l": {
+          "n_observed": 2173,
+          "missing_fraction": 0.022052205220522054,
+          "mean": 4.236640589047401,
+          "sd": 8.23639257504341
+        }
+      },
+      "homa_glucose_insulin_correlations": {
+        "homa_ir": {
+          "homa_ir": 1.0,
+          "fasting_glucose_mmol_l": 0.4556614298239529,
+          "fasting_insulin_uiu_ml": 0.8805350519390396
+        },
+        "fasting_glucose_mmol_l": {
+          "homa_ir": 0.4556614298239529,
+          "fasting_glucose_mmol_l": 1.0,
+          "fasting_insulin_uiu_ml": 0.24540082514883724
+        },
+        "fasting_insulin_uiu_ml": {
+          "homa_ir": 0.8805350519390396,
+          "fasting_glucose_mmol_l": 0.24540082514883724,
+          "fasting_insulin_uiu_ml": 1.0
+        }
+      }
+    }
+  },
+  "acute_meals": {
+    "duke": {
+      "n": 268,
+      "n_people": 14,
+      "duplicate_subject_time": 0,
+      "features": {
+        "iauc": {
+          "n_observed": 268,
+          "missing_fraction": 0.0,
+          "mean": 116.66842900368498,
+          "sd": 113.3963360332652
+        },
+        "carbohydrate": {
+          "n_observed": 268,
+          "missing_fraction": 0.0,
+          "mean": 57.73283582089553,
+          "sd": 52.70739705475457
+        },
+        "protein": {
+          "n_observed": 268,
+          "missing_fraction": 0.0,
+          "mean": 20.600746268656717,
+          "sd": 20.888014219110833
+        },
+        "fat": {
+          "n_observed": 237,
+          "missing_fraction": 0.11567164179104478,
+          "mean": 19.671729957805905,
+          "sd": 26.193787317386217
+        },
+        "fiber": {
+          "n_observed": 235,
+          "missing_fraction": 0.12313432835820895,
+          "mean": 4.226382978723405,
+          "sd": 4.261393188146635
+        },
+        "energy": {
+          "n_observed": 268,
+          "missing_fraction": 0.0,
+          "mean": 481.2313432835821,
+          "sd": 416.80228895435494
+        },
+        "hour": {
+          "n_observed": 268,
+          "missing_fraction": 0.0,
+          "mean": 13.759017412935325,
+          "sd": 5.191238792854719
+        },
+        "baseline_glucose": {
+          "n_observed": 268,
+          "missing_fraction": 0.0,
+          "mean": 5.803211909947769,
+          "sd": 1.0051715801519487
+        }
+      },
+      "eligible_patients_by_history": {
+        "5": 12,
+        "10": 10,
+        "20": 3,
+        "40": 0
+      }
+    },
+    "but": {
+      "n": 1116,
+      "n_people": 58,
+      "duplicate_subject_time": 0,
+      "features": {
+        "iauc": {
+          "n_observed": 1116,
+          "missing_fraction": 0.0,
+          "mean": 93.3048365183513,
+          "sd": 79.7814419916396
+        },
+        "carbohydrate": {
+          "n_observed": 1116,
+          "missing_fraction": 0.0,
+          "mean": 54.922670250896054,
+          "sd": 41.65160946230752
+        },
+        "protein": {
+          "n_observed": 1116,
+          "missing_fraction": 0.0,
+          "mean": 21.478136200716843,
+          "sd": 20.314677071152264
+        },
+        "fat": {
+          "n_observed": 1116,
+          "missing_fraction": 0.0,
+          "mean": 17.73270609318996,
+          "sd": 15.865759624274071
+        },
+        "fiber": {
+          "n_observed": 0,
+          "missing_fraction": 1.0,
+          "mean": null,
+          "sd": null
+        },
+        "energy": {
+          "n_observed": 1116,
+          "missing_fraction": 0.0,
+          "mean": 474.93163082437275,
+          "sd": 329.3387413850198
+        },
+        "hour": {
+          "n_observed": 1116,
+          "missing_fraction": 0.0,
+          "mean": 13.658154121863799,
+          "sd": 5.29910092098125
+        },
+        "baseline_glucose": {
+          "n_observed": 1116,
+          "missing_fraction": 0.0,
+          "mean": 5.787051971326165,
+          "sd": 1.0239466428195376
+        }
+      },
+      "eligible_patients_by_history": {
+        "5": 51,
+        "10": 46,
+        "20": 10,
+        "40": 2
+      }
+    },
+    "standardized_mean_difference_but_minus_duke": {
+      "iauc": -0.23830596638205165,
+      "carbohydrate": -0.05915858626746264,
+      "protein": 0.04258483963686502,
+      "fat": -0.08954359196992641,
+      "fiber": null,
+      "energy": -0.016771284851377563,
+      "hour": -0.01922873092596857,
+      "baseline_glucose": -0.015927358711121872
+    }
+  },
+  "instrument_bridge": {
+    "source": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GLU_I.htm",
+    "2013_C501_to_2015_C311_mg_dl": "Y=1.023X-0.5108",
+    "scope": "Analytic sensitivity bridge, not a patient lab correction or explanation of all model error"
+  },
+  "temporal_alignment": {
+    "NHANES": "Same-cycle cross-sectional measures, dietary recall past 24h vs PHQ past 2wk vs laboratory visit; no individual prospective psychiatric outcome",
+    "CGM": "Isolated 2h post-meal windows, >=2 premeal and >=9 postmeal samples, <=15min gaps, <=5min endpoint extension; positive-only trapezoids with exact zero crossings",
+    "timezones": "Source shifted/local-naive CGM dates use an analysis axis only; not verified universal clock/meal scheduling"
+  },
+  "known_feature_limits": [
+    "Acute phase2 population models do not use microbiome, medication, previous meals, sleep or activity despite framework support",
+    "BUT fiber entirely absent and training-imputed; carbohydrate calculation/source definitions and self-report differ",
+    "Phase2 Bayesian PHQ continuous Student-t has negative bounds and zero-heavy bounded outcome; convergence is not calibration",
+    "NHANES fasting subsample selection and complete-case interaction analyses may select participants",
+    "BMI/blood pressure/sleep already in conventional baseline; glucose, insulin and HOMA are highly dependent; no biomarker causal interpretation"
+  ],
+  "source_inventory": {
+    "backend/app/main.py": {
+      "bytes": 3241,
+      "sha256": "80e7b50d9422e07910fc529b6437fc55a98e1483b2b76f00a95bc4f8b52ca6dd"
+    },
+    "backend/app/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/nutrition/composition.py": {
+      "bytes": 1128,
+      "sha256": "1f87593db9ed2fcbffdb243570be4e7a61d695f0a5631479dd4aac3aaf325caf"
+    },
+    "backend/app/nutrition/swiss.py": {
+      "bytes": 3031,
+      "sha256": "cb72168351b0106bae204649c90713f3724b2b50dc55ee326827a759cd0988d1"
+    },
+    "backend/app/nutrition/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/glucose/processing.py": {
+      "bytes": 6699,
+      "sha256": "30b8326934d408aa8f7aa08f3e39a2edb270e6b3f238fcde97eef25735fea45f"
+    },
+    "backend/app/glucose/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/patients/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/repositories/observations.py": {
+      "bytes": 2104,
+      "sha256": "698cd708558ac66de4a6da5b5459db819ff580e828343f65c4bf181fa860b117"
+    },
+    "backend/app/repositories/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/biomarkers/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/integrations/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/integrations/providers.py": {
+      "bytes": 4061,
+      "sha256": "5b92de338104ee9d2d842d10ff3dce5cfda38e936371687095342483cdd99256"
+    },
+    "backend/app/research/routes.py": {
+      "bytes": 16983,
+      "sha256": "afa4f309db15acdae55cd559d8847de636355cc9792867bd92c32e09ae449416"
+    },
+    "backend/app/research/tasks.py": {
+      "bytes": 1870,
+      "sha256": "f016cf783e9fb8990c1a03c14d588dd23d0e597dcb49c812a167a561d2d57c5a"
+    },
+    "backend/app/research/schemas.py": {
+      "bytes": 2750,
+      "sha256": "0614e0eef4245007d4a17d33937e6c053438afd98cfd9d38d9a9832a959a1e8d"
+    },
+    "backend/app/research/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/research/models.py": {
+      "bytes": 5724,
+      "sha256": "3e5060c7f6179bae190c30d950a2648ad07d27e9d0f7871f0f283611a220bfef"
+    },
+    "backend/app/cognition/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/brain_health/routes.py": {
+      "bytes": 27948,
+      "sha256": "f9f25dd5a005972ccfd4e20c5ac246ad05ec03fb70ff270bdcf734d18af81579"
+    },
+    "backend/app/brain_health/neuro.py": {
+      "bytes": 7970,
+      "sha256": "56f2964b8aca8a7a600e149b697620edab8601286dfe9c1e74168b12de18e0d6"
+    },
+    "backend/app/brain_health/learning.py": {
+      "bytes": 7347,
+      "sha256": "4c557d518ccfa8be85a5e82b473370945565d7730e53dfcfd417a54dad8bedfd"
+    },
+    "backend/app/brain_health/schemas.py": {
+      "bytes": 4650,
+      "sha256": "76f02d5b8c6a2156b28ff5811288f73c4a0fc2340643e3d656aed38a9f77962e"
+    },
+    "backend/app/brain_health/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/brain_health/models.py": {
+      "bytes": 5398,
+      "sha256": "58f9853075c38263513cd2ead6f05296b766b04ed7f25d4bf5882cc45e64fcca"
+    },
+    "backend/app/reporting/export.py": {
+      "bytes": 2695,
+      "sha256": "ae2612c6001f8516575db10639c62798bdbeb0a419e59f7f3a49582cdfe0de36"
+    },
+    "backend/app/reporting/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/core/config.py": {
+      "bytes": 2392,
+      "sha256": "df38a9fb621faaaba1207eab59e465f7c42b228d11525c0c5e2a2baf21cf0a80"
+    },
+    "backend/app/core/units.py": {
+      "bytes": 1255,
+      "sha256": "b53b309d588da5b2d0b06c5f4b4cb3c83e14b9785d5f646915dadfc796879bf6"
+    },
+    "backend/app/core/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/core/middleware.py": {
+      "bytes": 2857,
+      "sha256": "0eb017f44db66b0be8616155a494d092b69590217b6d771eef7ca8141c92e705"
+    },
+    "backend/app/core/measurement_rules.py": {
+      "bytes": 826,
+      "sha256": "d216266e5c490770df6c6fa07e431503169a15e60b71bf7722775eb3f971e8d0"
+    },
+    "backend/app/workers/tasks.py": {
+      "bytes": 1695,
+      "sha256": "96ad3aded0e6c275bcade15dc6f7f2101c4ed0c695d08b8875c0fcbf9d87bd7e"
+    },
+    "backend/app/workers/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/models/entities.py": {
+      "bytes": 15641,
+      "sha256": "0ee0f1e5cf1d28dceed7f5624112daad98652909c65a64f7cb27b74e0f12fcea"
+    },
+    "backend/app/models/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/treatments/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/microbiome/processing.py": {
+      "bytes": 1969,
+      "sha256": "2d3f806d8308bf316c891f5515dcb5b76a1051f1a42684852cce1312a326e027"
+    },
+    "backend/app/microbiome/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/database/session.py": {
+      "bytes": 1453,
+      "sha256": "0ed341b0b83359283901c12513b0c27e4cd729b5710f0c8f15d23dcaf912293c"
+    },
+    "backend/app/database/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/api/routes.py": {
+      "bytes": 41178,
+      "sha256": "7d7013c1ec07f6873987b58f0fc7b82a0f777e79ed3176ae4a9b12d6136d8c81"
+    },
+    "backend/app/api/auth.py": {
+      "bytes": 6266,
+      "sha256": "d650f254165d42603a559e9c0ce99c5dcac2f08c11cc1ee054b187959346c165"
+    },
+    "backend/app/api/clinical.py": {
+      "bytes": 11517,
+      "sha256": "14455be4e4ed8ef35f7385124cf1f0e4e1ff4ee4304fe152fd0758b8e8bbf2c2"
+    },
+    "backend/app/api/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/wearables/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/schemas/inputs.py": {
+      "bytes": 8136,
+      "sha256": "47b28e7dc7bc829db34ef0d995a487e9833fc2f6417f037469f7f8d485892cd4"
+    },
+    "backend/app/schemas/outputs.py": {
+      "bytes": 1170,
+      "sha256": "8cf20939f4318e13276c5fd457582001d2b7855a5cfe8e0547ae9661506e94fa"
+    },
+    "backend/app/schemas/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/recommendations/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/psychometrics/scoring.py": {
+      "bytes": 1459,
+      "sha256": "5437794e9a427218de8de228187b337106861a6c71fd90e7e0ebe4ccec3439f5"
+    },
+    "backend/app/psychometrics/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/services/privacy.py": {
+      "bytes": 2460,
+      "sha256": "ae55c6f72c4db61ed39cc93b5936bb43be2b6815d113e6ec551ee57bc480dd3a"
+    },
+    "backend/app/services/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/app/authentication/security.py": {
+      "bytes": 4022,
+      "sha256": "21f4688f323132aa7560bccb634e46353312bacf094c57f7870ae0b0255d494e"
+    },
+    "backend/app/authentication/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/migrations/env.py": {
+      "bytes": 863,
+      "sha256": "f482dd3ed5c11392d09dec944679319cfa73657dd91c3c196dde224e45c7f864"
+    },
+    "backend/migrations/versions/418d138b7693_initial_schema.py": {
+      "bytes": 33855,
+      "sha256": "df7b244d148180d38a6315cb4f2189f6b851a5de56b4cbc8a1770b169e1c2a65"
+    },
+    "backend/migrations/versions/6b447b6b2503_phase3_adaptive_brain_health.py": {
+      "bytes": 11954,
+      "sha256": "d3159e4b2e06d72ace1a93da334cd48a912dd2904557dfb5ed488716089ba5eb"
+    },
+    "backend/migrations/versions/e89bec91afb3_privacy_tombstone.py": {
+      "bytes": 671,
+      "sha256": "b57a7281413c325d531a7085855362f37f342fab4ff925a90390a4c88ae4f5d1"
+    },
+    "backend/migrations/versions/ae82089d9e05_research_run_patient_isolation.py": {
+      "bytes": 1219,
+      "sha256": "a0f12a47f76d526c524ae6df612ef577c8bf4ee9636549808af7576eefd5f5b2"
+    },
+    "backend/migrations/versions/47cef0b75db4_food_allergen_review.py": {
+      "bytes": 647,
+      "sha256": "be4a04266dc23a5a065111422c409c405b0273b0b8ef86474ccb631326a3807e"
+    },
+    "backend/migrations/versions/e75c1959152f_phase2_research_engine.py": {
+      "bytes": 11920,
+      "sha256": "9b8757f39e2c1eefb8eb21160c7b7e18d1dfe9b2fbba3a78cf004d085f0f62ca"
+    },
+    "ml/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ml/longitudinal_analysis/analysis.py": {
+      "bytes": 3326,
+      "sha256": "e9f95e88bc49123d9555524a59b642ab94cd56f6ce6911c627913467b790a4d3"
+    },
+    "ml/longitudinal_analysis/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ml/research/individual.py": {
+      "bytes": 4723,
+      "sha256": "b526086efa492e05e9f84aceffaf3f0680f8aeac28cc32c9ebbf864f58acf45b"
+    },
+    "ml/research/baselines.py": {
+      "bytes": 9898,
+      "sha256": "e5f617fde310942451ed6c49fca3d7964389e6388dbe5b7f8441f03ef54be023"
+    },
+    "ml/research/acquisition.py": {
+      "bytes": 1800,
+      "sha256": "3f50e899c2bca54aa01b075698aa5cfedcf1d41652f8929647b69f853a7cf9b2"
+    },
+    "ml/research/harmonize.py": {
+      "bytes": 5847,
+      "sha256": "9722417beae925990bb26066c2ebce1bb769ea26ad071c5b76ea3d0299b53267"
+    },
+    "ml/research/causal.py": {
+      "bytes": 5492,
+      "sha256": "087f3a35e0123598e2e0ea06b7d915c8e6c76857028a4c31437995aa7b3dd888"
+    },
+    "ml/research/bayesian.py": {
+      "bytes": 7571,
+      "sha256": "eba27de4ce584507c103e955f340fe8cb88a16eb141d745404eeba42f2a126ef"
+    },
+    "ml/research/cgm_cohorts.py": {
+      "bytes": 7883,
+      "sha256": "da73be0efe71f60b3a9cc3ead9010d12840530056963c43256090185f7d4d4b1"
+    },
+    "ml/research/synthetic.py": {
+      "bytes": 4905,
+      "sha256": "884becd8dcc04fdfb2f721e408bd989f300430f8db869457312851be00a44ed8"
+    },
+    "ml/research/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ml/validation/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ml/validation/evaluation.py": {
+      "bytes": 3088,
+      "sha256": "d5710b1bcc2b4c81d301ba7d5779c3efdda47b6a15b5f5aeeba06c462477c1e9"
+    },
+    "ml/adaptive/personalization.py": {
+      "bytes": 12029,
+      "sha256": "f33da8e7dee4b38f8639d8e6bfd946174ba94196bddccd39b0fdb43429714538"
+    },
+    "ml/adaptive/calibration.py": {
+      "bytes": 1890,
+      "sha256": "c76eda64f2c5154e9c5360735f81425b980e9eadabf4d403e07b85d4bae524dc"
+    },
+    "ml/adaptive/phenotypes.py": {
+      "bytes": 13677,
+      "sha256": "ea6292f5f4c278de1d06924d17332bb6064050f0ddd5a36c3c4be32a3b9b6371"
+    },
+    "ml/adaptive/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ml/glucose_prediction/training.py": {
+      "bytes": 5184,
+      "sha256": "bae2507f4030f0c780598a94317da50687a228d2bafc5226cf72931d6f2e2679"
+    },
+    "ml/glucose_prediction/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ml/model_registry/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ml/model_registry/inference.py": {
+      "bytes": 3624,
+      "sha256": "eca108849e55e3b785e30a544a8c9d83bc06ddba35a55b4d9d0352a8359702a5"
+    },
+    "ml/preprocessing/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ml/feature_engineering/features.py": {
+      "bytes": 1624,
+      "sha256": "1174927c50889f667de5cae3def054eabbe0339aa3e01d45429587751b784304"
+    },
+    "ml/feature_engineering/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ml/nutritional_optimization/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ml/nutritional_optimization/optimizer.py": {
+      "bytes": 3694,
+      "sha256": "f073dc342e930f1aaba278db99fb12ca5c02eaa94af9fd1c4dd8d690aadd808f"
+    },
+    "scripts/research_download_cgm.py": {
+      "bytes": 3433,
+      "sha256": "1cbecc0c8aaf0d3c91afed05bbf0c19e313d1994d02a10ae4dad2d8b7342a41b"
+    },
+    "scripts/research_import_registry.py": {
+      "bytes": 4619,
+      "sha256": "53a00908e75524daa6cdf68666c5c747a61db1c4940b193beb6ff37bc7132299"
+    },
+    "scripts/smoke_worker.py": {
+      "bytes": 2130,
+      "sha256": "45756e417bad9b8b5f3b533478ef2c08e232d572ada9bfbbb796830b2d095f8c"
+    },
+    "scripts/research_notebooks.py": {
+      "bytes": 4153,
+      "sha256": "a80da2d80cefb2cd1b24955d066d2ec292a5c96ebcdf45fa217c6071facbd620"
+    },
+    "scripts/research_download_nhanes.py": {
+      "bytes": 1166,
+      "sha256": "f0ca5e4a492090aeec69d177d7f044dd7aedfb777094e4b91d8a37ce020cb184"
+    },
+    "scripts/bootstrap_admin.py": {
+      "bytes": 1043,
+      "sha256": "dfea185b14eac00570423fa963c4c020cb242864f83d161464a9cb5dc742bc5a"
+    },
+    "scripts/research_release_report.py": {
+      "bytes": 972,
+      "sha256": "138dd294efbe7c3de5e7de1a7d22d17afa3de9a9573ec0c7825f9155c2867081"
+    },
+    "scripts/research_evidence.py": {
+      "bytes": 11410,
+      "sha256": "1629715dc76b3fd7ec164665da9ff3955ff583c094b5858cf86e6808394cf3a7"
+    },
+    "scripts/phase3_seed_frontend.py": {
+      "bytes": 7651,
+      "sha256": "4ee43233f6dd8c4a29d0a381a91e3c4331d12ee922180a72100a0ce5d65d0e1f"
+    },
+    "scripts/research_cgm.py": {
+      "bytes": 1197,
+      "sha256": "53fd63246a442d04e82abc094343d39a63b4b6d8dc63e7661ae0fe9293ef1705"
+    },
+    "scripts/research_registry.py": {
+      "bytes": 10993,
+      "sha256": "87a523918cc81cb320faf91090f4ebe4f053c79642db2ee9c45d4bb9f0cdf5f5"
+    },
+    "scripts/research_phenotypes.py": {
+      "bytes": 2125,
+      "sha256": "eff46685938bab449675ea72ff0d3501622976b4f9d553dca49b61d396968884"
+    },
+    "scripts/smoke_storage.py": {
+      "bytes": 761,
+      "sha256": "b36461157a5d47cd038c72d9cf62728b301c83c8fcdd32321fb06119872e2971"
+    },
+    "scripts/register_model.py": {
+      "bytes": 1362,
+      "sha256": "6cf93ad0f44f8b388ce8845c11b083345fa34dcd59023c23ed13220280b672b2"
+    },
+    "scripts/phase3_compose_smoke.py": {
+      "bytes": 5065,
+      "sha256": "0a52379daef777f8118540d53c8b7b7a33916a2abb420198a783efa5b1524b11"
+    },
+    "scripts/phase3_execute_notebooks.py": {
+      "bytes": 2481,
+      "sha256": "7a226b21ea16c61b30b0156a1293b2e7df99d291e441dce902868393ca5d37cf"
+    },
+    "scripts/seed_synthetic.py": {
+      "bytes": 11350,
+      "sha256": "4fe4e0403fb06c513a48ab64decf79a15c38b6374b103df90693525fe4d57697"
+    },
+    "scripts/phase3_personalization.py": {
+      "bytes": 512,
+      "sha256": "af85a5ea53345b232726f0b36e9f4dd8b90db4999389939203aa40c4c6e61c7a"
+    },
+    "scripts/phase3_calibration.py": {
+      "bytes": 4320,
+      "sha256": "996da0f08ee73fadcedb3d657c79a962a480463bf0c095ed12e43a4268ad288f"
+    },
+    "scripts/phase3_audit.py": {
+      "bytes": 4216,
+      "sha256": "f004cfdfffd328c45997991bb3e89b2163f5c63675f996419122bc59348ebf21"
+    },
+    "scripts/export_synthetic.py": {
+      "bytes": 1116,
+      "sha256": "97309db2f203140b97210e0635ec8c541302c73056b75fadeec1f2f6f70a161c"
+    },
+    "scripts/phase3_phenotypes.py": {
+      "bytes": 319,
+      "sha256": "acc07ea61f7b41f410f6efebdd0a7270ad41113a6bb9ec6dd27ea2e8ab90100e"
+    },
+    "scripts/phase3_import.py": {
+      "bytes": 1772,
+      "sha256": "06c4f1bd6fa824cef475951454723fcc5a9dad80514aeb0e86b4a601f33aa8e8"
+    },
+    "scripts/research_meal_bayesian.py": {
+      "bytes": 2367,
+      "sha256": "24f7a656f90c5b930f4a1b8af089d0884b5c6b66720148e89e0224eecde73c74"
+    },
+    "scripts/research_baselines.py": {
+      "bytes": 727,
+      "sha256": "10a20ad915c498b38be24a642ec4ccd7918e22a14cb55d6685401ee0d0acb49e"
+    },
+    "scripts/import_swiss.py": {
+      "bytes": 500,
+      "sha256": "f01d025541ac860b006657bbecaf44d99c8c4e1c99f733182d7117a05e0d52b9"
+    },
+    "scripts/generate_artifacts.py": {
+      "bytes": 1866,
+      "sha256": "68c83bf6a519f1c1a3d2395241a2d6ab462a8ad730851b0ad8e6e09d1ba69959"
+    },
+    "scripts/init_storage.py": {
+      "bytes": 490,
+      "sha256": "83a1cfc7489d1b819cced3b2e835ccd4598772de8696aca537a75c87ccc5b01b"
+    },
+    "scripts/research_external_validation.py": {
+      "bytes": 1340,
+      "sha256": "5baaf1495945d4e2abee9f4588937ec2a00c9292fb30c923f691f8b866f412e3"
+    },
+    "scripts/research_bayesian.py": {
+      "bytes": 2971,
+      "sha256": "a2209a340fe0e4584a0557ccc9f176b1f80342885f9eff18207170fb39b62e76"
+    },
+    "scripts/research_results_summary.py": {
+      "bytes": 7332,
+      "sha256": "7b7475070a2bb0bacfaf25a68820701e12e5c5fd5ffcc7fa948973336a91122f"
+    },
+    "scripts/phase3_download_validation.py": {
+      "bytes": 1176,
+      "sha256": "53302dce667c0fcf209b1652a510c87b4ef520d6f4a96fb292b4530120727677"
+    }
+  }
+}
