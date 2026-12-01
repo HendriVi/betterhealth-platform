@@ -1,6 +1,9 @@
+from pathlib import Path
+
 from fastapi import FastAPI, HTTPException
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 from sqlalchemy import text
 from sqlalchemy.exc import IntegrityError
 from starlette.middleware.trustedhost import TrustedHostMiddleware
@@ -12,6 +15,9 @@ from app.brain_health.routes import router as brain_router
 from app.core.config import get_settings
 from app.core.middleware import SecurityMiddleware
 from app.database.session import engine
+from app.product.browser_auth import router as browser_router
+from app.product.commerce import router as commerce_router
+from app.product.routes import router as product_router
 from app.research.routes import router as research_router
 from app.schemas.outputs import ErrorOutput
 
@@ -35,6 +41,9 @@ app.include_router(router, prefix="/api/v1")
 app.include_router(clinical_router, prefix="/api/v1")
 app.include_router(research_router, prefix="/api/v1")
 app.include_router(brain_router, prefix="/api/v1")
+app.include_router(product_router, prefix="/api/v1")
+app.include_router(browser_router, prefix="/api/v1")
+app.include_router(commerce_router, prefix="/api/v1")
 
 
 @app.exception_handler(HTTPException)
@@ -92,3 +101,31 @@ def ready():
     except Exception:
         raise HTTPException(503, "Database or migrations unavailable") from None
     return {"status": "ready", "clinical_activation": get_settings().clinical_activation}
+
+
+# One origin for browser UI and API. No research files or patient records are static assets.
+
+
+frontend_dist = Path(__file__).resolve().parents[2] / "frontend" / "dist"
+if (frontend_dist / "assets").is_dir():
+    app.mount("/assets", StaticFiles(directory=frontend_dist / "assets"), name="frontend-assets")
+
+
+@app.get("/manifest.webmanifest", include_in_schema=False)
+def webmanifest():
+    path = frontend_dist / "manifest.webmanifest"
+    if not path.is_file():
+        raise HTTPException(404, "Build frontend assets first")
+    return FileResponse(path, media_type="application/manifest+json")
+
+
+@app.get("/{ui_path:path}", include_in_schema=False)
+def frontend(ui_path: str):
+    if ui_path and ui_path.split("/")[0] not in {"login", "client", "clinician", "invitation"}:
+        raise HTTPException(404, "Not found")
+    path = frontend_dist / "index.html"
+    if not path.is_file():
+        raise HTTPException(
+            503, "Frontend assets are not built; run npm ci and npm run build in frontend"
+        )
+    return FileResponse(path, media_type="text/html")

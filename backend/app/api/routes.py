@@ -26,6 +26,7 @@ from app.models.entities import (
     LabResult,
     Meal,
     MealItem,
+    Medication,
     MicrobiomeFeature,
     MicrobiomeSample,
     ModelVersion,
@@ -576,6 +577,7 @@ def food(body: FoodInput, user=AUTH, db: Session = DB):
 @router.get("/foods", tags=["nutrition"])
 def foods(
     q: str = "",
+    reviewed_for_planning: bool = False,
     barcode: str | None = None,
     offset: int = Query(0, ge=0),
     limit: int = Query(50, ge=1, le=200),
@@ -583,6 +585,8 @@ def foods(
     db: Session = DB,
 ):
     query = select(Food).where(Food.name.ilike("%" + q + "%"))
+    if reviewed_for_planning:
+        query = query.where(Food.allergen_reviewed.is_(True))
     if barcode:
         query = query.where(Food.barcode == barcode)
     return result_list(db, query.order_by(Food.name), offset, limit)
@@ -748,6 +752,7 @@ def timeline(
     for r in db.scalars(current_observations(patient_id)):
         events.append({"at": r.measured_at, "type": r.kind, "record": encoded(r)})
     for model, timefield, label in [
+        (Medication, "started_at", "medication"),
         (Meal, "consumed_at", "meal"),
         (Assessment, "completed_at", "assessment"),
         (Treatment, "started_at", "treatment"),
@@ -1090,6 +1095,47 @@ def export(patient_id: UUID, user=AUTH, db: Session = DB):
     from app.reporting.export import export_patient
 
     result = export_patient(db, p)
+    # Preserve research record identities/provenance without presenting unapproved outputs as care.
+    for name in [
+        "predictions",
+        "analyses",
+        "research_runs",
+        "research_hypotheses",
+        "brain_formulations",
+        "adaptive_meal_states",
+        "adaptive_meal_updates",
+        "individual_bayesian_beliefs",
+        "individual_belief_updates",
+        "research_recommendations",
+    ]:
+        if name in result.get("records", {}):
+            result["records"][name] = [
+                {
+                    **{
+                        k: v
+                        for k, v in r.items()
+                        if k
+                        not in {
+                            "result",
+                            "state",
+                            "posterior",
+                            "content",
+                            "statement",
+                            "evidence",
+                            "hypothesis_ids",
+                            "measured_response",
+                        }
+                    },
+                    "output_status": "experimental_output_withheld_from_clinical_export",
+                }
+                for r in result["records"][name]
+            ]
+    if user.role == "patient":
+        result.get("records", {})["nutrition_plans"] = [
+            r
+            for r in result.get("records", {}).get("nutrition_plans", [])
+            if r.get("status") == "approved"
+        ]
     audit(db, user, "patient.export", patient_id, patient_id)
     db.commit()
     return result

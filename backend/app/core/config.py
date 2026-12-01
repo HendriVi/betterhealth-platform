@@ -23,6 +23,8 @@ class Settings(BaseSettings):
     model_artifact_root: str = "./artifacts"
     research_root: str = "./research"
     max_upload_bytes: int = 10 * 1024 * 1024
+    product_activation: bool = False
+    product_review_reference: str = ""
     clinical_activation: bool = False
     clinical_review_reference: str = ""
     smtp_host: str = ""
@@ -51,6 +53,8 @@ class Settings(BaseSettings):
                 or "development" in self.s3_secret_key
             ):
                 raise ValueError("Secure deployment configuration is incomplete")
+        if self.product_activation and not self.product_review_reference:
+            raise ValueError("Product activation requires independent release review reference")
         if self.clinical_activation and not self.clinical_review_reference:
             raise ValueError("Clinical activation requires review reference")
         return self

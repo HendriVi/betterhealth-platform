@@ -39,8 +39,20 @@ class MechanismInput(Strict):
     counterevidence_observation_ids: list[UUID]
     uncertainty: str = Field(min_length=10)
     discriminating_measure: str
+    evidence_ids: list[str] = Field(default_factory=list, max_length=20)
+    cost_burden: str = "Not assessed"
+    expected_timescale: str = "Not specified"
+    review_criterion: str = "Clinical review required"
     status: Literal["proposed", "uncertain", "supported", "rejected"] = "proposed"
     supersedes_id: UUID | None = None
+
+    @field_validator("evidence_ids")
+    @classmethod
+    def registered_evidence_ids(cls, values):
+        allowed = {f"A{i}" for i in range(1, 68)}
+        if not set(values) <= allowed:
+            raise ValueError("Unknown evidence inventory identifier")
+        return values
 
 
 class FormulationInput(Strict):

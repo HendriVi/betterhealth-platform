@@ -1,0 +1,19 @@
+
+> betterhealth-client@0.4.0 test:e2e
+> playwright test
+
+
+Running 3 tests using 1 worker
+
+(node:572016) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [desktop] › tests/e2e/product.spec.ts:37:1 › client saves check-in, meal, sleep and medication through the API; records survive refresh (7.7s)
+  ✓  2 [desktop] › tests/e2e/product.spec.ts:116:1 › clinician drafts and approves an adequate plan; client sees only the approved version (10.8s)
+  ✓  3 [desktop] › tests/e2e/product.spec.ts:183:1 › external signup verifies local email, sandbox upgrade changes access and cancellation keeps own records (2.0s)
+
+  3 passed (21.6s)
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

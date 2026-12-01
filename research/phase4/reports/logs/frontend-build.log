@@ -1,0 +1,19 @@
+
+> betterhealth-client@0.4.0 build
+> tsc -b && vite build
+
+vite v8.4.0 building client environment for production...
+transforming...
+✓ 25 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.58 kB │ gzip:  0.37 kB
+dist/assets/index-CM5Pq8Nh.css   18.20 kB │ gzip:  4.47 kB
+dist/assets/index-CRBRZt1X.js   299.36 kB │ gzip: 89.65 kB
+
+✓ built in 86ms
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

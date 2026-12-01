@@ -1,0 +1,212 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.00kB 0.0s done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 2.2s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 CACHED
+
+#4 [internal] load metadata for ghcr.io/astral-sh/uv:0.9.9
+#4 DONE 4.1s
+
+#5 [internal] load metadata for docker.io/library/python:3.12.12-slim-bookworm
+#5 DONE 5.4s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 365B done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 1.95MB 0.0s done
+#7 DONE 0.0s
+
+#8 [stage-0 1/3] FROM docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#8 resolve docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c 0.0s done
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 0B / 28.24MB 0.1s
+#8 sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 0B / 3.52MB 0.1s
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 0B / 13.67MB 0.1s
+#8 sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c 9.13kB / 9.13kB done
+#8 sha256:2986c55feb36e6cae00fa1fefb454283e4b33f35e75ff8bdd123b134130be301 1.75kB / 1.75kB done
+#8 sha256:9cb180cb36bd45dc786105b834d3cb5f3b1d69a6a63c79ca10fc64f108aa649a 5.68kB / 5.68kB done
+#8 sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 1.05MB / 3.52MB 3.1s
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 1.05MB / 13.67MB 3.1s
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 2.10MB / 28.24MB 3.6s
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 2.10MB / 13.67MB 3.6s
+#8 sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 2.10MB / 3.52MB 3.7s
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 3.15MB / 13.67MB 4.1s
+#8 sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 3.15MB / 3.52MB 4.3s
+#8 sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 3.52MB / 3.52MB 4.5s done
+#8 sha256:dbeb2af0e7bd53c2dff6896f9bde583874dc48fbb85d8cda0e9040dec5424ca8 0B / 249B 4.6s
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 4.19MB / 13.67MB 4.7s
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 4.19MB / 28.24MB 4.9s
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 5.24MB / 13.67MB 5.4s
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 6.29MB / 13.67MB 6.1s
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 6.29MB / 28.24MB 6.5s
+#8 sha256:dbeb2af0e7bd53c2dff6896f9bde583874dc48fbb85d8cda0e9040dec5424ca8 249B / 249B 6.5s done
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 7.34MB / 13.67MB 6.6s
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 8.39MB / 13.67MB 7.3s
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 8.39MB / 28.24MB 7.9s
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 9.44MB / 13.67MB 7.9s
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 10.49MB / 13.67MB 8.5s
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 11.53MB / 13.67MB 9.1s
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 10.49MB / 28.24MB 9.4s
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 12.58MB / 13.67MB 9.7s
+#8 ...
+
+#9 FROM ghcr.io/astral-sh/uv:0.9.9@sha256:f6e3549ed287fee0ddde2460a2a74a2d74366f84b04aaa34c1f19fec40da8652
+#9 resolve ghcr.io/astral-sh/uv:0.9.9@sha256:f6e3549ed287fee0ddde2460a2a74a2d74366f84b04aaa34c1f19fec40da8652 0.0s done
+#9 sha256:510205f57cec7403cdd923ce6dd98a4119fcc671f2d4f10b014fd786576c88ea 1.30kB / 1.30kB done
+#9 sha256:f6e3549ed287fee0ddde2460a2a74a2d74366f84b04aaa34c1f19fec40da8652 2.19kB / 2.19kB done
+#9 sha256:2fdbcf58c1339b1cbc6deba77bd0540df11a20dbba1df75f21c0bf959afccc4e 669B / 669B done
+#9 sha256:135a54ef94ecccf6aedbc65021bfd399bf55d8a8cc8489a695f83e820c7a1377 6.29MB / 21.70MB 10.0s
+#9 sha256:88aaaa13c5b10b5ad50808934aa435011fd2513f1890f80451d006930e903ea9 0B / 98B 10.2s
+#9 ...
+
+#8 [stage-0 1/3] FROM docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#8 sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 13.67MB / 13.67MB 10.2s done
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 12.58MB / 28.24MB 10.8s
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 14.68MB / 28.24MB 12.3s
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 16.78MB / 28.24MB 13.8s
+#8 ...
+
+#9 FROM ghcr.io/astral-sh/uv:0.9.9@sha256:f6e3549ed287fee0ddde2460a2a74a2d74366f84b04aaa34c1f19fec40da8652
+#9 sha256:135a54ef94ecccf6aedbc65021bfd399bf55d8a8cc8489a695f83e820c7a1377 21.70MB / 21.70MB 14.1s done
+#9 sha256:88aaaa13c5b10b5ad50808934aa435011fd2513f1890f80451d006930e903ea9 98B / 98B 11.3s done
+#9 extracting sha256:135a54ef94ecccf6aedbc65021bfd399bf55d8a8cc8489a695f83e820c7a1377 0.2s done
+#9 extracting sha256:88aaaa13c5b10b5ad50808934aa435011fd2513f1890f80451d006930e903ea9 done
+#9 DONE 14.5s
+
+#8 [stage-0 1/3] FROM docker.io/library/python:3.12.12-slim-bookworm@sha256:593bd06efe90efa80dc4eee3948be7c0fde4134606dd40d8dd8dbcade98e669c
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 18.87MB / 28.24MB 15.3s
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 20.97MB / 28.24MB 16.9s
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 23.07MB / 28.24MB 18.2s
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 25.17MB / 28.24MB 19.7s
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 27.26MB / 28.24MB 21.3s
+#8 sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 28.24MB / 28.24MB 21.9s done
+#8 extracting sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 0.1s
+#8 extracting sha256:84a2afebaf4de2e8eb885634a69abd0087b79c947c53fa4f0481235d6dfadc6c 1.4s done
+#8 extracting sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1
+#8 extracting sha256:2e8ff2a71e9573673dd17ca594722bd27eed7eb917debc0fb74ff9eb5d522ad1 0.5s done
+#8 extracting sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e
+#8 extracting sha256:f9f25941dc135427be9d16894ce71a921adff16e2d43060139ed05c33fcd668e 0.8s done
+#8 extracting sha256:dbeb2af0e7bd53c2dff6896f9bde583874dc48fbb85d8cda0e9040dec5424ca8
+#8 extracting sha256:dbeb2af0e7bd53c2dff6896f9bde583874dc48fbb85d8cda0e9040dec5424ca8 done
+#8 DONE 25.3s
+
+#10 [stage-0 2/3] WORKDIR /app
+#10 DONE 0.5s
+
+#11 [stage-0 3/3] RUN --mount=type=bind,source=.,target=/src,readonly     --mount=from=ghcr.io/astral-sh/uv:0.9.9,source=/uv,target=/usr/local/bin/uv     --mount=type=secret,id=proxy_ca     mkdir -p /app && cp -a /src/. /app/ && cd /app &&     if [ -f /run/secrets/proxy_ca ]; then export SSL_CERT_FILE=/run/secrets/proxy_ca; fi &&     UV_CACHE_DIR=/tmp/uv-cache UV_LINK_MODE=hardlink uv sync --frozen --no-dev --no-install-project &&     rm -rf /tmp/uv-cache && groupadd --gid 10001 app && useradd --uid 10001 --gid app --no-create-home app && chown -R 10001:10001 /app
+#11 1.003 Using CPython 3.12.12 interpreter at: /usr/local/bin/python3
+#11 1.003 Creating virtual environment at: .venv
+#11 1.828 Downloading psycopg-binary (3.7MiB)
+#11 1.828 Downloading numpy (15.8MiB)
+#11 1.828 Downloading statsmodels (9.9MiB)
+#11 1.828 Downloading pandas (11.8MiB)
+#11 1.877 Downloading pydantic-core (2.2MiB)
+#11 1.917 Downloading scikit-learn (8.7MiB)
+#11 1.917 Downloading botocore (16.5MiB)
+#11 1.917 Downloading cryptography (4.5MiB)
+#11 1.941 Downloading scipy (33.7MiB)
+#11 1.944 Downloading ortools (28.5MiB)
+#11 2.086 Downloading sqlalchemy (3.3MiB)
+#11 3.207  Downloading pydantic-core
+#11 3.771  Downloading psycopg-binary
+#11 3.951  Downloading sqlalchemy
+#11 3.969  Downloading cryptography
+#11 4.861  Downloading statsmodels
+#11 5.243  Downloading scikit-learn
+#11 5.358  Downloading pandas
+#11 6.010  Downloading botocore
+#11 7.232  Downloading numpy
+#11 10.21  Downloading ortools
+#11 10.80  Downloading scipy
+#11 10.80 Prepared 75 packages in 9.77s
+#11 10.88 Installed 75 packages in 78ms
+#11 10.88  + absl-py==2.5.1
+#11 10.88  + alembic==1.20.1
+#11 10.88  + amqp==5.4.2
+#11 10.88  + annotated-doc==0.0.7
+#11 10.88  + annotated-types==0.8.0
+#11 10.88  + anyio==4.16.0
+#11 10.88  + argon2-cffi==25.1.0
+#11 10.88  + argon2-cffi-bindings==26.2.0
+#11 10.88  + billiard==4.3.2
+#11 10.88  + boto3==1.44.16
+#11 10.88  + botocore==1.44.16
+#11 10.88  + celery==5.7.0
+#11 10.88  + certifi==2026.11.20
+#11 10.88  + cffi==2.1.1
+#11 10.88  + click==8.5.1
+#11 10.88  + click-didyoumean==0.3.1
+#11 10.88  + click-plugins==1.1.1.2
+#11 10.88  + click-repl==0.4.1
+#11 10.88  + cloudpickle==3.1.3
+#11 10.88  + cryptography==47.0.0
+#11 10.88  + dnspython==2.9.2
+#11 10.88  + email-validator==2.4.0
+#11 10.88  + et-xmlfile==2.0.0
+#11 10.88  + fastapi==0.165.0
+#11 10.88  + greenlet==3.5.6
+#11 10.88  + h11==0.16.0
+#11 10.88  + httpcore==1.0.9
+#11 10.88  + httpx==0.29.0
+#11 10.88  + idna==3.20
+#11 10.88  + immutabledict==4.3.1
+#11 10.88  + jmespath==1.1.0
+#11 10.88  + joblib==1.6.0
+#11 10.88  + kombu==5.7.0
+#11 10.88  + mako==1.4.3
+#11 10.88  + markupsafe==3.0.4
+#11 10.88  + narwhals==2.30.0
+#11 10.88  + numpy==2.2.6
+#11 10.88  + openpyxl==3.1.5
+#11 10.88  + opentelemetry-api==1.45.3
+#11 10.88  + ortools==9.15.6755
+#11 10.88  + packaging==26.3
+#11 10.88  + pandas==2.3.3
+#11 10.88  + patsy==1.0.3
+#11 10.88  + prompt-toolkit==3.0.53
+#11 10.88  + protobuf==6.33.6
+#11 10.88  + psycopg==3.3.9
+#11 10.88  + psycopg-binary==3.3.9
+#11 10.88  + pwdlib==0.4.2
+#11 10.88  + pycparser==3.12
+#11 10.88  + pydantic==2.14.4
+#11 10.88  + pydantic-core==2.50.5
+#11 10.88  + pydantic-settings==2.16.3
+#11 10.88  + pyjwt==2.15.1
+#11 10.88  + pyotp==2.12.2
+#11 10.88  + python-dateutil==2.9.0.post0
+#11 10.88  + python-dotenv==1.2.4
+#11 10.88  + python-multipart==0.0.34
+#11 10.88  + pytz==2026.6
+#11 10.88  + redis==6.4.0
+#11 10.88  + s3transfer==0.19.3
+#11 10.88  + scikit-learn==1.9.1
+#11 10.88  + scipy==1.18.1
+#11 10.88  + six==1.17.0
+#11 10.88  + sqlalchemy==2.0.58
+#11 10.88  + starlette==1.10.0
+#11 10.88  + statsmodels==0.14.6
+#11 10.88  + threadpoolctl==3.8.0
+#11 10.88  + typing-extensions==4.16.0
+#11 10.88  + typing-inspection==0.4.5
+#11 10.88  + tzdata==2026.6
+#11 10.88  + tzlocal==5.4.5
+#11 10.88  + urllib3==2.8.0
+#11 10.88  + uvicorn==0.55.0
+#11 10.88  + vine==5.1.0
+#11 10.88  + wcwidth==0.9.5
+#11 DONE 11.0s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 1.4s done
+#12 writing image sha256:ae22cb0da72892ea7af723df8ed25acfa68925f6956707828e3f0fb014f5c11e done
+#12 naming to docker.io/library/betterhealth:phase4 done
+#12 DONE 1.4s

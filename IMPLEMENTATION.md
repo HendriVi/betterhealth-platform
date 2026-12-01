@@ -110,3 +110,19 @@ Population learning is research-only until independent validation and explicit r
 ### Phase 3 final scope
 
 All checklist items refer to the bounded software/research scope described in documentation/phase3-results.md, not the complete clinical validation program. Five notebooks were kernel-executed. Twenty additional public NHANES files were downloaded and processed; no restricted or noncommercial new records were accessed. Real-data personalization did not consistently improve held-out accuracy. Conformal interval widening improved observed coverage. Development Compose API/PostgreSQL/Redis/Celery/encrypted-S3 workflow passed using the Cloud development override. Ordinary application-image build, clinical release, raw fNIRS preprocessing, live hardware/provider integration and independent longitudinal psychiatric treatment validation remain incomplete. Exact final checks are in research/phase3/reports/verification.json.
+
+# Phase 4 execution checklist
+
+Baseline commit: fae7d8a. Complete 262-line supplied specification and all 67 appendix records read. Named approved image/PDF assets and BEIDS archives are absent; supplied design tokens are the visual reference, not a claim of pixel matching.
+
+- [x] Reproduce Phase 3 backend checks, preserve artifacts/results and inventory gaps.
+- [x] Persist assessment episodes, measured-response repeatability, verification and care follow-up.
+- [x] Build shared React/TypeScript client and clinician interfaces connected to real APIs.
+- [x] Implement consent-separated sandbox entitlements, signed/idempotent checkout and manual diagnostic fulfillment.
+- [x] Execute end-to-end, selected accessibility, API, migration, bounded credential-pattern and build checks. Container startup failed from disk exhaustion; full exact Compose is unverified.
+- [x] Ledger all 67 records and map requirements to code/tests/status; independently review selected sections/abstracts of five sources. The other 62 remain screening-only.
+- [x] Document numerical results, release gates, prospective pilot and precise unresolved scope.
+
+No clinical release, external deployment, real payment or supplier order is authorized by implementation alone. Research outputs remain separate; no prediction accuracy improvement is presumed.
+
+Completed boxes describe the bounded end-to-end development slice in documentation/phase4-results.md. They do not signify the full specification or clinical production release. Final PostgreSQL: 86 passed; SQLite: 85 passed + 1 PostgreSQL-only skip; frontend: 4 unit + 3 browser journeys passed. Five research notebooks reproduced the prior mixed/negative findings. Ordinary image build passed; startup exhausted VFS disk before the process could run. Full exact Compose, real providers, tamper-evident audit storage, scanning operations, staffed escalation, full evidence review and prospective clinical validation remain open.

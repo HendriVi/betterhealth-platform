@@ -1,0 +1,1010 @@
+{
+  "version": "hierarchical-offset-v1",
+  "research_only": true,
+  "unit": "mmol/L*min",
+  "test_horizon": 5,
+  "all_available": {
+    "5": {
+      "n_patients": 12,
+      "n_test_meals": 60,
+      "population_mae": 95.92821148168262,
+      "individual_mean_mae": 94.02147615629156,
+      "personal_mae": 96.31599333923599,
+      "bayesian95_coverage": 0.8500000000000001,
+      "mean_interval_width": 392.57952090366786,
+      "mae_improvement_vs_population": -0.3877818575533573,
+      "patient_bootstrap_ci95": [
+        -2.724655119850944,
+        1.5471686016191655
+      ],
+      "calibrated95_coverage": null,
+      "warning": "Exploratory patient bootstrap; no clinical validity"
+    },
+    "10": {
+      "n_patients": 10,
+      "n_test_meals": 50,
+      "population_mae": 90.76816360303582,
+      "individual_mean_mae": 87.8122193761233,
+      "personal_mae": 92.69653424421811,
+      "bayesian95_coverage": 0.8800000000000001,
+      "mean_interval_width": 392.46657890629797,
+      "mae_improvement_vs_population": -1.9283706411823034,
+      "patient_bootstrap_ci95": [
+        -5.415992570505564,
+        0.012634222311576177
+      ],
+      "calibrated95_coverage": null,
+      "warning": "Exploratory patient bootstrap; no clinical validity"
+    },
+    "20": {
+      "n_patients": 3,
+      "n_test_meals": 15,
+      "population_mae": 109.20303488032035,
+      "individual_mean_mae": 121.80989346388651,
+      "personal_mae": 111.84093056397732,
+      "bayesian95_coverage": 0.7333333333333334,
+      "mean_interval_width": 373.2893885251946,
+      "mae_improvement_vs_population": -2.637895683656955,
+      "patient_bootstrap_ci95": null,
+      "calibrated95_coverage": null,
+      "warning": "Fewer than five independent patients: no reliable improvement interval"
+    },
+    "40": {
+      "status": "unavailable",
+      "n_patients": 0
+    }
+  },
+  "common_patients_40": {
+    "5": {
+      "status": "unavailable",
+      "n_patients": 0
+    },
+    "10": {
+      "status": "unavailable",
+      "n_patients": 0
+    },
+    "20": {
+      "status": "unavailable",
+      "n_patients": 0
+    },
+    "40": {
+      "status": "unavailable",
+      "n_patients": 0
+    }
+  },
+  "records": [
+    {
+      "patient": "duke:001",
+      "n": 5,
+      "n_available": 20,
+      "n_test": 5,
+      "population_mae": 52.2986051529305,
+      "individual_mean_mae": 55.44542645817329,
+      "personal_mae": 52.292773099362876,
+      "bayesian95_coverage": 1.0,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 400.7446611704316,
+      "calibration": {
+        "factor": null,
+        "n_scores": 15,
+        "n_patients": 3,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-02-14T12:38:00+00:00",
+      "test_start": "2020-02-19T18:00:00+00:00",
+      "fit_patients": [
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:002",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:001",
+      "n": 10,
+      "n_available": 20,
+      "n_test": 5,
+      "population_mae": 52.2986051529305,
+      "individual_mean_mae": 47.73185206593856,
+      "personal_mae": 52.28177678922871,
+      "bayesian95_coverage": 1.0,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 400.744651668556,
+      "calibration": {
+        "factor": null,
+        "n_scores": 5,
+        "n_patients": 1,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-02-17T12:30:00+00:00",
+      "test_start": "2020-02-19T18:00:00+00:00",
+      "fit_patients": [
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:002",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:002",
+      "n": 5,
+      "n_available": 19,
+      "n_test": 5,
+      "population_mae": 104.04402994111865,
+      "individual_mean_mae": 49.36907635248757,
+      "personal_mae": 104.02105439852205,
+      "bayesian95_coverage": 1.0,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 409.4209380236993,
+      "calibration": {
+        "factor": null,
+        "n_scores": 15,
+        "n_patients": 3,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-02-23T13:00:00+00:00",
+      "test_start": "2020-02-27T19:15:00+00:00",
+      "fit_patients": [
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:002",
+      "n": 10,
+      "n_available": 19,
+      "n_test": 5,
+      "population_mae": 104.04402994111865,
+      "individual_mean_mae": 51.61732102120849,
+      "personal_mae": 104.01160686937604,
+      "bayesian95_coverage": 1.0,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 409.4209287167585,
+      "calibration": {
+        "factor": null,
+        "n_scores": 5,
+        "n_patients": 1,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-02-24T09:30:00+00:00",
+      "test_start": "2020-02-27T19:15:00+00:00",
+      "fit_patients": [
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:004",
+      "n": 5,
+      "n_available": 23,
+      "n_test": 5,
+      "population_mae": 83.79019807974706,
+      "individual_mean_mae": 39.063829568957736,
+      "personal_mae": 83.78275862881966,
+      "bayesian95_coverage": 1.0,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 400.7049261307019,
+      "calibration": {
+        "factor": null,
+        "n_scores": 15,
+        "n_patients": 3,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-02-28T12:45:00+00:00",
+      "test_start": "2020-03-04T18:30:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:004",
+      "n": 10,
+      "n_available": 23,
+      "n_test": 5,
+      "population_mae": 83.79019807974706,
+      "individual_mean_mae": 42.94671540862893,
+      "personal_mae": 83.77703856487214,
+      "bayesian95_coverage": 1.0,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 400.7049166114225,
+      "calibration": {
+        "factor": null,
+        "n_scores": 5,
+        "n_patients": 1,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-03-01T08:45:00+00:00",
+      "test_start": "2020-03-04T18:30:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:005",
+      "n": 5,
+      "n_available": 23,
+      "n_test": 5,
+      "population_mae": 59.94880669276406,
+      "individual_mean_mae": 61.450907662499276,
+      "personal_mae": 59.94806010996022,
+      "bayesian95_coverage": 1.0,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 408.0882503612347,
+      "calibration": {
+        "factor": null,
+        "n_scores": 15,
+        "n_patients": 3,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-02-28T22:00:00+00:00",
+      "test_start": "2020-03-05T13:30:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:005",
+      "n": 10,
+      "n_available": 23,
+      "n_test": 5,
+      "population_mae": 59.94880669276406,
+      "individual_mean_mae": 58.76661344887084,
+      "personal_mae": 59.944082493482384,
+      "bayesian95_coverage": 1.0,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 408.08824143642386,
+      "calibration": {
+        "factor": null,
+        "n_scores": 5,
+        "n_patients": 1,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-03-02T16:00:00+00:00",
+      "test_start": "2020-03-05T13:30:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:006",
+      "n": 5,
+      "n_available": 27,
+      "n_test": 5,
+      "population_mae": 161.92899143730088,
+      "individual_mean_mae": 179.48877801334206,
+      "personal_mae": 161.92922919516678,
+      "bayesian95_coverage": 0.6,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 366.30859860190384,
+      "calibration": {
+        "factor": null,
+        "n_scores": 15,
+        "n_patients": 3,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-02-29T23:30:00+00:00",
+      "test_start": "2020-03-06T18:15:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:007",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:006",
+      "n": 10,
+      "n_available": 27,
+      "n_test": 5,
+      "population_mae": 161.92899143730088,
+      "individual_mean_mae": 166.8371428717801,
+      "personal_mae": 161.9233926339395,
+      "bayesian95_coverage": 0.6,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 366.30858607361824,
+      "calibration": {
+        "factor": null,
+        "n_scores": 5,
+        "n_patients": 1,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-03-02T05:15:00+00:00",
+      "test_start": "2020-03-06T18:15:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:007",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:006",
+      "n": 20,
+      "n_available": 27,
+      "n_test": 5,
+      "population_mae": 161.92899143730088,
+      "individual_mean_mae": 167.8130397563055,
+      "personal_mae": 161.9147140935464,
+      "bayesian95_coverage": 0.6,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 366.3085610618924,
+      "calibration": {
+        "factor": null,
+        "n_scores": 0,
+        "n_patients": 0,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-03-05T18:15:00+00:00",
+      "test_start": "2020-03-06T18:15:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:007",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:007",
+      "n": 5,
+      "n_available": 22,
+      "n_test": 5,
+      "population_mae": 110.91117263955466,
+      "individual_mean_mae": 139.5522631173806,
+      "personal_mae": 110.9049174742695,
+      "bayesian95_coverage": 0.8,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 391.5078477419806,
+      "calibration": {
+        "factor": null,
+        "n_scores": 15,
+        "n_patients": 3,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-03-15T16:35:00+00:00",
+      "test_start": "2020-03-20T16:10:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:007",
+      "n": 10,
+      "n_available": 22,
+      "n_test": 5,
+      "population_mae": 110.91117263955466,
+      "individual_mean_mae": 105.83797304242462,
+      "personal_mae": 110.90579974197826,
+      "bayesian95_coverage": 0.8,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 391.50783758130376,
+      "calibration": {
+        "factor": null,
+        "n_scores": 5,
+        "n_patients": 1,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-03-18T10:40:00+00:00",
+      "test_start": "2020-03-20T16:10:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:008",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:008",
+      "n": 5,
+      "n_available": 23,
+      "n_test": 5,
+      "population_mae": 58.773745364497856,
+      "individual_mean_mae": 74.89815772774111,
+      "personal_mae": 58.77716443980951,
+      "bayesian95_coverage": 1.0,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 408.74386847090926,
+      "calibration": {
+        "factor": null,
+        "n_scores": 15,
+        "n_patients": 3,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-03-15T16:50:00+00:00",
+      "test_start": "2020-03-21T17:00:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:008",
+      "n": 10,
+      "n_available": 23,
+      "n_test": 5,
+      "population_mae": 58.773745364497856,
+      "individual_mean_mae": 70.63418050224442,
+      "personal_mae": 58.77922572350847,
+      "bayesian95_coverage": 1.0,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 408.74385958000636,
+      "calibration": {
+        "factor": null,
+        "n_scores": 5,
+        "n_patients": 1,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-03-17T20:15:00+00:00",
+      "test_start": "2020-03-21T17:00:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:009",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:009",
+      "n": 5,
+      "n_available": 20,
+      "n_test": 5,
+      "population_mae": 110.30597351878423,
+      "individual_mean_mae": 114.31656602768312,
+      "personal_mae": 110.29996415445267,
+      "bayesian95_coverage": 0.8,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 381.23640777531097,
+      "calibration": {
+        "factor": null,
+        "n_scores": 15,
+        "n_patients": 3,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-03-22T18:15:00+00:00",
+      "test_start": "2020-03-26T16:00:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:009",
+      "n": 10,
+      "n_available": 20,
+      "n_test": 5,
+      "population_mae": 110.30597351878423,
+      "individual_mean_mae": 113.91803611533524,
+      "personal_mae": 110.29136338502519,
+      "bayesian95_coverage": 0.8,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 381.23639683645354,
+      "calibration": {
+        "factor": null,
+        "n_scores": 5,
+        "n_patients": 1,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-03-23T19:50:00+00:00",
+      "test_start": "2020-03-26T16:00:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:010",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:010",
+      "n": 5,
+      "n_available": 10,
+      "n_test": 5,
+      "population_mae": 131.50593532916938,
+      "individual_mean_mae": 165.52531276576966,
+      "personal_mae": 131.4779147156102,
+      "bayesian95_coverage": 0.6,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 379.9618629269862,
+      "calibration": {
+        "factor": null,
+        "n_scores": 15,
+        "n_patients": 3,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-03-26T15:11:00+00:00",
+      "test_start": "2020-03-26T17:12:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:011",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:009",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:011",
+      "n": 5,
+      "n_available": 29,
+      "n_test": 5,
+      "population_mae": 87.81185342221595,
+      "individual_mean_mae": 110.1477950072704,
+      "personal_mae": 98.73638809821792,
+      "bayesian95_coverage": 0.8,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 362.47082091720654,
+      "calibration": {
+        "factor": null,
+        "n_scores": 15,
+        "n_patients": 3,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-04-08T06:00:00+00:00",
+      "test_start": "2020-04-14T18:30:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:010",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:009",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:011",
+      "n": 10,
+      "n_available": 29,
+      "n_test": 5,
+      "population_mae": 87.81185342221595,
+      "individual_mean_mae": 112.91063572757916,
+      "personal_mae": 105.23679792887756,
+      "bayesian95_coverage": 0.8,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 360.07484294997755,
+      "calibration": {
+        "factor": null,
+        "n_scores": 10,
+        "n_patients": 2,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-04-09T11:50:00+00:00",
+      "test_start": "2020-04-14T18:30:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:010",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:009",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:011",
+      "n": 20,
+      "n_available": 29,
+      "n_test": 5,
+      "population_mae": 87.81185342221595,
+      "individual_mean_mae": 94.09608706597895,
+      "personal_mae": 92.7497914451493,
+      "bayesian95_coverage": 0.8,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 357.565865426292,
+      "calibration": {
+        "factor": null,
+        "n_scores": 0,
+        "n_patients": 0,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-04-13T09:40:00+00:00",
+      "test_start": "2020-04-14T18:30:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:010",
+        "duke:012",
+        "duke:013",
+        "duke:014"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:009",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:014",
+      "n": 5,
+      "n_available": 25,
+      "n_test": 5,
+      "population_mae": 77.86825978144425,
+      "individual_mean_mae": 112.68801581009515,
+      "personal_mae": 79.42905289416863,
+      "bayesian95_coverage": 0.8,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 399.3730950962478,
+      "calibration": {
+        "factor": null,
+        "n_scores": 15,
+        "n_patients": 3,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-06-06T13:55:00+00:00",
+      "test_start": "2020-06-11T09:18:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:010",
+        "duke:011",
+        "duke:012",
+        "duke:013"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:009",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:014",
+      "n": 10,
+      "n_available": 25,
+      "n_test": 5,
+      "population_mae": 77.86825978144425,
+      "individual_mean_mae": 106.92172355722266,
+      "personal_mae": 79.81425831189287,
+      "bayesian95_coverage": 0.8,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 397.8355276084594,
+      "calibration": {
+        "factor": null,
+        "n_scores": 10,
+        "n_patients": 2,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-06-08T17:30:00+00:00",
+      "test_start": "2020-06-11T09:18:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:010",
+        "duke:011",
+        "duke:012",
+        "duke:013"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:009",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:014",
+      "n": 20,
+      "n_available": 25,
+      "n_test": 5,
+      "population_mae": 77.86825978144425,
+      "individual_mean_mae": 103.52055356937504,
+      "personal_mae": 80.85828615323625,
+      "bayesian95_coverage": 0.8,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 395.99373908739943,
+      "calibration": {
+        "factor": null,
+        "n_scores": 0,
+        "n_patients": 0,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-06-11T06:00:00+00:00",
+      "test_start": "2020-06-11T09:18:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:010",
+        "duke:011",
+        "duke:012",
+        "duke:013"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:009",
+        "duke:016"
+      ]
+    },
+    {
+      "patient": "duke:016",
+      "n": 5,
+      "n_available": 14,
+      "n_test": 5,
+      "population_mae": 111.95096642066396,
+      "individual_mean_mae": 26.31158536409893,
+      "personal_mae": 104.19264286247169,
+      "bayesian95_coverage": 0.8,
+      "calibrated95_coverage": null,
+      "mean_interval_width": 402.39297362740155,
+      "calibration": {
+        "factor": null,
+        "n_scores": 15,
+        "n_patients": 3,
+        "status": "insufficient_independent_calibration"
+      },
+      "history_end": "2020-07-17T12:45:00+00:00",
+      "test_start": "2020-07-20T12:00:00+00:00",
+      "fit_patients": [
+        "duke:002",
+        "duke:004",
+        "duke:005",
+        "duke:006",
+        "duke:007",
+        "duke:008",
+        "duke:010",
+        "duke:011",
+        "duke:012",
+        "duke:013"
+      ],
+      "calibration_patients": [
+        "duke:001",
+        "duke:009",
+        "duke:014"
+      ]
+    }
+  ],
+  "limitations": [
+    "Patient and future-outcome exclusion is enforced",
+    "Population hyperparameters estimated from other fit patients only",
+    "Calibration patients are disjoint from population fit and target",
+    "Available-patient cohorts change with n; use common-patient comparison for learning claims",
+    "Between-patient variance and Gaussian likelihood assumptions may fail",
+    "Known cohort dates are shifted/local; no global prospective deployment validation"
+  ]
+}

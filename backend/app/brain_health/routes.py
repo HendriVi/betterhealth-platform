@@ -687,7 +687,7 @@ def predict_meal(state_id: UUID, meal_id: UUID, user=AUTH, db: Session = DB):
 @router.get("/frontend/patients/{patient_id}/workspace")
 def frontend_workspace(patient_id: UUID, user=AUTH, db: Session = DB):
     from app.api.routes import baseline, plans, timeline
-    from app.models.entities import Onboarding, Treatment
+    from app.models.entities import Escalation, Onboarding, Treatment
 
     patient = access_patient(db, user, patient_id)
     clinician_view = user.role in {"clinician", "dietitian"}
@@ -726,6 +726,23 @@ def frontend_workspace(patient_id: UUID, user=AUTH, db: Session = DB):
             encoded(r)
             for r in db.scalars(select(Treatment).where(Treatment.patient_id == patient_id))
         ],
+        "safety_review_required": bool(
+            db.scalar(
+                select(Escalation.id)
+                .where(Escalation.patient_id == patient_id, Escalation.status == "pending")
+                .limit(1)
+            )
+        ),
+        "safety_review_queue": [
+            encoded(r)
+            for r in db.scalars(
+                select(Escalation).where(
+                    Escalation.patient_id == patient_id, Escalation.status == "pending"
+                )
+            )
+        ]
+        if clinician_view
+        else [],
         "indicators": {
             "research_separate": True,
             "monitoring": "not continuously monitored",

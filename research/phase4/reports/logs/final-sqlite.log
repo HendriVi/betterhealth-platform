@@ -1,0 +1,45 @@
+...................................................s.................... [ 83%]
+..............                                                           [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+  /workspace/betterhealth-platform/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+backend/tests/test_additional.py::test_migration_round_trip
+backend/tests/test_additional.py::test_migration_round_trip
+backend/tests/test_additional.py::test_migration_round_trip
+backend/tests/test_additional.py::test_migration_round_trip
+  /workspace/betterhealth-platform/.venv/lib/python3.12/site-packages/alembic/config.py:604: DeprecationWarning: No path_separator found in configuration; falling back to legacy splitting on spaces, commas, and colons for prepend_sys_path.  Consider adding path_separator=os to Alembic config.
+    util.warn_deprecated(
+
+backend/tests/test_additional.py::test_mixed_effects_within_between
+backend/tests/test_additional.py::test_mixed_effects_within_between
+  /workspace/betterhealth-platform/.venv/lib/python3.12/site-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+    warnings.warn("Maximum Likelihood optimization failed to "
+
+backend/tests/test_additional.py::test_mixed_effects_within_between
+  /workspace/betterhealth-platform/.venv/lib/python3.12/site-packages/statsmodels/regression/mixed_linear_model.py:2200: ConvergenceWarning: Retrying MixedLM optimization with lbfgs
+    warnings.warn(
+
+backend/tests/test_additional.py::test_mixed_effects_within_between
+  /workspace/betterhealth-platform/.venv/lib/python3.12/site-packages/statsmodels/regression/mixed_linear_model.py:2200: ConvergenceWarning: Retrying MixedLM optimization with cg
+    warnings.warn(
+
+backend/tests/test_additional.py::test_mixed_effects_within_between
+  /workspace/betterhealth-platform/.venv/lib/python3.12/site-packages/statsmodels/regression/mixed_linear_model.py:2206: ConvergenceWarning: MixedLM optimization failed, trying a different optimizer may help.
+    warnings.warn(msg, ConvergenceWarning)
+
+backend/tests/test_additional.py::test_mixed_effects_within_between
+  /workspace/betterhealth-platform/.venv/lib/python3.12/site-packages/statsmodels/regression/mixed_linear_model.py:2218: ConvergenceWarning: Gradient optimization failed, |grad| = 2.680435
+    warnings.warn(msg, ConvergenceWarning)
+
+backend/tests/test_additional.py::test_mixed_effects_within_between
+  /workspace/betterhealth-platform/.venv/lib/python3.12/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+    warnings.warn(msg, ConvergenceWarning)
+
+backend/tests/test_research.py::test_trained_research_prediction_and_hash_gate
+  /workspace/betterhealth-platform/backend/app/research/routes.py:452: FutureWarning: Downcasting behavior in `replace` is deprecated and will be removed in a future version. To retain the old behavior, explicitly call `result.infer_objects(copy=False)`. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+    data = pd.DataFrame(body.rows, columns=features).replace({None: np.nan})
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+85 passed, 1 skipped, 13 warnings in 34.63s

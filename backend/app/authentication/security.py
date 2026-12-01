@@ -5,7 +5,7 @@ from uuid import UUID
 
 import jwt
 from cryptography.fernet import Fernet
-from fastapi import Depends, HTTPException
+from fastapi import Depends, HTTPException, Request
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pwdlib import PasswordHash
 from sqlalchemy import select
@@ -16,7 +16,7 @@ from app.database.session import get_db, utcnow
 from app.models.entities import Assignment, Audit, Consent, Patient, SessionToken, User
 
 hasher = PasswordHash.recommended()
-bearer = HTTPBearer()
+bearer = HTTPBearer(auto_error=False)
 settings = get_settings()
 
 
@@ -78,11 +78,13 @@ def tokens(db, user):
 
 
 def current_user(
-    credentials: HTTPAuthorizationCredentials = Depends(bearer), db: Session = Depends(get_db)
+    request: Request,
+    credentials: HTTPAuthorizationCredentials | None = Depends(bearer),
+    db: Session = Depends(get_db),
 ):
     try:
         claim = jwt.decode(
-            credentials.credentials,
+            credentials.credentials if credentials else request.cookies.get("bh_access", ""),
             settings.secret_key,
             algorithms=["HS256"],
             audience="betterhealth-api",

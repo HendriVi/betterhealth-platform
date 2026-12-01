@@ -1,4 +1,10 @@
-Phase 3 extensions are implemented in this repository. Read [executed results](documentation/phase3-results.md), [API integration](documentation/phase3-api.md), and [reproduction instructions](documentation/phase3-reproduction.md). The latest research shows improved interval coverage with wider intervals, **no consistent personalization accuracy gain**, and no clinical validation. Full development Compose services were verified with the documented development override; the ordinary production image build remains unverified on this constrained host.
+# Phase 4 connected application
+
+The repository includes a working React/TypeScript patient app and clinician workspace connected to the existing backend. Run `./scripts/start_phase4_demo.sh` for an isolated synthetic demo. See [Phase 4 results](documentation/phase4-results.md), [start/reproduction instructions](documentation/phase4-reproduction.md), [actual screenshots](documentation/screenshots/), [67-source evidence ledger](documentation/phase4-evidence-ledger.md) and [release gates](documentation/phase4-release-gates.md).
+
+Latest verification: 86 PostgreSQL tests, 85 SQLite tests plus one PostgreSQL-only skip, four frontend unit tests, three real-API browser journeys and five executed notebooks. Negative scientific findings are preserved. The ordinary application image builds; container startup/full exact Compose remain blocked by storage exhaustion in this environment. This is a development demonstration; real-patient/commercial release is not approved.
+
+Phase 3 extensions are implemented in this repository. Read [executed results](documentation/phase3-results.md), [API integration](documentation/phase3-api.md), and [reproduction instructions](documentation/phase3-reproduction.md). The latest research shows improved interval coverage with wider intervals, **no consistent personalization accuracy gain**, and no clinical validation. Full development Compose services were verified with the documented development override; the then-unverified ordinary image build is superseded by the Phase 4 build result; startup remains unverified.
 
 # BetterHealth backend
 

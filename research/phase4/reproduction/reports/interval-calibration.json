@@ -1,0 +1,51 @@
+{
+  "research_only": true,
+  "n_fit": 450,
+  "calibration": {
+    "factor": 1.4150902869692377,
+    "n_calibration": 150,
+    "alpha": 0.05,
+    "rank": 144,
+    "method": "Asymmetric posterior-width standardized split conformal, finite-sample rank",
+    "clinical_use": false
+  },
+  "diagnostics": {
+    "chains": 4,
+    "draws_per_chain": 1000,
+    "max_rhat": 1.0,
+    "min_ess_bulk": 1658.0,
+    "divergences": 0,
+    "prior": "weakly regularizing standardized Normal(0,0.5) slopes; no case-report effects borrowed",
+    "usable_for_research": true
+  },
+  "tests": {
+    "2015": {
+      "n": 2170,
+      "mae": 2.8095225747402277,
+      "raw_coverage95": 0.9105990783410138,
+      "calibrated_coverage95": 0.9502304147465438,
+      "raw_mean_interval_width": 14.220812946063244,
+      "calibrated_mean_interval_width": 20.123734272780485,
+      "negative_raw_lower_bound_fraction": 1.0,
+      "phq9_zero_fraction": 0.3009216589861751,
+      "metrics_weighting": "unweighted; not survey-population inference"
+    },
+    "2017": {
+      "n": 2222,
+      "mae": 2.8583627099021207,
+      "raw_coverage95": 0.9041404140414041,
+      "calibrated_coverage95": 0.9491449144914491,
+      "raw_mean_interval_width": 14.200076044111348,
+      "calibrated_mean_interval_width": 20.094389684246526,
+      "negative_raw_lower_bound_fraction": 1.0,
+      "phq9_zero_fraction": 0.324032403240324,
+      "metrics_weighting": "unweighted; not survey-population inference"
+    }
+  },
+  "limitations": [
+    "Conformal marginal guarantees require exchangeability, not established across NHANES cycles",
+    "Unweighted exploratory model; fit 450 rather than Phase 2 600, so not an isolated calibration ablation",
+    "Continuous Student-t does not respect bounded zero-heavy PHQ9 scores; negative lower bounds retained for audit",
+    "No clinical calibration, diagnosis probability, disease-specific or treatment efficacy claim"
+  ]
+}

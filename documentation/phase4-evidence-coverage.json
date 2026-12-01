@@ -1,0 +1,1434 @@
+{
+  "version": "phase4-coverage-v1",
+  "sources": [
+    {
+      "source_id": "A1",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "measured_response_and_conventional_comparator",
+      "requirement": "Record repeated meals, units, context, inadequate-window abstention and uncertainty; no proprietary predictive-performance claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/Editors.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive_available; clinical model activation closed",
+      "source_reading_status": "primary_abstract_reviewed",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A2",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "measured_response_and_conventional_comparator",
+      "requirement": "Record repeated meals, units, context, inadequate-window abstention and uncertainty; no proprietary predictive-performance claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/Editors.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive_available; clinical model activation closed",
+      "source_reading_status": "primary_selected_methods_results_and_Table3_reviewed",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A3",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "measured_response_and_conventional_comparator",
+      "requirement": "Record repeated meals, units, context, inadequate-window abstention and uncertainty; no proprietary predictive-performance claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/Editors.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive_available; clinical model activation closed",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A4",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "measured_response_and_conventional_comparator",
+      "requirement": "Record repeated meals, units, context, inadequate-window abstention and uncertainty; no proprietary predictive-performance claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/Editors.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive_available; clinical model activation closed",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A5",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "measured_response_and_conventional_comparator",
+      "requirement": "Record repeated meals, units, context, inadequate-window abstention and uncertainty; no proprietary predictive-performance claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/Editors.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive_available; clinical model activation closed",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A6",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "measured_response_and_conventional_comparator",
+      "requirement": "Record repeated meals, units, context, inadequate-window abstention and uncertainty; no proprietary predictive-performance claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/Editors.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive_available; clinical model activation closed",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A7",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "measured_response_and_conventional_comparator",
+      "requirement": "Record repeated meals, units, context, inadequate-window abstention and uncertainty; no proprietary predictive-performance claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/Editors.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive_available; clinical model activation closed",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A8",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "measured_response_and_conventional_comparator",
+      "requirement": "Record repeated meals, units, context, inadequate-window abstention and uncertainty; no proprietary predictive-performance claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/Editors.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive_available; clinical model activation closed",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A9",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "measured_response_and_conventional_comparator",
+      "requirement": "Record repeated meals, units, context, inadequate-window abstention and uncertainty; no proprietary predictive-performance claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/Editors.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive_available; clinical model activation closed",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A10",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "measured_response_and_conventional_comparator",
+      "requirement": "Record repeated meals, units, context, inadequate-window abstention and uncertainty; no proprietary predictive-performance claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/Editors.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive_available; clinical model activation closed",
+      "source_reading_status": "primary_key_points_abstract_reviewed",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A11",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "measured_response_and_conventional_comparator",
+      "requirement": "Record repeated meals, units, context, inadequate-window abstention and uncertainty; no proprietary predictive-performance claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/Editors.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive_available; clinical model activation closed",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A12",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "measured_response_and_conventional_comparator",
+      "requirement": "Record repeated meals, units, context, inadequate-window abstention and uncertainty; no proprietary predictive-performance claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/Editors.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive_available; clinical model activation closed",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A13",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "microbiome_method_and_incremental_value",
+      "requirement": "Separate taxonomic/functional potential and sampling context; avoid species prescriptions and unvalidated additive-value claims",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "backend/app/microbiome/processing.py",
+        "frontend/src/Clinical.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_api.py"
+      ],
+      "deployment_status": "structured import available; microbiome prescription not activated",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A14",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "microbiome_method_and_incremental_value",
+      "requirement": "Separate taxonomic/functional potential and sampling context; avoid species prescriptions and unvalidated additive-value claims",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "backend/app/microbiome/processing.py",
+        "frontend/src/Clinical.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_api.py"
+      ],
+      "deployment_status": "structured import available; microbiome prescription not activated",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A15",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "microbiome_method_and_incremental_value",
+      "requirement": "Separate taxonomic/functional potential and sampling context; avoid species prescriptions and unvalidated additive-value claims",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "backend/app/microbiome/processing.py",
+        "frontend/src/Clinical.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_api.py"
+      ],
+      "deployment_status": "structured import available; microbiome prescription not activated",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A16",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "microbiome_method_and_incremental_value",
+      "requirement": "Separate taxonomic/functional potential and sampling context; avoid species prescriptions and unvalidated additive-value claims",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "backend/app/microbiome/processing.py",
+        "frontend/src/Clinical.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_api.py"
+      ],
+      "deployment_status": "structured import available; microbiome prescription not activated",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A17",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "microbiome_method_and_incremental_value",
+      "requirement": "Separate taxonomic/functional potential and sampling context; avoid species prescriptions and unvalidated additive-value claims",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "backend/app/microbiome/processing.py",
+        "frontend/src/Clinical.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_api.py"
+      ],
+      "deployment_status": "structured import available; microbiome prescription not activated",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A18",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "microbiome_method_and_incremental_value",
+      "requirement": "Separate taxonomic/functional potential and sampling context; avoid species prescriptions and unvalidated additive-value claims",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "backend/app/microbiome/processing.py",
+        "frontend/src/Clinical.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_api.py"
+      ],
+      "deployment_status": "structured import available; microbiome prescription not activated",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A19",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "microbiome_method_and_incremental_value",
+      "requirement": "Separate taxonomic/functional potential and sampling context; avoid species prescriptions and unvalidated additive-value claims",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "backend/app/microbiome/processing.py",
+        "frontend/src/Clinical.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_api.py"
+      ],
+      "deployment_status": "structured import available; microbiome prescription not activated",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A20",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "microbiome_method_and_incremental_value",
+      "requirement": "Separate taxonomic/functional potential and sampling context; avoid species prescriptions and unvalidated additive-value claims",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "backend/app/microbiome/processing.py",
+        "frontend/src/Clinical.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_api.py"
+      ],
+      "deployment_status": "structured import available; microbiome prescription not activated",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A21",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "microbiome_method_and_incremental_value",
+      "requirement": "Separate taxonomic/functional potential and sampling context; avoid species prescriptions and unvalidated additive-value claims",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "backend/app/microbiome/processing.py",
+        "frontend/src/Clinical.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_api.py"
+      ],
+      "deployment_status": "structured import available; microbiome prescription not activated",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A22",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "cgm_scope_and_potential_harms",
+      "requirement": "Use CGM selectively for an actionable question; report data quality/repeatability and uncertainty; no emergency-monitoring, universal healthy-population benefit or restrictive meal-scoring claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive optional CGM available; generalized clinical benefit not validated",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A23",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "cgm_scope_and_potential_harms",
+      "requirement": "Use CGM selectively for an actionable question; report data quality/repeatability and uncertainty; no emergency-monitoring, universal healthy-population benefit or restrictive meal-scoring claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive optional CGM available; generalized clinical benefit not validated",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A24",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "cgm_scope_and_potential_harms",
+      "requirement": "Use CGM selectively for an actionable question; report data quality/repeatability and uncertainty; no emergency-monitoring, universal healthy-population benefit or restrictive meal-scoring claim",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/glucose/processing.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "descriptive optional CGM available; generalized clinical benefit not validated",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A25",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A26",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A27",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A28",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "primary_abstract_and_selected_results_reviewed",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A29",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A30",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A31",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A32",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A33",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A34",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "primary_abstract_reviewed_correction_identified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A35",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A36",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A37",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A38",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A39",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A40",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A41",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A42",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A43",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A44",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A45",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A46",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A47",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "indication_specific_outcomes_and_competing_explanations",
+      "requirement": "Track medication/metabolic and psychiatric outcomes separately; retain alternative mechanisms, confounding and clinician approval; no autonomous ketogenic or psychiatric prescription",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "descriptive and reviewed care available; causal treatment selection blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A48",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "exposure_response_recovery_hypotheses",
+      "requirement": "Track sleep, activity, symptoms and temporal gaps; evidence-tag hypotheses without invented allostatic score or diagnostic probability",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/schemas.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase4.py",
+        "frontend/src/components.test.tsx"
+      ],
+      "deployment_status": "descriptive available; theoretical mechanisms not clinical rules",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A49",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "exposure_response_recovery_hypotheses",
+      "requirement": "Track sleep, activity, symptoms and temporal gaps; evidence-tag hypotheses without invented allostatic score or diagnostic probability",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/schemas.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase4.py",
+        "frontend/src/components.test.tsx"
+      ],
+      "deployment_status": "descriptive available; theoretical mechanisms not clinical rules",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A50",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "exposure_response_recovery_hypotheses",
+      "requirement": "Track sleep, activity, symptoms and temporal gaps; evidence-tag hypotheses without invented allostatic score or diagnostic probability",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/schemas.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase4.py",
+        "frontend/src/components.test.tsx"
+      ],
+      "deployment_status": "descriptive available; theoretical mechanisms not clinical rules",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A51",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "exposure_response_recovery_hypotheses",
+      "requirement": "Track sleep, activity, symptoms and temporal gaps; evidence-tag hypotheses without invented allostatic score or diagnostic probability",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/schemas.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase4.py",
+        "frontend/src/components.test.tsx"
+      ],
+      "deployment_status": "descriptive available; theoretical mechanisms not clinical rules",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A52",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "exposure_response_recovery_hypotheses",
+      "requirement": "Track sleep, activity, symptoms and temporal gaps; evidence-tag hypotheses without invented allostatic score or diagnostic probability",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/schemas.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase4.py",
+        "frontend/src/components.test.tsx"
+      ],
+      "deployment_status": "descriptive available; theoretical mechanisms not clinical rules",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A53",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "exposure_response_recovery_hypotheses",
+      "requirement": "Track sleep, activity, symptoms and temporal gaps; evidence-tag hypotheses without invented allostatic score or diagnostic probability",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/schemas.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase4.py",
+        "frontend/src/components.test.tsx"
+      ],
+      "deployment_status": "descriptive available; theoretical mechanisms not clinical rules",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A54",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "exposure_response_recovery_hypotheses",
+      "requirement": "Track sleep, activity, symptoms and temporal gaps; evidence-tag hypotheses without invented allostatic score or diagnostic probability",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/schemas.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase4.py",
+        "frontend/src/components.test.tsx"
+      ],
+      "deployment_status": "descriptive available; theoretical mechanisms not clinical rules",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A55",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "exposure_response_recovery_hypotheses",
+      "requirement": "Track sleep, activity, symptoms and temporal gaps; evidence-tag hypotheses without invented allostatic score or diagnostic probability",
+      "implementation": [
+        "backend/app/product/routes.py",
+        "backend/app/brain_health/schemas.py",
+        "frontend/src/Client.tsx",
+        "frontend/src/components.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_phase4.py",
+        "frontend/src/components.test.tsx"
+      ],
+      "deployment_status": "descriptive available; theoretical mechanisms not clinical rules",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A56",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "conventional_care_and_measurement",
+      "requirement": "Support adequate clinician-approved nutrition, basic lifestyle diary and fixed-anchor monitoring without claiming incremental algorithmic utility",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx",
+        "ml/nutritional_optimization/optimizer.py"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "conventional planning and diary available; complete lifestyle scheduling remains partial",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A57",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "conventional_care_and_measurement",
+      "requirement": "Support adequate clinician-approved nutrition, basic lifestyle diary and fixed-anchor monitoring without claiming incremental algorithmic utility",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx",
+        "ml/nutritional_optimization/optimizer.py"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "conventional planning and diary available; complete lifestyle scheduling remains partial",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A58",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "conventional_care_and_measurement",
+      "requirement": "Support adequate clinician-approved nutrition, basic lifestyle diary and fixed-anchor monitoring without claiming incremental algorithmic utility",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx",
+        "ml/nutritional_optimization/optimizer.py"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "conventional planning and diary available; complete lifestyle scheduling remains partial",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A59",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "conventional_care_and_measurement",
+      "requirement": "Support adequate clinician-approved nutrition, basic lifestyle diary and fixed-anchor monitoring without claiming incremental algorithmic utility",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx",
+        "ml/nutritional_optimization/optimizer.py"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "conventional planning and diary available; complete lifestyle scheduling remains partial",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A60",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "conventional_care_and_measurement",
+      "requirement": "Support adequate clinician-approved nutrition, basic lifestyle diary and fixed-anchor monitoring without claiming incremental algorithmic utility",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "frontend/src/Clinical.tsx",
+        "frontend/src/Client.tsx",
+        "ml/nutritional_optimization/optimizer.py"
+      ],
+      "verification": [
+        "backend/tests/test_science.py",
+        "backend/tests/test_phase4.py",
+        "frontend/tests/e2e/product.spec.ts"
+      ],
+      "deployment_status": "conventional planning and diary available; complete lifestyle scheduling remains partial",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A61",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "prescribed_neurotechnology_and_adverse_events",
+      "requirement": "Document prescribed sessions, quality/provenance and outcomes; no automatic stimulation parameters, qEEG targeting or synergy claim",
+      "implementation": [
+        "backend/app/brain_health/neuro.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "scripts/phase4_seed.py"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "processed import/treatment records available; live device and targeting approval blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A62",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "prescribed_neurotechnology_and_adverse_events",
+      "requirement": "Document prescribed sessions, quality/provenance and outcomes; no automatic stimulation parameters, qEEG targeting or synergy claim",
+      "implementation": [
+        "backend/app/brain_health/neuro.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "scripts/phase4_seed.py"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "processed import/treatment records available; live device and targeting approval blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A63",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "prescribed_neurotechnology_and_adverse_events",
+      "requirement": "Document prescribed sessions, quality/provenance and outcomes; no automatic stimulation parameters, qEEG targeting or synergy claim",
+      "implementation": [
+        "backend/app/brain_health/neuro.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "scripts/phase4_seed.py"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "processed import/treatment records available; live device and targeting approval blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A64",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "prescribed_neurotechnology_and_adverse_events",
+      "requirement": "Document prescribed sessions, quality/provenance and outcomes; no automatic stimulation parameters, qEEG targeting or synergy claim",
+      "implementation": [
+        "backend/app/brain_health/neuro.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "scripts/phase4_seed.py"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "processed import/treatment records available; live device and targeting approval blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A65",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "prescribed_neurotechnology_and_adverse_events",
+      "requirement": "Document prescribed sessions, quality/provenance and outcomes; no automatic stimulation parameters, qEEG targeting or synergy claim",
+      "implementation": [
+        "backend/app/brain_health/neuro.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Clinical.tsx",
+        "scripts/phase4_seed.py"
+      ],
+      "verification": [
+        "backend/tests/test_phase3.py",
+        "backend/tests/test_phase4.py"
+      ],
+      "deployment_status": "processed import/treatment records available; live device and targeting approval blocked",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A66",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "cognition_and_vascular_risk_tracking",
+      "requirement": "Record measured cognition, methods/practice effects and risk factors; no brain-age, rejuvenation or dementia-prevention claim",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_api.py",
+        "backend/tests/test_phase3.py"
+      ],
+      "deployment_status": "descriptive backend available; complete standardized cognitive UI remains open",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    },
+    {
+      "source_id": "A67",
+      "ledger_version": "phase4-screening-v1",
+      "requirement_id": "cognition_and_vascular_risk_tracking",
+      "requirement": "Record measured cognition, methods/practice effects and risk factors; no brain-age, rejuvenation or dementia-prevention claim",
+      "implementation": [
+        "backend/app/api/routes.py",
+        "backend/app/brain_health/routes.py",
+        "frontend/src/Client.tsx"
+      ],
+      "verification": [
+        "backend/tests/test_api.py",
+        "backend/tests/test_phase3.py"
+      ],
+      "deployment_status": "descriptive backend available; complete standardized cognitive UI remains open",
+      "source_reading_status": "supplied_screening_only_not_independently_verified",
+      "clinical_rule_activation": "not_approved",
+      "mapping_type": "our_product_requirement_informed_by_inventory_not_a_claim_of_validated_rule",
+      "independent_full_text_and_supplement_review_complete": false
+    }
+  ],
+  "note": "Tests validate software properties, not the truth or clinical applicability of 67 papers. See ledger for reading coverage and cohort overlap. No clinical rule is automatically activated."
+}

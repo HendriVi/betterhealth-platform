@@ -1,0 +1,205 @@
+{
+  "phase": 4,
+  "date_utc": "2026-12-01T22:27:22.775897+00:00",
+  "status": "working_synthetic_vertical_slice_not_clinically_released",
+  "baseline_commit": "fae7d8ae78e8e46369d26ce8338bc3a3c8061837",
+  "environment": {
+    "python": "3.12.14",
+    "node": "v24.22.3",
+    "filesystem": "7.9GB rootless Docker VFS; storage-limited"
+  },
+  "postgresql": {
+    "passed": 86,
+    "skipped": 0,
+    "warnings": 18,
+    "seconds": 41.65
+  },
+  "sqlite": {
+    "passed": 85,
+    "skipped": 1,
+    "warnings": 13,
+    "seconds": 34.63
+  },
+  "baseline_postgresql": {
+    "passed": 80,
+    "skipped": 0,
+    "warnings": 18,
+    "seconds": 41.95
+  },
+  "baseline_sqlite": {
+    "passed": 79,
+    "skipped": 1,
+    "warnings": 13,
+    "seconds": 41.45
+  },
+  "static": {
+    "ruff": "passed",
+    "ruff_format": "passed_141_files",
+    "mypy": "passed_125_files",
+    "frontend_typescript": "passed_in_production_build",
+    "frontend_prettier": "passed",
+    "git_diff_check": "passed",
+    "compose_config": "passed",
+    "demo_launcher_bash_syntax": "passed"
+  },
+  "frontend": {
+    "unit_tests_passed": 4,
+    "browser_journeys_passed": 3,
+    "browser_seconds": 21.592,
+    "api": "actual_running_fastapi_with_built_frontend_SQLite_synthetic_data",
+    "axe": "zero_violations_in_selected_client_desktop_mobile_clinician_and_signup_views; not_full_audit",
+    "build": "passed",
+    "js_kb": 299.36,
+    "js_gzip_kb": 89.65
+  },
+  "http_smoke": {
+    "checks_passed": 8,
+    "artifact": "http-smoke.json"
+  },
+  "ordinary_application_image": {
+    "build": "passed",
+    "image": "sha256:ae22cb0da72892ea7af723df8ed25acfa68925f6956707828e3f0fb014f5c11e",
+    "image_bytes": 586817612,
+    "nonroot_uid": 10001,
+    "dependencies": "uv.lock frozen core; built frontend; no mounted host packages",
+    "container_startup": "FAILED: VFS disk exhausted during container creation before process startup",
+    "clean_full_compose": "unverified; production release blocked",
+    "image_retained": false,
+    "cleanup": "Only task-built image/build cache and disposable test database removed; Phase 3 volumes/source/data preserved",
+    "snapshot_note": "Built before final frontend scroll-position adjustment and documentation/check-script changes; fresh final-source clean build/startup remains a release gate"
+  },
+  "postgresql_backup_restore": {
+    "status": "passed",
+    "format": "pg_dump -Fc / pg_restore --exit-on-error",
+    "source": {
+      "patients": 1,
+      "observations": 1,
+      "value": 5.4,
+      "unit": "%"
+    },
+    "restored": {
+      "patients": 1,
+      "observations": 1,
+      "value": 5.4,
+      "unit": "%"
+    },
+    "scope": "synthetic database only; not encrypted objects/key recovery or production RPO/RTO"
+  },
+  "notebooks": [
+    {
+      "notebook": "01_data_and_rights.ipynb",
+      "status": "executed",
+      "code_cells": 3,
+      "seconds": 54.3
+    },
+    {
+      "notebook": "02_real_world_baselines.ipynb",
+      "status": "executed",
+      "code_cells": 3,
+      "seconds": 10.11
+    },
+    {
+      "notebook": "03_bayesian_and_synthetic.ipynb",
+      "status": "executed",
+      "code_cells": 3,
+      "seconds": 29.91
+    },
+    {
+      "notebook": "04_identification_and_information.ipynb",
+      "status": "executed",
+      "code_cells": 4,
+      "seconds": 1.95
+    },
+    {
+      "notebook": "05_adaptive_research.ipynb",
+      "status": "executed",
+      "code_cells": 4,
+      "seconds": 21.18
+    }
+  ],
+  "scientific_reproduction": {
+    "metrics_match_prior_reports": true,
+    "prior_artifacts_overwritten": false,
+    "new_independent_validation": false,
+    "new_clinical_model_promoted": false,
+    "comparison": "reproduction-comparison.json"
+  },
+  "food_import": {
+    "imported": 1216,
+    "file_sha256": "323bae2eecd639d2c3b3bf3797d30b1426ccb0253fb62810f522778b38089196",
+    "attribution": "Swiss Food Composition Database, Federal Food Safety and Veterinary Office FSVO",
+    "allergen_notice": "FSVO nutrient import does not certify allergen absence. Curator review required before planning."
+  },
+  "evidence": {
+    "sources_in_supplied_appendix": 67,
+    "sources_with_selected_independent_primary_reading": 5,
+    "screening_only": 62,
+    "all_full_texts_and_supplements_read": false,
+    "automatic_clinical_rules_approved": 0
+  },
+  "bounded_secret_scan": {
+    "scanned_text_files": 329,
+    "findings": [],
+    "skipped": [
+      "documentation/screenshots/phase4-client-desktop.png",
+      "documentation/screenshots/phase4-client-mobile.png",
+      "documentation/screenshots/phase4-clinician-desktop.png",
+      "documentation/synthetic-data.jsonl.gz"
+    ]
+  },
+  "npm_audit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "github_actions": "configured_not_executed_remotely",
+  "external_deployment": false,
+  "real_patient_data_used": false,
+  "real_payments_or_supplier_orders": false,
+  "clinical_validation": false,
+  "unresolved": [
+    "Complete approved-mockup asset comparison",
+    "Full clean production-style Compose/startup, worker/storage/restore rerun on adequate host",
+    "Independent security/clinical/regulatory/legal review",
+    "Real mail/payment renewal/referral/supplier contracts",
+    "Malware scanner, tamper-evident audit store, staffed escalation",
+    "Full evidence/supplement review and prospective clinical validation",
+    "Complete specialist forms, scheduling and localization"
+  ],
+  "commands": {
+    "backend_postgres": "TEST_DATABASE_URL=postgresql+psycopg://test:test-only@127.0.0.1:5433/betterhealth_test .venv/bin/pytest -q",
+    "backend_sqlite": ".venv/bin/pytest -q",
+    "frontend": "npm run build; npm test; BH_E2E_URL=http://127.0.0.1:3001 npm run test:e2e",
+    "static": ".venv/bin/ruff check backend ml scripts; .venv/bin/ruff format --check backend ml scripts; .venv/bin/mypy backend/app ml scripts",
+    "secrets": ".venv/bin/python scripts/scan_source_secrets.py",
+    "image": "docker build --secret id=proxy_ca,src=/etc/ssl/certs/ca-certificates.crt -t betterhealth:phase4 ."
+  },
+  "verification_artifact_sha256": {
+    "logs/baseline-postgres.log": "21d82595744ac9caf2e9bbc68e9e748fef1ed6fb0e1af5305799b0da244d9b0b",
+    "logs/baseline-sqlite.log": "2d31bfa38399a5612d0c617204a3cfb6ffab4d33b216cfbcd242375ff12d7b8d",
+    "logs/browser-rate-limit-rerun.log": "bc8d31e7253327ce3902006a78f7d84527e1c1f92f888919e33b2ddf2901c9a5",
+    "logs/docker-build.log": "58778cc1a8bc0a4f9c9c84aac3bb3bff54619bca8f54922a172347206b511a93",
+    "logs/e2e-production.log": "ff5e82d49d0a89e7220081a0470329911db0a4c8b4d60c6dd6a67b7d1d0bd961",
+    "logs/final-postgres.log": "353d41a29eab02e80529a78ff72edb6d4c97dea2bdbf1167c9abd66d21030e0c",
+    "logs/final-sqlite.log": "4f095b5a11a767b610834a7b2c1024273fa4e57c16da290373530f15a4458cef",
+    "logs/format.log": "8d08b150ad35cf62e82f71589e9d6ce72d022530cc8c54f9307ee13fb9b31724",
+    "logs/frontend-build.log": "46e4804c2957b2c938c45282410d829355b0f77ce716853d49f662255e72fe32",
+    "logs/frontend-unit.log": "282881562280294eebd60558e18f02753165628a54de2ea8497d6876882999e4",
+    "logs/image-startup.log": "843af65a5aa15e36728c23a8ef94b3919c17230fe70879141ec4b7dec95dc600",
+    "logs/mypy.log": "f081b5d00f508ce0fca3bf4f2b38166282393aa51b2cc3a0206704b214d41cea",
+    "logs/prettier.log": "b659c9ae06ea7afb28564188f1a5e7928083e359a4796e81da9997d9f50d95a3",
+    "logs/restore.log": "04ce997aeb680bf36faef273c28e33ee9f7a99486d7dc9c4b061514305598602",
+    "logs/ruff.log": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+  },
+  "patient_workflow_data": "fictional synthetic only",
+  "research_data": "Previously acquired public deidentified human research cohorts reused in isolated notebook reproduction",
+  "intermediate_browser_failure": {
+    "status": "HTTP429_existing_auth_rate_limit_after_rapid_repeated_runs",
+    "endpoint": "/api/v1/auth/browser/config",
+    "artifact": "logs/browser-rate-limit-rerun.log",
+    "final_rerun": "all_three_passed_after_rate_window_expired; limiter_not_disabled"
+  }
+}

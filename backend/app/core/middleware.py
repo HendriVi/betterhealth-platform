@@ -20,7 +20,41 @@ class SecurityMiddleware(BaseHTTPMiddleware):
         )
 
     async def dispatch(self, request, call_next):
+        if request.method not in {"GET", "HEAD", "OPTIONS"} and (
+            request.url.path.startswith("/api/v1/auth/browser")
+            or (request.cookies.get("bh_access") and not request.headers.get("authorization"))
+        ):
+            import secrets
+            from urllib.parse import urlparse
+
+            csrf = request.cookies.get("bh_csrf", "")
+            origin = request.headers.get("origin")
+            if (
+                not csrf
+                or not secrets.compare_digest(csrf, request.headers.get("x-bh-csrf", ""))
+                or (origin and urlparse(origin).netloc != request.headers.get("host"))
+            ):
+                return JSONResponse(
+                    {"error": {"code": "csrf", "message": "Refresh the page and retry"}},
+                    status_code=403,
+                )
         settings = get_settings()
+        if (
+            settings.environment in {"staging", "production"}
+            and not settings.product_activation
+            and request.url.path.startswith(
+                ("/api/v1/product", "/api/v1/auth/browser", "/api/v1/commerce")
+            )
+        ):
+            return JSONResponse(
+                {
+                    "error": {
+                        "code": "release_gate",
+                        "message": "Product release requires independent clinical, legal and security review",
+                    }
+                },
+                status_code=503,
+            )
         if (
             request.headers.get("content-length", "").isdigit()
             and int(request.headers["content-length"]) > settings.max_upload_bytes + 1_000_000
@@ -69,4 +103,8 @@ class SecurityMiddleware(BaseHTTPMiddleware):
         )
         if settings.environment in {"staging", "production"}:
             response.headers["Strict-Transport-Security"] = "max-age=31536000"
+            response.headers["Content-Security-Policy"] = (
+                "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+            )
+            response.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
         return response

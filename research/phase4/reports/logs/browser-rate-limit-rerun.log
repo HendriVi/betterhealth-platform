@@ -1,0 +1,55 @@
+
+> betterhealth-client@0.4.0 test:e2e
+> playwright test
+
+
+Running 3 tests using 1 worker
+
+(node:571342) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [desktop] › tests/e2e/product.spec.ts:37:1 › client saves check-in, meal, sleep and medication through the API; records survive refresh (8.4s)
+  ✓  2 [desktop] › tests/e2e/product.spec.ts:116:1 › clinician drafts and approves an adequate plan; client sees only the approved version (9.8s)
+  ✘  3 [desktop] › tests/e2e/product.spec.ts:183:1 › external signup verifies local email, sandbox upgrade changes access and cancellation keeps own records (5.9s)
+
+
+  1) [desktop] › tests/e2e/product.spec.ts:183:1 › external signup verifies local email, sandbox upgrade changes access and cancellation keeps own records 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Your daily essentials' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Your daily essentials' }) with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Your daily essentials' })
+
+
+      204 |   await expect(
+      205 |     page.getByRole("heading", { name: "Your daily essentials" }),
+    > 206 |   ).toBeVisible();
+          |     ^
+      207 |   await page
+      208 |     .locator(".topbar")
+      209 |     .getByRole("button", { name: "Settings", exact: true })
+        at /workspace/betterhealth-platform/frontend/tests/e2e/product.spec.ts:206:5
+
+    Error Context: test-results/product-external-signup-ve-39e39-cellation-keeps-own-records-desktop/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/product-external-signup-ve-39e39-cellation-keeps-own-records-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/product-external-signup-ve-39e39-cellation-keeps-own-records-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [desktop] › tests/e2e/product.spec.ts:183:1 › external signup verifies local email, sandbox upgrade changes access and cancellation keeps own records 
+  2 passed (25.4s)
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

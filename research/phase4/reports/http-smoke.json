@@ -1,0 +1,42 @@
+{
+  "/": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "cache_control": "no-store"
+  },
+  "/client/today": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "cache_control": "no-store"
+  },
+  "/manifest.webmanifest": {
+    "status": 200,
+    "content_type": "application/manifest+json",
+    "cache_control": "no-store"
+  },
+  "/health/ready": {
+    "status": 200,
+    "content_type": "application/json",
+    "cache_control": "no-store"
+  },
+  "/api/v1/product/session": {
+    "status": 401,
+    "content_type": "application/json",
+    "cache_control": "no-store"
+  },
+  "/api/v1/unknown": {
+    "status": 404,
+    "content_type": "application/json",
+    "cache_control": "no-store"
+  },
+  "/research/raw/phase4-evidence/A2.xml": {
+    "status": 404,
+    "content_type": "application/json",
+    "cache_control": "no-store"
+  },
+  "/.env": {
+    "status": 404,
+    "content_type": "application/json",
+    "cache_control": "no-store"
+  }
+}

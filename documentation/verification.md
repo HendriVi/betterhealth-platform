@@ -1,3 +1,7 @@
+# Latest Phase 4 verification
+
+86 PostgreSQL tests passed (18 warnings, 41.65s); 85 SQLite tests passed with one PostgreSQL-only skip (13 warnings, 34.63s). Four frontend unit tests and three real-API browser journeys passed. Five notebooks were rerun in isolation. The ordinary application image built; container creation/startup failed from VFS disk exhaustion. Full exact Compose startup remains unverified. See [Phase 4 results](phase4-results.md) and [machine-readable checks](../research/phase4/reports/verification.json). Historical phase records below are retained for provenance.
+
 # Latest verification: Phase 3
 
 See [Phase 3 executed results](phase3-results.md), research/phase3/reports/verification.json and compose-smoke.json. Final Phase 3 checks: **80 PostgreSQL tests passed** (18 warnings, 29.47s); **79 SQLite tests passed, one PostgreSQL-only skip** (13 warnings, 44.29s). Ruff lint/format and mypy for backend/app, ml and scripts passed. The historical Phase 1 table below is retained for provenance; its Compose limitation is superseded for the **development override**, while the ordinary image build remains unverified. Phase 3 research used public deidentified human data; API demonstration and automated patient workflows used synthetic data only.

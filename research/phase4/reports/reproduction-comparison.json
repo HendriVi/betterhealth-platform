@@ -1,0 +1,338 @@
+{
+  "nhanes-phenotypes": {
+    "original_sha256": "c6432352d0d5951b87a2c097aae794f4635958b69062f127106a60cdd12e36a2",
+    "reproduced_sha256": "5fd4f920445b34e3fba2a6e489967d8facffa111fbf099dc73a22f3701aad14b",
+    "original": {
+      "conventional": {
+        "mae": 2.552585071467446,
+        "rmse": 3.685616952266808,
+        "r2": 0.14753600667277722
+      },
+      "metabolic": {
+        "mae": 2.556298251848121,
+        "rmse": 3.691146628326537,
+        "r2": 0.14497611725190163
+      },
+      "inflammation_reference_2015": {
+        "mae": 2.6075614852444553,
+        "rmse": 3.7077690524259075,
+        "r2": 0.137257880659579
+      },
+      "inflammation_2015": {
+        "mae": 2.6075234033133827,
+        "rmse": 3.712165681852141,
+        "r2": 0.13521060841773247
+      }
+    },
+    "reproduced": {
+      "conventional": {
+        "mae": 2.552585071467446,
+        "rmse": 3.685616952266808,
+        "r2": 0.14753600667277722
+      },
+      "metabolic": {
+        "mae": 2.556298251848121,
+        "rmse": 3.691146628326537,
+        "r2": 0.14497611725190163
+      },
+      "inflammation_reference_2015": {
+        "mae": 2.6075614852444553,
+        "rmse": 3.7077690524259075,
+        "r2": 0.137257880659579
+      },
+      "inflammation_2015": {
+        "mae": 2.6075234033133827,
+        "rmse": 3.712165681852141,
+        "r2": 0.13521060841773247
+      }
+    }
+  },
+  "interval-calibration": {
+    "original_sha256": "a8e062ed44807569870624814a09d3b134a711a6d991e85d870601c01c27a29e",
+    "reproduced_sha256": "a8e062ed44807569870624814a09d3b134a711a6d991e85d870601c01c27a29e",
+    "original": {
+      "2015": {
+        "n": 2170,
+        "mae": 2.8095225747402277,
+        "raw_coverage95": 0.9105990783410138,
+        "calibrated_coverage95": 0.9502304147465438,
+        "raw_mean_interval_width": 14.220812946063244,
+        "calibrated_mean_interval_width": 20.123734272780485,
+        "negative_raw_lower_bound_fraction": 1.0,
+        "phq9_zero_fraction": 0.3009216589861751,
+        "metrics_weighting": "unweighted; not survey-population inference"
+      },
+      "2017": {
+        "n": 2222,
+        "mae": 2.8583627099021207,
+        "raw_coverage95": 0.9041404140414041,
+        "calibrated_coverage95": 0.9491449144914491,
+        "raw_mean_interval_width": 14.200076044111348,
+        "calibrated_mean_interval_width": 20.094389684246526,
+        "negative_raw_lower_bound_fraction": 1.0,
+        "phq9_zero_fraction": 0.324032403240324,
+        "metrics_weighting": "unweighted; not survey-population inference"
+      }
+    },
+    "reproduced": {
+      "2015": {
+        "n": 2170,
+        "mae": 2.8095225747402277,
+        "raw_coverage95": 0.9105990783410138,
+        "calibrated_coverage95": 0.9502304147465438,
+        "raw_mean_interval_width": 14.220812946063244,
+        "calibrated_mean_interval_width": 20.123734272780485,
+        "negative_raw_lower_bound_fraction": 1.0,
+        "phq9_zero_fraction": 0.3009216589861751,
+        "metrics_weighting": "unweighted; not survey-population inference"
+      },
+      "2017": {
+        "n": 2222,
+        "mae": 2.8583627099021207,
+        "raw_coverage95": 0.9041404140414041,
+        "calibrated_coverage95": 0.9491449144914491,
+        "raw_mean_interval_width": 14.200076044111348,
+        "calibrated_mean_interval_width": 20.094389684246526,
+        "negative_raw_lower_bound_fraction": 1.0,
+        "phq9_zero_fraction": 0.324032403240324,
+        "metrics_weighting": "unweighted; not survey-population inference"
+      }
+    }
+  },
+  "duke-personalization": {
+    "original_sha256": "67a81e8f70f6f93f1eb7934078b3fe891af0032851952da4749cf7ea222310f7",
+    "reproduced_sha256": "67a81e8f70f6f93f1eb7934078b3fe891af0032851952da4749cf7ea222310f7",
+    "original": {
+      "5": {
+        "n_patients": 12,
+        "n_test_meals": 60,
+        "population_mae": 95.92821148168262,
+        "individual_mean_mae": 94.02147615629156,
+        "personal_mae": 96.31599333923599,
+        "bayesian95_coverage": 0.8500000000000001,
+        "mean_interval_width": 392.57952090366786,
+        "mae_improvement_vs_population": -0.3877818575533573,
+        "patient_bootstrap_ci95": [
+          -2.724655119850944,
+          1.5471686016191655
+        ],
+        "calibrated95_coverage": null,
+        "warning": "Exploratory patient bootstrap; no clinical validity"
+      },
+      "10": {
+        "n_patients": 10,
+        "n_test_meals": 50,
+        "population_mae": 90.76816360303582,
+        "individual_mean_mae": 87.8122193761233,
+        "personal_mae": 92.69653424421811,
+        "bayesian95_coverage": 0.8800000000000001,
+        "mean_interval_width": 392.46657890629797,
+        "mae_improvement_vs_population": -1.9283706411823034,
+        "patient_bootstrap_ci95": [
+          -5.415992570505564,
+          0.012634222311576177
+        ],
+        "calibrated95_coverage": null,
+        "warning": "Exploratory patient bootstrap; no clinical validity"
+      },
+      "20": {
+        "n_patients": 3,
+        "n_test_meals": 15,
+        "population_mae": 109.20303488032035,
+        "individual_mean_mae": 121.80989346388651,
+        "personal_mae": 111.84093056397732,
+        "bayesian95_coverage": 0.7333333333333334,
+        "mean_interval_width": 373.2893885251946,
+        "mae_improvement_vs_population": -2.637895683656955,
+        "patient_bootstrap_ci95": null,
+        "calibrated95_coverage": null,
+        "warning": "Fewer than five independent patients: no reliable improvement interval"
+      },
+      "40": {
+        "status": "unavailable",
+        "n_patients": 0
+      }
+    },
+    "reproduced": {
+      "5": {
+        "n_patients": 12,
+        "n_test_meals": 60,
+        "population_mae": 95.92821148168262,
+        "individual_mean_mae": 94.02147615629156,
+        "personal_mae": 96.31599333923599,
+        "bayesian95_coverage": 0.8500000000000001,
+        "mean_interval_width": 392.57952090366786,
+        "mae_improvement_vs_population": -0.3877818575533573,
+        "patient_bootstrap_ci95": [
+          -2.724655119850944,
+          1.5471686016191655
+        ],
+        "calibrated95_coverage": null,
+        "warning": "Exploratory patient bootstrap; no clinical validity"
+      },
+      "10": {
+        "n_patients": 10,
+        "n_test_meals": 50,
+        "population_mae": 90.76816360303582,
+        "individual_mean_mae": 87.8122193761233,
+        "personal_mae": 92.69653424421811,
+        "bayesian95_coverage": 0.8800000000000001,
+        "mean_interval_width": 392.46657890629797,
+        "mae_improvement_vs_population": -1.9283706411823034,
+        "patient_bootstrap_ci95": [
+          -5.415992570505564,
+          0.012634222311576177
+        ],
+        "calibrated95_coverage": null,
+        "warning": "Exploratory patient bootstrap; no clinical validity"
+      },
+      "20": {
+        "n_patients": 3,
+        "n_test_meals": 15,
+        "population_mae": 109.20303488032035,
+        "individual_mean_mae": 121.80989346388651,
+        "personal_mae": 111.84093056397732,
+        "bayesian95_coverage": 0.7333333333333334,
+        "mean_interval_width": 373.2893885251946,
+        "mae_improvement_vs_population": -2.637895683656955,
+        "patient_bootstrap_ci95": null,
+        "calibrated95_coverage": null,
+        "warning": "Fewer than five independent patients: no reliable improvement interval"
+      },
+      "40": {
+        "status": "unavailable",
+        "n_patients": 0
+      }
+    }
+  },
+  "but-personalization": {
+    "original_sha256": "5bf061eedec616d65bcf6dd44b8321f5560f40e20b642e664bec9466d612c248",
+    "reproduced_sha256": "5bf061eedec616d65bcf6dd44b8321f5560f40e20b642e664bec9466d612c248",
+    "original": {
+      "5": {
+        "n_patients": 51,
+        "n_test_meals": 255,
+        "population_mae": 52.65448749660367,
+        "individual_mean_mae": 67.49293345773212,
+        "personal_mae": 53.41326287153117,
+        "bayesian95_coverage": 0.9450980392156864,
+        "mean_interval_width": 271.1274019850492,
+        "mae_improvement_vs_population": -0.7587753749274903,
+        "patient_bootstrap_ci95": [
+          -2.8473654124155914,
+          1.1268124186700972
+        ],
+        "calibrated95_coverage": 0.9686274509803922,
+        "warning": "Exploratory patient bootstrap; no clinical validity"
+      },
+      "10": {
+        "n_patients": 46,
+        "n_test_meals": 230,
+        "population_mae": 51.87164287759462,
+        "individual_mean_mae": 63.79881149445696,
+        "personal_mae": 52.016867375807834,
+        "bayesian95_coverage": 0.9608695652173914,
+        "mean_interval_width": 269.1561035199599,
+        "mae_improvement_vs_population": -0.14522449821321654,
+        "patient_bootstrap_ci95": [
+          -2.558890941851034,
+          2.2705979230301683
+        ],
+        "calibrated95_coverage": 0.9652173913043478,
+        "warning": "Exploratory patient bootstrap; no clinical validity"
+      },
+      "20": {
+        "n_patients": 10,
+        "n_test_meals": 50,
+        "population_mae": 49.029557126896265,
+        "individual_mean_mae": 74.13280490419882,
+        "personal_mae": 53.44224441558116,
+        "bayesian95_coverage": 0.96,
+        "mean_interval_width": 266.41389665885356,
+        "mae_improvement_vs_population": -4.412687288684903,
+        "patient_bootstrap_ci95": [
+          -9.13774798010777,
+          -0.45067340636422937
+        ],
+        "calibrated95_coverage": 0.95,
+        "warning": "Exploratory patient bootstrap; no clinical validity"
+      },
+      "40": {
+        "n_patients": 2,
+        "n_test_meals": 10,
+        "population_mae": 50.127979946924796,
+        "individual_mean_mae": 63.33519922441276,
+        "personal_mae": 58.821769346015934,
+        "bayesian95_coverage": 1.0,
+        "mean_interval_width": 249.3880645793887,
+        "mae_improvement_vs_population": -8.693789399091141,
+        "patient_bootstrap_ci95": null,
+        "calibrated95_coverage": null,
+        "warning": "Fewer than five independent patients: no reliable improvement interval"
+      }
+    },
+    "reproduced": {
+      "5": {
+        "n_patients": 51,
+        "n_test_meals": 255,
+        "population_mae": 52.65448749660367,
+        "individual_mean_mae": 67.49293345773212,
+        "personal_mae": 53.41326287153117,
+        "bayesian95_coverage": 0.9450980392156864,
+        "mean_interval_width": 271.1274019850492,
+        "mae_improvement_vs_population": -0.7587753749274903,
+        "patient_bootstrap_ci95": [
+          -2.8473654124155914,
+          1.1268124186700972
+        ],
+        "calibrated95_coverage": 0.9686274509803922,
+        "warning": "Exploratory patient bootstrap; no clinical validity"
+      },
+      "10": {
+        "n_patients": 46,
+        "n_test_meals": 230,
+        "population_mae": 51.87164287759462,
+        "individual_mean_mae": 63.79881149445696,
+        "personal_mae": 52.016867375807834,
+        "bayesian95_coverage": 0.9608695652173914,
+        "mean_interval_width": 269.1561035199599,
+        "mae_improvement_vs_population": -0.14522449821321654,
+        "patient_bootstrap_ci95": [
+          -2.558890941851034,
+          2.2705979230301683
+        ],
+        "calibrated95_coverage": 0.9652173913043478,
+        "warning": "Exploratory patient bootstrap; no clinical validity"
+      },
+      "20": {
+        "n_patients": 10,
+        "n_test_meals": 50,
+        "population_mae": 49.029557126896265,
+        "individual_mean_mae": 74.13280490419882,
+        "personal_mae": 53.44224441558116,
+        "bayesian95_coverage": 0.96,
+        "mean_interval_width": 266.41389665885356,
+        "mae_improvement_vs_population": -4.412687288684903,
+        "patient_bootstrap_ci95": [
+          -9.13774798010777,
+          -0.45067340636422937
+        ],
+        "calibrated95_coverage": 0.95,
+        "warning": "Exploratory patient bootstrap; no clinical validity"
+      },
+      "40": {
+        "n_patients": 2,
+        "n_test_meals": 10,
+        "population_mae": 50.127979946924796,
+        "individual_mean_mae": 63.33519922441276,
+        "personal_mae": 58.821769346015934,
+        "bayesian95_coverage": 1.0,
+        "mean_interval_width": 249.3880645793887,
+        "mae_improvement_vs_population": -8.693789399091141,
+        "patient_bootstrap_ci95": null,
+        "calibrated95_coverage": null,
+        "warning": "Fewer than five independent patients: no reliable improvement interval"
+      }
+    }
+  }
+}

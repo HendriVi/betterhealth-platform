@@ -21,5 +21,43 @@ jobs:
       - run: uv run ruff check backend ml scripts
       - run: uv run ruff format --check backend ml scripts
       - run: uv run mypy backend/app ml scripts
+      - run: uv run python scripts/scan_source_secrets.py
       - run: uv run pytest --cov=backend/app --cov=ml --cov-report=term-missing
       - run: docker compose config --quiet
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '24', cache: npm, cache-dependency-path: frontend/package-lock.json}
+      - uses: astral-sh/setup-uv@v6
+        with: {version: '0.9.9', enable-cache: true}
+      - run: uv sync --frozen
+      - run: npm ci
+        working-directory: frontend
+      - run: npm run build && npm test
+        working-directory: frontend
+      - name: Build ordinary application image with built frontend
+        run: docker build -t betterhealth:ci .
+      - run: npx playwright install --with-deps chromium
+        working-directory: frontend
+      - name: Start isolated synthetic API and built frontend
+        env:
+          ENVIRONMENT: development
+          DATABASE_URL: sqlite:////tmp/betterhealth-ui-demo.db
+          PYTHONPATH: backend:.
+        run: |
+          uv run alembic upgrade head
+          uv run python scripts/seed_synthetic.py
+          uv run python scripts/phase4_seed.py
+          uv run uvicorn app.main:app --host 127.0.0.1 --port 3000 --no-access-log > /tmp/betterhealth-ui.log 2>&1 &
+          for i in $(seq 1 40); do curl -fsS http://localhost:3000/health/ready && break; sleep 1; done
+      - run: npm run test:e2e
+        working-directory: frontend
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frontend-browser-verification
+          path: |
+            frontend/test-results
+            documentation/screenshots
