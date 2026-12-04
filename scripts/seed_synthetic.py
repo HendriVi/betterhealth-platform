@@ -32,6 +32,8 @@ from app.models.entities import (
 from app.psychometrics.scoring import EMA_FIELDS
 from sqlalchemy import insert, select
 
+from scripts.dev_credentials import CREDENTIALS, ENV, dev_password
+
 
 def seed(db, count=20, days=14, cgm_patient_limit=None):
     if db.scalar(select(Organization).where(Organization.name == "SYNTHETIC BetterHealth")):
@@ -39,7 +41,7 @@ def seed(db, count=20, days=14, cgm_patient_limit=None):
     org = Organization(name="SYNTHETIC BetterHealth")
     db.add(org)
     db.flush()
-    password = hasher.hash("SyntheticLocalOnly123!")
+    password = hasher.hash(dev_password())
     clinician = User(
         org_id=org.id,
         email="synthetic-clinician@example.com",
@@ -311,7 +313,7 @@ def seed(db, count=20, days=14, cgm_patient_limit=None):
         "generator": "v1-seed42",
         "cases": cases,
         "clinician_email": clinician.email,
-        "development_password": "SyntheticLocalOnly123!",
+        "development_password": f"not stored here: ${ENV} or {CREDENTIALS.name} in the git-ignored .local/ folder",
     }
 
 

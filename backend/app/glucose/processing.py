@@ -155,3 +155,270 @@ def meal_response(rows, meal_at, other_meals=(), signed=False):
         "n_post": len(post),
         "coverage": float((times[-1] - times[0]) / 120),
     }
+
+
+# ---------------------------------------------------------------------------------------------
+# Extended, versioned meal-response engine (responses-v2). The v1 functions above are unchanged;
+# `meal_response` remains the reference for the v1 target used by existing models and reports.
+# ---------------------------------------------------------------------------------------------
+
+RESPONSE_VERSION = "responses-v2"
+ZEEVI_CONVENTION = "iauc-zeevi2015op-premeal30min-positive-linear-maxgap20"
+HARMONIZED_CONVENTION = "iauc-h15-premeal30min-positive-linear-maxgap20"
+
+# Each convention is an explicit, immutable parameter set. Never mix targets across conventions.
+CONVENTIONS: dict[str, dict] = {
+    CONVENTION: {
+        "baseline_minutes": 15,
+        "min_pre": 2,
+        "min_post": 9,
+        "max_gap_minutes": 15,
+        "edge_minutes": 5,
+        "exclude_prior_meal_minutes": 120,
+        "source": "BetterHealth protocol v1 (documentation/scientific-methods.md)",
+    },
+    ZEEVI_CONVENTION: {
+        "baseline_minutes": 30,
+        "min_pre": 2,
+        "min_post": 7,
+        "max_gap_minutes": 20,
+        "edge_minutes": 15,
+        "exclude_prior_meal_minutes": 90,
+        "source": (
+            "Operationalisation of Zeevi et al. 2015 (Cell) Supplemental Experimental Procedures: "
+            "baseline = median of all glucose values in the 30 min before the meal; iAUC above "
+            "baseline (Wolever & Jenkins 1986) over 2 h; meals with incomplete glucose in "
+            "[-30, +120] min excluded; meals within 90 min of another meal removed. 'Incomplete' "
+            "is not quantified in the paper: max gap 20 min / 15 min edge tolerance are ours."
+        ),
+    },
+    HARMONIZED_CONVENTION: {
+        "baseline_minutes": 30,
+        "min_pre": 2,
+        "min_post": 7,
+        "max_gap_minutes": 20,
+        "edge_minutes": 15,
+        "exclude_prior_meal_minutes": 120,
+        "grid_minutes": 15,
+        "source": (
+            "BetterHealth cross-sensor harmonized convention (metabolic-intelligence v1): score a "
+            "series reduced to a 15-min grid (app.glucose.quality.decimate) so 5-min and 15-min "
+            "sensors yield comparable targets; 30-min median baseline; 120-min prior-meal "
+            "exclusion as in v1. Not comparable in absolute value with v1."
+        ),
+    },
+}
+
+
+def _window(rows, start, end):
+    return sorted((t, v) for t, v in rows if start <= t <= end)
+
+
+def _positive_area(x, y):
+    crosses = [
+        x[i] + (x[i + 1] - x[i]) * (-y[i]) / (y[i + 1] - y[i])
+        for i in range(len(x) - 1)
+        if y[i] * y[i + 1] < 0
+    ]
+    if crosses:
+        xx = np.sort(np.concatenate((x, crosses)))
+        y = np.interp(xx, x, y)
+        x = xx
+    return float(np.trapezoid(np.maximum(y, 0), x))
+
+
+def premeal_trend(rows, meal_at, minutes=30):
+    """OLS slope (mmol/L per hour) of readings in [-minutes, 0]; None when unsupported."""
+    pre = _window(rows, meal_at - timedelta(minutes=minutes), meal_at)
+    if len(pre) < 3:
+        return None
+    t = np.array([(a - meal_at).total_seconds() / 3600 for a, _ in pre])
+    if t.max() - t.min() < 10 / 60:
+        return None
+    return float(np.polyfit(t, [v for _, v in pre], 1)[0])
+
+
+def response_profile(rows, meal_at, other_meals=(), convention=CONVENTION, context=None):
+    """Extended measured response for one confirmed meal under an explicit convention.
+
+    Returns measurement descriptors only. It never imputes missing CGM data beyond the
+    convention's endpoint tolerance and never scores foods. `context` holds caller-derived,
+    pre-meal-documented covariates (e.g. prior-night sleep) and is echoed, not inferred.
+    """
+    if convention not in CONVENTIONS:
+        raise ValueError("Unknown response convention")
+    p = CONVENTIONS[convention]
+    base = {"convention": convention, "version": RESPONSE_VERSION}
+    if p.get("grid_minutes"):
+        from app.glucose.quality import decimate
+
+        local = _window(rows, meal_at - timedelta(minutes=60), meal_at + timedelta(minutes=150))
+        rows = decimate(local, p["grid_minutes"])
+    others = sorted(t for t in other_meals if t != meal_at)
+    prior = [t for t in others if t < meal_at]
+    minutes_since_previous = (meal_at - prior[-1]).total_seconds() / 60 if prior else None
+    exposure = {
+        "minutes_since_previous_meal": minutes_since_previous,
+        "previous_meal_within_3h": bool(
+            minutes_since_previous is not None and minutes_since_previous < 180
+        ),
+    }
+    if any(meal_at < t < meal_at + timedelta(hours=2) for t in others):
+        return {**base, "status": "contaminated_window", "previous_meal_exposure": exposure}
+    if (
+        minutes_since_previous is not None
+        and minutes_since_previous < p["exclude_prior_meal_minutes"]
+    ):
+        return {**base, "status": "contaminated_previous_meal", "previous_meal_exposure": exposure}
+    pre = _window(rows, meal_at - timedelta(minutes=p["baseline_minutes"]), meal_at)
+    post = _window(rows, meal_at, meal_at + timedelta(hours=2))
+    if len(pre) < p["min_pre"] or len(post) < p["min_post"]:
+        return {**base, "status": "insufficient_data", "n_pre": len(pre), "n_post": len(post)}
+    times = np.array([(t - meal_at).total_seconds() / 60 for t, _ in post])
+    values = np.array([v for _, v in post])
+    gaps = np.diff(times) if len(times) > 1 else np.array([120.0])
+    if (
+        times[0] > p["edge_minutes"]
+        or times[-1] < 120 - p["edge_minutes"]
+        or gaps.max() > p["max_gap_minutes"]
+    ):
+        return {**base, "status": "insufficient_coverage", "max_gap_minutes": float(gaps.max())}
+    baseline = float(np.median([v for _, v in pre]))
+    x = np.concatenate(([0.0], times[(times > 0) & (times < 120)], [120.0]))
+    y = np.interp(x, times, values) - baseline
+    grid = np.arange(0, 121, 1.0)
+    curve = np.interp(grid, x, y)
+    peak_index = int(curve.argmax())
+    excursion = float(curve[peak_index])
+    after = curve[peak_index:]
+    half = np.nonzero(after <= excursion / 2)[0] if excursion > 0 else np.array([], int)
+    back = np.nonzero(after <= 0)[0]
+    trend = premeal_trend(rows, meal_at)
+    flags = []
+    if trend is not None and abs(trend) > 2:
+        flags.append("unstable_premeal_trend")
+    if baseline > 11:
+        flags.append("elevated_premeal_baseline")
+    if minutes_since_previous is not None and minutes_since_previous < 180:
+        flags.append("previous_meal_within_3h")
+    dense = gaps.max() <= 10 and len(post) >= 20 and len(pre) >= 3
+    return {
+        **base,
+        "status": "ok",
+        "unit": "mmol/L*min",
+        "iauc_positive": _positive_area(x, y),
+        "iauc_signed": float(np.trapezoid(y, x)),
+        "baseline": baseline,
+        "premeal_trend_mmol_l_per_h": trend,
+        "peak_mmol_l": float(baseline + excursion),
+        "max_excursion_mmol_l": excursion,
+        "time_to_peak_minutes": float(grid[peak_index]),
+        "nadir_relative_mmol_l": float(curve.min()),
+        "half_recovery_minutes_after_peak": float(half[0]) if len(half) else None,
+        "return_to_baseline_minutes_after_peak": float(back[0]) if len(back) else None,
+        "recovery_note": "None means not observed within the 2 h window; not imputed",
+        "previous_meal_exposure": exposure,
+        "context": context or {},
+        "quality": {
+            "grade": "A" if dense and not flags else "B",
+            "flags": flags,
+            "n_pre": len(pre),
+            "n_post": len(post),
+            "max_gap_minutes": float(gaps.max()),
+            "coverage": float((times[-1] - times[0]) / 120),
+        },
+    }
+
+
+def reproducibility(groups):
+    """Within-person repeatability of measured responses for repeated identical meals.
+
+    `groups`: mapping key -> list of responses. ICC(1) uses one-way ANOVA with unequal group
+    sizes; it is reported only with >=2 groups having >=2 repeats. Repeats are not experiments:
+    unrecorded context differs between occasions.
+    """
+    repeated = {k: np.asarray(v, float) for k, v in groups.items() if len(v) >= 2}
+    per_group = {
+        k: {
+            "n": len(v),
+            "mean": float(v.mean()),
+            "sd": float(v.std(ddof=1)),
+            "cv_percent": float(100 * v.std(ddof=1) / v.mean()) if v.mean() > 0 else None,
+        }
+        for k, v in repeated.items()
+    }
+    result: dict = {"groups": per_group, "icc1": None, "within_sd": None}
+    if not repeated:
+        result["status"] = "no_repeated_meals"
+        return result
+    within = sum(((v - v.mean()) ** 2).sum() for v in repeated.values())
+    df_w = sum(len(v) - 1 for v in repeated.values())
+    result["within_sd"] = float(np.sqrt(within / df_w))
+    if len(repeated) >= 2:
+        allv = np.concatenate(list(repeated.values()))
+        n = np.array([len(v) for v in repeated.values()])
+        msb = sum(len(v) * (v.mean() - allv.mean()) ** 2 for v in repeated.values()) / (
+            len(repeated) - 1
+        )
+        msw = within / df_w
+        k0 = (n.sum() - (n**2).sum() / n.sum()) / (len(repeated) - 1)
+        result["icc1"] = float((msb - msw) / (msb + (k0 - 1) * msw)) if msb + msw > 0 else None
+    result["status"] = "ok"
+    return result
+
+
+def sensitivity(rows, meal_at, other_meals=(), convention=CONVENTION, seed=7, noise_reps=50):
+    """Deterministic perturbation study of one meal response (research diagnostics only)."""
+    reference = response_profile(rows, meal_at, other_meals, convention)
+    if reference["status"] != "ok":
+        return {"status": "reference_unavailable", "reference": reference}
+    ref = reference["iauc_positive"]
+
+    def summary(resp):
+        if resp["status"] != "ok":
+            return {"status": resp["status"]}
+        value = resp["iauc_positive"]
+        return {
+            "status": "ok",
+            "iauc_positive": value,
+            "relative_change": (value - ref) / ref if ref > 0 else None,
+        }
+
+    out: dict = {"status": "ok", "reference_iauc_positive": ref, "convention": convention}
+    out["meal_time_shift_minutes"] = {
+        str(s): summary(
+            response_profile(rows, meal_at + timedelta(minutes=s), other_meals, convention)
+        )
+        for s in (-15, -10, -5, 5, 10, 15)
+    }
+    rng = np.random.default_rng(seed)
+    noise = {}
+    for sd in (0.2, 0.4):
+        values = []
+        for _ in range(noise_reps):
+            noisy = [(t, max(1.5, v + rng.normal(0, sd))) for t, v in rows]
+            resp = response_profile(noisy, meal_at, other_meals, convention)
+            if resp["status"] == "ok":
+                values.append(resp["iauc_positive"])
+        arr = np.asarray(values)
+        noise[str(sd)] = {
+            "n_ok": len(arr),
+            "relative_sd": float(arr.std(ddof=1) / ref) if len(arr) > 1 and ref > 0 else None,
+            "relative_mean_bias": float((arr.mean() - ref) / ref) if len(arr) and ref > 0 else None,
+        }
+    out["sensor_noise_sd_mmol_l"] = noise
+    window = sorted(rows)
+    out["halved_sampling"] = summary(
+        response_profile(window[::2], meal_at, other_meals, convention)
+    )
+    keep = rng.random(len(window)) >= 0.2
+    out["random_20pct_missing"] = summary(
+        response_profile([r for r, k in zip(window, keep) if k], meal_at, other_meals, convention)
+    )
+    out["alternative_conventions"] = {
+        name: summary(response_profile(rows, meal_at, other_meals, name))
+        for name in CONVENTIONS
+        if name != convention
+    }
+    out["note"] = "Alternative conventions are different targets; differences are not errors"
+    return out

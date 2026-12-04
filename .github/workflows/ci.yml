@@ -35,6 +35,12 @@ jobs:
       - run: uv sync --frozen
       - run: npm ci
         working-directory: frontend
+      - name: Generate masked synthetic credentials
+        run: |
+          PASSWORD=$(python3 -c 'import secrets; print("dev-" + secrets.token_urlsafe(24))')
+          echo "::add-mask::$PASSWORD"
+          echo "BETTERHEALTH_DEV_PASSWORD=$PASSWORD" >> "$GITHUB_ENV"
+          echo "VITE_DEV_DEMO_PASSWORD=$PASSWORD" >> "$GITHUB_ENV"
       - run: npm run build && npm test
         working-directory: frontend
       - name: Build ordinary application image with built frontend

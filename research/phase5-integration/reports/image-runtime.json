@@ -1,0 +1,16 @@
+{
+  "synthetic_only": true,
+  "image": "betterhealth:integrated-rc2",
+  "runtime": "Actual image filesystems in RAM chroot; Docker Compose orchestration not verified",
+  "ready": {
+    "status": "ready",
+    "clinical_activation": false,
+    "profile": "synthetic_review",
+    "dependencies_checked": [
+      "database",
+      "redis",
+      "object_storage"
+    ]
+  },
+  "clinical_activation": false
+}

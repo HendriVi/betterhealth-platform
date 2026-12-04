@@ -12,6 +12,7 @@ from app.models.entities import Audit, Patient, User
 from app.operations.models import CareSite, Invoice, PaymentAttempt, PilotVisit
 from app.product.models import Offer
 from sqlalchemy import select
+from synthetic_credentials import TEST_PASSWORD
 
 P = "/api/v1"
 
@@ -566,7 +567,7 @@ def test_mfa_enrollment_requires_current_password_in_staging(setup, monkeypatch)
         user = db.get(User, UUID(ids["clinician"]))
         with pytest.raises(HTTPException):
             mfa_setup(None, user, db)
-        assert mfa_setup(MFASetupInput(password="SyntheticTestPass123!"), user, db)[
+        assert mfa_setup(MFASetupInput(password=TEST_PASSWORD), user, db)[
             "provisioning_uri"
         ].startswith("otpauth://")
 

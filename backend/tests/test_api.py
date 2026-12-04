@@ -5,6 +5,7 @@ import pytest
 from app.models.entities import Job, Observation
 from app.nutrition.composition import composition
 from sqlalchemy import select
+from synthetic_credentials import TEST_PASSWORD
 
 P = "/api/v1"
 
@@ -16,7 +17,7 @@ def test_auth_refresh_revoke(setup):
     assert r.status_code == 401
     r = c.post(
         P + "/auth/login",
-        json={"email": "patient@example.com", "password": "SyntheticTestPass123!"},
+        json={"email": "patient@example.com", "password": TEST_PASSWORD},
     ).json()
     fresh = c.post(P + "/auth/refresh", json={"token": r["refresh_token"]})
     assert fresh.status_code == 200

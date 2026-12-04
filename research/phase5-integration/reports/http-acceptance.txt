@@ -1,0 +1,57 @@
+PASS [1] patient intake recorded
+PASS [1] planning blocked before clinician verification of intake
+PASS [1] clinician verified intake
+PASS [2] incomplete data reported explicitly before bloodwork/CGM
+PASS [2] baseline bloodwork recorded (5 analytes)
+PASS [3] medication list recorded by clinician
+PASS [4] optional microbiome summary recorded
+PASS [5] 14-day CGM imported
+PASS [6] habitual meals logged (omissions kept unlogged)
+PASS [7] challenge protocol configured by clinician
+PASS [7] challenge repeats recorded with repeatability summary
+PASS [8] measured responses scored with explicit exclusions
+PASS [8] alternative Zeevi convention available as separate target
+PASS [9] calibration progress computed
+PASS [9] experimental calibration refused without research consent
+PASS [9] calibration abstains without an installed trusted population prior
+PASS [10] prospective comparison returns evidence tiers, no ranking or score
+PASS [10] allergen conflict surfaced
+PASS [10] proposed meals not recorded as consumed
+PASS [10] patient account cannot request experimental estimates
+PASS [10] experimental estimate abstains without fitted calibration
+PASS [9] response quality: timestamp confidence and contamination per meal
+PASS [9] patient cannot fit individual-only model
+PASS [9] individual-only model fitted from own measured responses (no population prior)
+PASS [9] individual-only uncertainty reports no population prior
+PASS [10] individual-only estimates carry intervals or abstain; never forced
+PASS [10] unmeasured meal size abstains
+PASS [9] patient cannot run prospective evaluation
+PASS [9] pre-specified prospective evaluation (research-only, sequential)
+PASS [9] 14-day calibration protocol designed with expected information
+PASS [9] recommended protocol: 6 independently timestamped structured meals
+PASS [9] calibration progress: completeness, repeated meals, quality, remaining requirements
+PASS [9] real-time start-of-meal confirmation is server-timestamped and verified
+PASS [9] future self-reported start time rejected
+PASS [9] meal timing provenance distinguishes verified from self-reported times
+PASS [9] study periods recorded (research consent)
+PASS [9] clinician cannot run the research export
+PASS [9] pseudonymised research export separates calibration and evaluation, no predictions
+PASS [11] conventional nutrient targets require clinician confirmation
+PASS [11] medication considerations require acknowledgement
+PASS [11] patient cannot generate plans
+PASS [11] 7-day measured-response (mode B) plan generated under hard constraints
+PASS [11] mode B plan meals labelled with evidence class (reliable observed only)
+PASS [11] mode C refused without research authorization
+PASS [11] ketogenic plan refused without explicit authorization
+PASS [12] draft plan hidden from patient
+PASS [12] clinician approved exact plan version
+PASS [12] second approval of same version refused
+PASS [13] patient sees approved plan with rationale
+PASS [13] unassigned clinician cannot access patient
+PASS [13] patient cannot read research reports
+PASS [14] monitoring series available, no causal attribution
+PASS [15] reassessment: week-12 CGM and labs compared descriptively
+PASS [15] metabolic-psychiatry view exploratory, no autonomous decisions
+PASS [16] patient longitudinal report excludes experimental outputs
+PASS [16] clinical export withholds experimental calibration state
+56/56 checks passed

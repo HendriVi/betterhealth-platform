@@ -120,6 +120,9 @@ with SessionLocal() as db:
                         },
                     )
                 )
+    from scripts.seed_precision_preview import seed_recipes
+
+    seed_recipes(db, org, actor)
     db.commit()
 print(
     json.dumps(

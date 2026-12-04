@@ -1,6 +1,6 @@
 [project]
 name = "betterhealth-platform"
-version = "0.1.0"
+version = "0.5.0rc1"
 description = "Precision metabolic psychiatry research backend"
 requires-python = ">=3.12,<3.13"
 dependencies = [

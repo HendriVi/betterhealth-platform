@@ -1,0 +1,133 @@
+{
+ "generated_at": "2026-12-03T16:31:51.239881+00:00",
+ "generator": "journeys-v1",
+ "synthetic_only": true,
+ "seed": 2026,
+ "results": [
+  {
+   "scenario": "heterogeneous",
+   "parameters": {
+    "slope_sd": 0.35,
+    "offset_sd": 25.0,
+    "noise_sd": 30.0,
+    "logging_omission": 0.1,
+    "sensor_gap_rate": 0.02,
+    "microbiome_available": 0.6,
+    "adherence_mean": 0.7,
+    "individual_variation": true
+   },
+   "n_profiles": 100,
+   "generation_seconds": 9.4,
+   "measurement": {
+    "n_scored_meals": 5348,
+    "n_logged_cgm_meals": 5653,
+    "true_vs_measured_spearman": 0.9922472065745811,
+    "measured_minus_true_median": 0.564116497668288
+   },
+   "prospective_week12": {
+    "n_test_profiles": 30,
+    "n_test_meals": 535,
+    "methods": {
+     "population": {
+      "mae_vs_measured": 38.65096243365574,
+      "mae_vs_true": 37.55381782453329,
+      "n_abstained": 0
+     },
+     "offset": {
+      "mae_vs_measured": 32.630651931940115,
+      "mae_vs_true": 30.854593432941858,
+      "n_abstained": 0
+     },
+     "random_slopes": {
+      "mae_vs_measured": 27.764820383035186,
+      "mae_vs_true": 25.855707567004174,
+      "n_abstained": 0
+     },
+     "individual_mean": {
+      "mae_vs_measured": 61.93844525590648,
+      "mae_vs_true": 62.34388456314576,
+      "n_abstained": 0
+     }
+    },
+    "random_slopes_minus_population_mae_vs_true": {
+     "mean": -11.698110257529112,
+     "ci95": [
+      -16.932463706521887,
+      -7.081075859094032
+     ]
+    }
+   },
+   "challenge_repeats": {
+    "n_profiles": 83
+   },
+   "negative_control_phq9": {
+    "pearson_adherence_vs_phq9_change": 0.007379804340078519,
+    "p_value": 0.941908611058705,
+    "construction": "independent by design; p < 0.05 here would be a false positive"
+   }
+  },
+  {
+   "scenario": "homogeneous",
+   "parameters": {
+    "slope_sd": 0.35,
+    "offset_sd": 25.0,
+    "noise_sd": 30.0,
+    "logging_omission": 0.1,
+    "sensor_gap_rate": 0.02,
+    "microbiome_available": 0.6,
+    "adherence_mean": 0.7,
+    "individual_variation": false
+   },
+   "n_profiles": 100,
+   "generation_seconds": 10.4,
+   "measurement": {
+    "n_scored_meals": 5348,
+    "n_logged_cgm_meals": 5653,
+    "true_vs_measured_spearman": 0.9886885322724674,
+    "measured_minus_true_median": 0.46484379776250506
+   },
+   "prospective_week12": {
+    "n_test_profiles": 30,
+    "n_test_meals": 535,
+    "methods": {
+     "population": {
+      "mae_vs_measured": 22.829800427738597,
+      "mae_vs_true": 24.514489385643124,
+      "n_abstained": 0
+     },
+     "offset": {
+      "mae_vs_measured": 22.766759326820512,
+      "mae_vs_true": 24.458554989806217,
+      "n_abstained": 0
+     },
+     "random_slopes": {
+      "mae_vs_measured": 22.82553176370726,
+      "mae_vs_true": 24.506786049558137,
+      "n_abstained": 1
+     },
+     "individual_mean": {
+      "mae_vs_measured": 57.805372137973066,
+      "mae_vs_true": 57.87116821155086,
+      "n_abstained": 0
+     }
+    },
+    "random_slopes_minus_population_mae_vs_true": {
+     "mean": 0.0030823003031479478,
+     "ci95": [
+      -0.15149733334814022,
+      0.15565112564524966
+     ]
+    }
+   },
+   "challenge_repeats": {
+    "n_profiles": 83
+   },
+   "negative_control_phq9": {
+    "pearson_adherence_vs_phq9_change": 0.007379804340078519,
+    "p_value": 0.941908611058705,
+    "construction": "independent by design; p < 0.05 here would be a false positive"
+   }
+  }
+ ],
+ "interpretation": "Synthetic controls test whether methods detect heterogeneity that exists by construction; they are not evidence about real people."
+}

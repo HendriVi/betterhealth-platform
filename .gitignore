@@ -26,3 +26,7 @@ frontend/playwright-report/
 .runtime-tools/
 .secrets/
 *.private.env
+
+# Generated per-machine synthetic credentials and private release backups.
+.local/
+release/

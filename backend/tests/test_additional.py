@@ -19,6 +19,7 @@ from app.models.entities import Food, Nutrient, Observation, Patient, User
 from app.nutrition.swiss import import_workbook
 from pydantic import ValidationError
 from sqlalchemy import select
+from synthetic_credentials import TEST_PASSWORD
 
 from ml.feature_engineering.features import FEATURES
 from ml.glucose_prediction.training import compare
@@ -140,7 +141,7 @@ def test_mfa(setup):
     assert (
         c.post(
             "/api/v1/auth/login",
-            json={"email": "clinician@example.com", "password": "SyntheticTestPass123!"},
+            json={"email": "clinician@example.com", "password": TEST_PASSWORD},
         ).status_code
         == 401
     )
@@ -150,7 +151,7 @@ def test_mfa(setup):
             "/api/v1/auth/login",
             json={
                 "email": "clinician@example.com",
-                "password": "SyntheticTestPass123!",
+                "password": TEST_PASSWORD,
                 "otp": pyotp.TOTP(secret).now(),
             },
         ).status_code

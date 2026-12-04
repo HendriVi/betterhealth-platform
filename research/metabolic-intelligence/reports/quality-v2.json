@@ -1,0 +1,450 @@
+{
+  "generated_at": "2026-12-03T21:45:51.890536+00:00",
+  "versions": [
+    "quality-v1",
+    "quality-v2"
+  ],
+  "target": "iauc-v1-premeal15min-positive-linear-maxgap15",
+  "datasets": {
+    "hall": {
+      "license": "CC-BY-4.0",
+      "role": "development (standardized, timed meals)",
+      "quality-v1": {
+        "confidence_distribution_all_meals": {
+          "high": 0.665,
+          "low": 0.324,
+          "medium": 0.011
+        },
+        "fraction_low_scorable_meals": 0.3,
+        "repeated_meal_discrimination": {
+          "evaluable": true,
+          "n_pairs": 60,
+          "n_flagged_pairs": 27,
+          "metric": "disagreement",
+          "flagged": 0.8924557169372004,
+          "unflagged": 0.5542890359166516,
+          "ratio_flagged_over_unflagged": 1.6100908715636204,
+          "ratio_ci95": [
+            1.1671373379147856,
+            2.290789852247985
+          ]
+        },
+        "repeated_meal_discrimination_absolute": {
+          "evaluable": true,
+          "n_pairs": 60,
+          "n_flagged_pairs": 27,
+          "metric": "absolute_difference",
+          "flagged": 79.17563819403401,
+          "unflagged": 78.1487186754296,
+          "ratio_flagged_over_unflagged": 1.0131405803704785,
+          "ratio_ci95": [
+            0.6050622588714499,
+            1.6329626684068732
+          ]
+        },
+        "reproducibility": {
+          "all_meals": {
+            "n_groups": 60,
+            "n_meals": 120,
+            "icc1": 0.7046211496141808,
+            "median_cv_percent": 44.19204523790795,
+            "fraction_reproducible": 0.43333333333333335,
+            "pooled_within_sd": 72.9899870839152
+          },
+          "excluding_low_timestamp_confidence": {
+            "n_groups": 33,
+            "n_meals": 66,
+            "icc1": 0.5298181543282526,
+            "median_cv_percent": 33.37340845511828,
+            "fraction_reproducible": 0.5757575757575758,
+            "pooled_within_sd": 66.68120282120118
+          }
+        }
+      },
+      "quality-v2": {
+        "confidence_distribution_all_meals": {
+          "high": 0.778,
+          "unverifiable": 0.165,
+          "low": 0.045,
+          "medium": 0.011
+        },
+        "fraction_low_scorable_meals": 0.04666666666666667,
+        "repeated_meal_discrimination": {
+          "evaluable": true,
+          "n_pairs": 60,
+          "n_flagged_pairs": 6,
+          "metric": "disagreement",
+          "flagged": 1.0582185687738772,
+          "unflagged": 0.6673802061094567,
+          "ratio_flagged_over_unflagged": 1.5856307380508665,
+          "ratio_ci95": [
+            0.8713653223842596,
+            2.491811567576762
+          ]
+        },
+        "repeated_meal_discrimination_absolute": {
+          "evaluable": true,
+          "n_pairs": 60,
+          "n_flagged_pairs": 6,
+          "metric": "absolute_difference",
+          "flagged": 80.32034557254542,
+          "unflagged": 78.42088655727451,
+          "ratio_flagged_over_unflagged": 1.0242213407506384,
+          "ratio_ci95": [
+            0.24504199381536357,
+            2.4021673493461826
+          ]
+        },
+        "reproducibility": {
+          "all_meals": {
+            "n_groups": 60,
+            "n_meals": 120,
+            "icc1": 0.7046211496141808,
+            "median_cv_percent": 44.19204523790795,
+            "fraction_reproducible": 0.43333333333333335,
+            "pooled_within_sd": 72.9899870839152
+          },
+          "excluding_low_timestamp_confidence": {
+            "n_groups": 54,
+            "n_meals": 108,
+            "icc1": 0.721476586452413,
+            "median_cv_percent": 40.97699728583416,
+            "fraction_reproducible": 0.46296296296296297,
+            "pooled_within_sd": 72.41960873777971
+          }
+        }
+      }
+    },
+    "duke": {
+      "license": "ODC-By-1.0",
+      "role": "test",
+      "quality-v1": {
+        "confidence_distribution_all_meals": {
+          "high": 0.365,
+          "low": 0.35,
+          "unverifiable": 0.257,
+          "medium": 0.028
+        },
+        "fraction_low_scorable_meals": 0.376865671641791,
+        "repeated_meal_discrimination": {
+          "evaluable": true,
+          "n_pairs": 74,
+          "n_flagged_pairs": 27,
+          "metric": "disagreement",
+          "flagged": 0.6375380573643563,
+          "unflagged": 0.5878411841751868,
+          "ratio_flagged_over_unflagged": 1.084541326002703,
+          "ratio_ci95": [
+            0.5652067357116668,
+            2.55198005142769
+          ]
+        },
+        "repeated_meal_discrimination_absolute": {
+          "evaluable": true,
+          "n_pairs": 74,
+          "n_flagged_pairs": 27,
+          "metric": "absolute_difference",
+          "flagged": 107.5253471327302,
+          "unflagged": 79.54663249631037,
+          "ratio_flagged_over_unflagged": 1.3517272040110255,
+          "ratio_ci95": [
+            0.5514939865999994,
+            2.0200291932162546
+          ]
+        },
+        "reproducibility": {
+          "all_meals": {
+            "n_groups": 23,
+            "n_meals": 68,
+            "icc1": 0.5514091797146526,
+            "median_cv_percent": 42.41550265833198,
+            "fraction_reproducible": 0.36363636363636365,
+            "pooled_within_sd": 81.92167871185659
+          },
+          "excluding_low_timestamp_confidence": {
+            "n_groups": 16,
+            "n_meals": 45,
+            "icc1": 0.5310508934907914,
+            "median_cv_percent": 29.408868676408822,
+            "fraction_reproducible": 0.5625,
+            "pooled_within_sd": 70.21505067057302
+          }
+        }
+      },
+      "quality-v2": {
+        "confidence_distribution_all_meals": {
+          "high": 0.465,
+          "unverifiable": 0.384,
+          "low": 0.122,
+          "medium": 0.028
+        },
+        "fraction_low_scorable_meals": 0.09328358208955224,
+        "repeated_meal_discrimination": {
+          "evaluable": true,
+          "n_pairs": 74,
+          "n_flagged_pairs": 8,
+          "metric": "disagreement",
+          "flagged": 0.47837794397801237,
+          "unflagged": 0.6214399947461713,
+          "ratio_flagged_over_unflagged": 0.769789437471605,
+          "ratio_ci95": [
+            0.43784315462921564,
+            1.2656335197050232
+          ]
+        },
+        "repeated_meal_discrimination_absolute": {
+          "evaluable": true,
+          "n_pairs": 74,
+          "n_flagged_pairs": 8,
+          "metric": "absolute_difference",
+          "flagged": 100.1985710988275,
+          "unflagged": 88.48920501696489,
+          "ratio_flagged_over_unflagged": 1.1323253619423717,
+          "ratio_ci95": [
+            0.5035282738000444,
+            1.8054592638115536
+          ]
+        },
+        "reproducibility": {
+          "all_meals": {
+            "n_groups": 23,
+            "n_meals": 68,
+            "icc1": 0.5514091797146526,
+            "median_cv_percent": 42.41550265833198,
+            "fraction_reproducible": 0.36363636363636365,
+            "pooled_within_sd": 81.92167871185659
+          },
+          "excluding_low_timestamp_confidence": {
+            "n_groups": 19,
+            "n_meals": 58,
+            "icc1": 0.5644610701840671,
+            "median_cv_percent": 41.47018899855185,
+            "fraction_reproducible": 0.42105263157894735,
+            "pooled_within_sd": 83.76161418503041
+          }
+        }
+      }
+    },
+    "but": {
+      "license": "CC-BY-4.0",
+      "role": "test",
+      "quality-v1": {
+        "confidence_distribution_all_meals": {
+          "low": 0.46,
+          "high": 0.383,
+          "unverifiable": 0.117,
+          "medium": 0.04
+        },
+        "fraction_low_scorable_meals": 0.3781362007168459,
+        "repeated_meal_discrimination": {
+          "evaluable": true,
+          "n_pairs": 146,
+          "n_flagged_pairs": 74,
+          "metric": "disagreement",
+          "flagged": 1.0297753299497747,
+          "unflagged": 0.6698447208101896,
+          "ratio_flagged_over_unflagged": 1.537334396999117,
+          "ratio_ci95": [
+            1.1040417379355938,
+            2.165443698313635
+          ]
+        },
+        "repeated_meal_discrimination_absolute": {
+          "evaluable": true,
+          "n_pairs": 146,
+          "n_flagged_pairs": 74,
+          "metric": "absolute_difference",
+          "flagged": 76.70517212785468,
+          "unflagged": 39.43019594256053,
+          "ratio_flagged_over_unflagged": 1.9453408813791853,
+          "ratio_ci95": [
+            1.4292230486331086,
+            2.6589290674957415
+          ]
+        },
+        "reproducibility": {
+          "all_meals": {
+            "n_groups": 53,
+            "n_meals": 142,
+            "icc1": 0.3409309874706018,
+            "median_cv_percent": 42.92630247955764,
+            "fraction_reproducible": 0.37735849056603776,
+            "pooled_within_sd": 66.4415187641243
+          },
+          "excluding_low_timestamp_confidence": {
+            "n_groups": 28,
+            "n_meals": 73,
+            "icc1": 0.46091163100036253,
+            "median_cv_percent": 37.209713941569575,
+            "fraction_reproducible": 0.4642857142857143,
+            "pooled_within_sd": 46.320344111060855
+          }
+        }
+      },
+      "quality-v2": {
+        "confidence_distribution_all_meals": {
+          "high": 0.509,
+          "low": 0.23,
+          "unverifiable": 0.221,
+          "medium": 0.04
+        },
+        "fraction_low_scorable_meals": 0.1424731182795699,
+        "repeated_meal_discrimination": {
+          "evaluable": true,
+          "n_pairs": 146,
+          "n_flagged_pairs": 23,
+          "metric": "disagreement",
+          "flagged": 0.9126081830830127,
+          "unflagged": 0.840993545558599,
+          "ratio_flagged_over_unflagged": 1.0851548004174592,
+          "ratio_ci95": [
+            0.5717924401619362,
+            1.6640778485990815
+          ]
+        },
+        "repeated_meal_discrimination_absolute": {
+          "evaluable": true,
+          "n_pairs": 146,
+          "n_flagged_pairs": 23,
+          "metric": "absolute_difference",
+          "flagged": 74.83956948746122,
+          "unflagged": 55.23452639930079,
+          "ratio_flagged_over_unflagged": 1.3549418156757946,
+          "ratio_ci95": [
+            0.745069220245798,
+            2.3179905757101498
+          ]
+        },
+        "reproducibility": {
+          "all_meals": {
+            "n_groups": 53,
+            "n_meals": 142,
+            "icc1": 0.3409309874706018,
+            "median_cv_percent": 42.92630247955764,
+            "fraction_reproducible": 0.37735849056603776,
+            "pooled_within_sd": 66.4415187641243
+          },
+          "excluding_low_timestamp_confidence": {
+            "n_groups": 43,
+            "n_meals": 117,
+            "icc1": 0.434805500097062,
+            "median_cv_percent": 48.01624685196697,
+            "fraction_reproducible": 0.32558139534883723,
+            "pooled_within_sd": 57.90245406043143
+          }
+        }
+      }
+    },
+    "cgmacros": {
+      "license": "CC-BY-NC-SA-4.0",
+      "role": "test",
+      "quality-v1": {
+        "confidence_distribution_all_meals": {
+          "high": 0.533,
+          "low": 0.35,
+          "unverifiable": 0.088,
+          "medium": 0.029
+        },
+        "fraction_low_scorable_meals": 0.31163547599674535,
+        "repeated_meal_discrimination": {
+          "evaluable": true,
+          "n_pairs": 201,
+          "n_flagged_pairs": 69,
+          "metric": "disagreement",
+          "flagged": 0.9056000419120545,
+          "unflagged": 0.5241011453337346,
+          "ratio_flagged_over_unflagged": 1.7279108240364383,
+          "ratio_ci95": [
+            1.3524124694092952,
+            2.1805944084716407
+          ]
+        },
+        "repeated_meal_discrimination_absolute": {
+          "evaluable": true,
+          "n_pairs": 201,
+          "n_flagged_pairs": 69,
+          "metric": "absolute_difference",
+          "flagged": 121.39093633947823,
+          "unflagged": 114.68859221526672,
+          "ratio_flagged_over_unflagged": 1.0584395012158787,
+          "ratio_ci95": [
+            0.6988014854540856,
+            1.525546248367454
+          ]
+        },
+        "reproducibility": {
+          "all_meals": {
+            "n_groups": 183,
+            "n_meals": 374,
+            "icc1": 0.7586696519180265,
+            "median_cv_percent": 31.593614366733117,
+            "fraction_reproducible": 0.546448087431694,
+            "pooled_within_sd": 107.62003818941507
+          },
+          "excluding_low_timestamp_confidence": {
+            "n_groups": 126,
+            "n_meals": 255,
+            "icc1": 0.7765028315366015,
+            "median_cv_percent": 26.01123427997019,
+            "fraction_reproducible": 0.6428571428571429,
+            "pooled_within_sd": 108.26169081200327
+          }
+        }
+      },
+      "quality-v2": {
+        "confidence_distribution_all_meals": {
+          "high": 0.617,
+          "unverifiable": 0.196,
+          "low": 0.159,
+          "medium": 0.029
+        },
+        "fraction_low_scorable_meals": 0.14401952807160293,
+        "repeated_meal_discrimination": {
+          "evaluable": true,
+          "n_pairs": 201,
+          "n_flagged_pairs": 26,
+          "metric": "disagreement",
+          "flagged": 0.9342002479000213,
+          "unflagged": 0.6135917007461953,
+          "ratio_flagged_over_unflagged": 1.5225112183947902,
+          "ratio_ci95": [
+            1.1668731959949834,
+            2.053754933338304
+          ]
+        },
+        "repeated_meal_discrimination_absolute": {
+          "evaluable": true,
+          "n_pairs": 201,
+          "n_flagged_pairs": 26,
+          "metric": "absolute_difference",
+          "flagged": 98.55890164060466,
+          "unflagged": 119.72764192676276,
+          "ratio_flagged_over_unflagged": 0.8231925397887065,
+          "ratio_ci95": [
+            0.5118197503898555,
+            1.2318266006218141
+          ]
+        },
+        "reproducibility": {
+          "all_meals": {
+            "n_groups": 183,
+            "n_meals": 374,
+            "icc1": 0.7586696519180265,
+            "median_cv_percent": 31.593614366733117,
+            "fraction_reproducible": 0.546448087431694,
+            "pooled_within_sd": 107.62003818941507
+          },
+          "excluding_low_timestamp_confidence": {
+            "n_groups": 162,
+            "n_meals": 330,
+            "icc1": 0.7526955834208974,
+            "median_cv_percent": 30.69323644560697,
+            "fraction_reproducible": 0.5740740740740741,
+            "pooled_within_sd": 112.68758288932386
+          }
+        }
+      }
+    }
+  },
+  "seconds": 24.8
+}

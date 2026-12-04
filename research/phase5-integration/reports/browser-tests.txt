@@ -1,0 +1,23 @@
+
+> betterhealth-client@0.4.0 test:e2e
+> playwright test
+
+
+Running 7 tests using 1 worker
+
+(node:113468) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [desktop] › tests/e2e/phase5.spec.ts:46:1 › clinical appointment and weekly outcome reach the client workspace (13.3s)
+  ✓  2 [desktop] › tests/e2e/phase5.spec.ts:132:1 › processed neurophysiology and psychiatric responses reach clinical review (10.1s)
+  ✓  3 [desktop] › tests/e2e/precision.spec.ts:34:1 › client confirms a meal start and compares proposals without logging consumption (16.6s)
+  ✓  4 [desktop] › tests/e2e/precision.spec.ts:96:1 › clinician designs a protocol and saves a weekly candidate in the unified plan workflow (17.9s)
+  ✓  5 [desktop] › tests/e2e/product.spec.ts:39:1 › client saves check-in, meal, sleep and medication through the API; records survive refresh (14.2s)
+  ✓  6 [desktop] › tests/e2e/product.spec.ts:118:1 › clinician drafts and approves an adequate plan; client sees only the approved version (16.1s)
+  ✓  7 [desktop] › tests/e2e/product.spec.ts:190:1 › external signup verifies local email, sandbox upgrade changes access and cancellation keeps own records (3.5s)
+
+  7 passed (1.6m)
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

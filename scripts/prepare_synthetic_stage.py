@@ -9,6 +9,8 @@ from urllib.parse import urlparse
 
 from cryptography.fernet import Fernet
 
+from scripts.dev_credentials import dev_password
+
 
 def prepare(directory, public_url, app_image, db_image, storage_image):
     if "synthetic" not in directory.name or not public_url.startswith("https://"):
@@ -148,6 +150,7 @@ maxmemory-policy noeviction
     )
     cfg = {
         "ENVIRONMENT": "staging",
+        "BETTERHEALTH_DEV_PASSWORD": dev_password(),
         "SYNTHETIC_PREVIEW": "true",
         "DATABASE_URL": dburl,
         "BACKUP_DATABASE_URL": dburl.replace(

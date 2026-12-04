@@ -1,0 +1,145 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.60kB done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.6s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 CACHED
+
+#4 [internal] load metadata for ghcr.io/astral-sh/uv:0.9.9
+#4 ...
+
+#5 [internal] load metadata for docker.io/library/python:3.12.14-slim-bookworm
+#5 DONE 0.7s
+
+#4 [internal] load metadata for ghcr.io/astral-sh/uv:0.9.9
+#4 DONE 0.8s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 587B done
+#6 DONE 0.0s
+
+#7 FROM ghcr.io/astral-sh/uv:0.9.9@sha256:f6e3549ed287fee0ddde2460a2a74a2d74366f84b04aaa34c1f19fec40da8652
+#7 CACHED
+
+#8 [stage-0 1/2] FROM docker.io/library/python:3.12.14-slim-bookworm@sha256:392307d22300de8b5986851a12d9176dfc0fc073e65bf6523ebd7dcbeb23564e
+#8 CACHED
+
+#9 [internal] load build context
+#9 transferring context: 458.24kB 0.0s done
+#9 DONE 0.0s
+
+#10 [stage-0 2/2] RUN --mount=type=bind,source=.,target=/src,readonly     --mount=from=ghcr.io/astral-sh/uv:0.9.9,source=/uv,target=/usr/local/bin/uv     --mount=type=secret,id=proxy_ca     mkdir -p /app && cp -a /src/. /app/ && cd /app &&     if [ -f /run/secrets/proxy_ca ]; then export SSL_CERT_FILE=/run/secrets/proxy_ca; fi &&     UV_CACHE_DIR=/tmp/uv-cache UV_LINK_MODE=hardlink uv sync --frozen --no-dev --no-install-project &&     find /app/.venv -type d -name __pycache__ -prune -exec rm -rf '{}' + &&     find /app/.venv/lib/python3.12/site-packages/botocore/data -mindepth 1 -maxdepth 1 -type d ! -name s3 ! -name sts -exec rm -rf {} + &&     rm -rf /usr/local/lib/python3.12/ensurepip /usr/local/lib/python3.12/idlelib /usr/local/lib/python3.12/tkinter /usr/local/lib/python3.12/site-packages/pip* &&     rm -rf /tmp/uv-cache /app/frontend/src /app/frontend/tests &&     groupadd --gid 10001 app && useradd --uid 10001 --gid app --no-create-home app && chown -R 10001:10001 /app
+#10 2.923 Using CPython 3.12.14 interpreter at: /usr/local/bin/python3
+#10 2.923 Creating virtual environment at: .venv
+#10 3.414 Downloading scipy (33.7MiB)
+#10 3.427 Downloading cryptography (4.5MiB)
+#10 3.446 Downloading scikit-learn (8.7MiB)
+#10 3.485 Downloading ortools (28.5MiB)
+#10 3.488 Downloading pandas (11.8MiB)
+#10 3.490 Downloading psycopg-binary (3.7MiB)
+#10 3.500 Downloading pydantic-core (2.2MiB)
+#10 3.514 Downloading sqlalchemy (3.3MiB)
+#10 3.514 Downloading botocore (16.5MiB)
+#10 3.515 Downloading statsmodels (9.9MiB)
+#10 3.548 Downloading numpy (15.8MiB)
+#10 5.046  Downloading ortools
+#10 5.553  Downloading numpy
+#10 6.119  Downloading scipy
+#10 6.669  Downloading botocore
+#10 6.925  Downloading psycopg-binary
+#10 6.973  Downloading cryptography
+#10 7.082  Downloading pydantic-core
+#10 7.504  Downloading scikit-learn
+#10 7.535  Downloading pandas
+#10 7.604  Downloading sqlalchemy
+#10 8.055  Downloading statsmodels
+#10 8.055 Prepared 75 packages in 5.11s
+#10 8.225 Installed 75 packages in 168ms
+#10 8.225  + absl-py==2.5.1
+#10 8.225  + alembic==1.20.1
+#10 8.225  + amqp==5.4.2
+#10 8.225  + annotated-doc==0.0.7
+#10 8.225  + annotated-types==0.8.0
+#10 8.225  + anyio==4.16.0
+#10 8.225  + argon2-cffi==25.1.0
+#10 8.225  + argon2-cffi-bindings==26.2.0
+#10 8.225  + billiard==4.3.2
+#10 8.225  + boto3==1.44.16
+#10 8.225  + botocore==1.44.16
+#10 8.225  + celery==5.7.0
+#10 8.225  + certifi==2026.11.20
+#10 8.225  + cffi==2.1.1
+#10 8.225  + click==8.5.1
+#10 8.225  + click-didyoumean==0.3.1
+#10 8.225  + click-plugins==1.1.1.2
+#10 8.225  + click-repl==0.4.1
+#10 8.225  + cloudpickle==3.1.3
+#10 8.225  + cryptography==50.0.2
+#10 8.225  + dnspython==2.9.2
+#10 8.225  + email-validator==2.4.0
+#10 8.225  + et-xmlfile==2.0.0
+#10 8.225  + fastapi==0.165.0
+#10 8.225  + greenlet==3.5.6
+#10 8.225  + h11==0.16.0
+#10 8.225  + httpcore==1.0.9
+#10 8.225  + httpx==0.29.0
+#10 8.225  + idna==3.20
+#10 8.225  + immutabledict==4.3.1
+#10 8.225  + jmespath==1.1.0
+#10 8.225  + joblib==1.6.0
+#10 8.225  + kombu==5.7.0
+#10 8.225  + mako==1.4.3
+#10 8.225  + markupsafe==3.0.4
+#10 8.225  + narwhals==2.30.0
+#10 8.225  + numpy==2.2.6
+#10 8.225  + openpyxl==3.1.5
+#10 8.225  + opentelemetry-api==1.45.3
+#10 8.225  + ortools==9.15.6755
+#10 8.225  + packaging==26.3
+#10 8.225  + pandas==2.3.3
+#10 8.225  + patsy==1.0.3
+#10 8.225  + prompt-toolkit==3.0.53
+#10 8.225  + protobuf==6.33.6
+#10 8.225  + psycopg==3.3.9
+#10 8.225  + psycopg-binary==3.3.9
+#10 8.225  + pwdlib==0.4.2
+#10 8.225  + pycparser==3.12
+#10 8.225  + pydantic==2.14.4
+#10 8.225  + pydantic-core==2.50.5
+#10 8.225  + pydantic-settings==2.16.3
+#10 8.225  + pyjwt==2.15.1
+#10 8.225  + pyotp==2.12.2
+#10 8.225  + python-dateutil==2.9.0.post0
+#10 8.225  + python-dotenv==1.2.4
+#10 8.225  + python-multipart==0.0.34
+#10 8.225  + pytz==2026.6
+#10 8.225  + redis==6.4.0
+#10 8.225  + s3transfer==0.19.3
+#10 8.225  + scikit-learn==1.9.1
+#10 8.225  + scipy==1.18.1
+#10 8.225  + six==1.17.0
+#10 8.225  + sqlalchemy==2.0.58
+#10 8.225  + starlette==1.10.0
+#10 8.225  + statsmodels==0.14.6
+#10 8.225  + threadpoolctl==3.8.0
+#10 8.225  + typing-extensions==4.16.0
+#10 8.225  + typing-inspection==0.4.5
+#10 8.225  + tzdata==2026.6
+#10 8.225  + tzlocal==5.4.5
+#10 8.225  + urllib3==2.8.0
+#10 8.225  + uvicorn==0.55.0
+#10 8.225  + vine==5.1.0
+#10 8.225  + wcwidth==0.9.5
+#10 DONE 8.5s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 1.8s done
+#11 writing image sha256:f9073d204290f47dc12940cf3a6fa64e4d9e18eac2b2655cde13bbc982e7f63d done
+#11 naming to docker.io/library/betterhealth:integrated-rc2 done
+#11 DONE 1.8s

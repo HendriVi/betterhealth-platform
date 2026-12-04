@@ -141,3 +141,24 @@ Baseline: 04e31db. Existing scientific outputs and negative findings are preserv
 - [ ] Execute backend/frontend/browser/integration checks; document independent-review gaps and operations.
 
 No real-patient release, live payment, external supplier order or autonomous treatment selection is enabled by this task.
+
+# Metabolic backend rc2 integration — 2026-12-04
+
+Upstream: `backend-v0.2.0-rc2`, commit `6ee5388263d7233a8778f58ea015868c69737a7f`.
+The 411-file supplied platform tree matches the independently fetched Git tree exactly.
+Phase 5 checkpoint: `4bef89a5563fccb8171b5f55afa60e0100d433b5`.
+
+- [x] Read supplied scientific/release/readiness/integration documents; compare both trees.
+- [x] Authenticate private backup (1,358 file hashes, consistent SQLite integrity) before edits.
+- [x] Fresh baseline: PostgreSQL 106; SQLite 105 + 1 skip; frontend 4; real-API browser 5.
+- [x] Integrate additive runtime components and preserve v1 glucose conventions.
+- [x] Merge migration branches; verify both branch entry points and record preservation.
+- [x] Integrate generated synthetic credentials while retaining Phase 5 security/commercial flows.
+- [x] Connect measured responses, meal comparisons, calibration, individual research and weekly plans to the existing interfaces.
+- [x] Verify consent/clinical-export boundaries and access isolation across the unified application.
+- [x] Run combined checks, HTTP acceptance, provenance, frontend/browser and private synthetic staging.
+- [x] Deliver screenshots, numerical report, data-rights/clinical restrictions and remaining gaps.
+
+Clinical activation stays disabled. Frozen research results are historical evidence, not new validation.
+
+Completed integration boxes refer to the bounded software verification in `documentation/backend-integration-rc2-readiness.md`. They do not signify clinical activation, complete production orchestration, real-provider credential verification or reconciliation of the three pre-existing research-artifact manifest discrepancies. The ordinary Compose startup and independent review gates remain open.

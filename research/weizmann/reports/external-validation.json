@@ -1,0 +1,393 @@
+{
+ "generated_at": "2026-12-03T16:23:35.481708+00:00",
+ "target": "iauc-v1-premeal15min-positive-linear-maxgap15",
+ "research_only": true,
+ "licenses": {
+  "cgmacros": "CC-BY-NC-SA-4.0 (non-commercial research only)",
+  "duke": "PhysioNet ODC-By 1.0",
+  "but": "PhysioNet CC BY 4.0"
+ },
+ "hyperparameters": "fixed in advance; no tuning on evaluation splits",
+ "quick_mode": false,
+ "external": {
+  "cgmacros->duke": {
+   "population_mean_of_source": {
+    "n_meals": 268,
+    "n_subjects": 14,
+    "mae": 113.10883320729921,
+    "rmse": 132.58776835273252,
+    "r2": -0.3722473789188363,
+    "pearson_r": null,
+    "spearman": null,
+    "within_person_spearman": NaN,
+    "within_person_subjects": 3,
+    "mae_ci95_subject_bootstrap": [
+     97.77775928315715,
+     124.45542313972373
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     NaN,
+     NaN
+    ]
+   },
+   "ridge": {
+    "n_meals": 268,
+    "n_subjects": 14,
+    "mae": 104.0790104474185,
+    "rmse": 131.1703871075804,
+    "r2": -0.3430651763991184,
+    "pearson_r": 0.3639296000213905,
+    "spearman": 0.36639621506192643,
+    "within_person_spearman": 0.2581262638880797,
+    "within_person_subjects": 14,
+    "calibration_slope": 0.48284044077042865,
+    "mae_ci95_subject_bootstrap": [
+     91.2380199349179,
+     115.45145951984256
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     0.17109424764454856,
+     0.5652923227638661
+    ]
+   },
+   "gradient_boosting": {
+    "n_meals": 268,
+    "n_subjects": 14,
+    "mae": 101.28614351600507,
+    "rmse": 126.83359019246332,
+    "r2": -0.2557236103747069,
+    "pearson_r": 0.2922491762124254,
+    "spearman": 0.3417404349638245,
+    "within_person_spearman": 0.29385182965427264,
+    "within_person_subjects": 14,
+    "calibration_slope": 0.45626106078036166,
+    "mae_ci95_subject_bootstrap": [
+     88.8842671313139,
+     116.507400661043
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     0.18132545118782487,
+     0.41845788984503923
+    ]
+   },
+   "catboost": {
+    "n_meals": 268,
+    "n_subjects": 14,
+    "mae": 101.43217457096854,
+    "rmse": 126.88721594272789,
+    "r2": -0.2567856848023746,
+    "pearson_r": 0.2233985936815461,
+    "spearman": 0.3093426251904714,
+    "within_person_spearman": 0.29074032887848905,
+    "within_person_subjects": 14,
+    "calibration_slope": 0.40711835503126004,
+    "mae_ci95_subject_bootstrap": [
+     88.80779706652041,
+     113.11819899443297
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     0.10286831045626123,
+     0.3660591826045232
+    ]
+   }
+  },
+  "duke->cgmacros": {
+   "population_mean_of_source": {
+    "n_meals": 1229,
+    "n_subjects": 45,
+    "mae": 133.7805653740472,
+    "rmse": 195.24714171660523,
+    "r2": -0.14298004854262913,
+    "pearson_r": null,
+    "spearman": null,
+    "within_person_spearman": NaN,
+    "within_person_subjects": 33,
+    "mae_ci95_subject_bootstrap": [
+     112.2926802628844,
+     152.99490979212763
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     NaN,
+     NaN
+    ]
+   },
+   "ridge": {
+    "n_meals": 1229,
+    "n_subjects": 45,
+    "mae": 179.8262502920058,
+    "rmse": 513.121619802673,
+    "r2": -6.894232390664316,
+    "pearson_r": 0.08424418620026546,
+    "spearman": 0.23551156024745615,
+    "within_person_spearman": 0.46814555183550904,
+    "within_person_subjects": 45,
+    "calibration_slope": 0.03250099007718686,
+    "mae_ci95_subject_bootstrap": [
+     132.3691720812253,
+     226.25668906659422
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     0.06798003667898972,
+     0.18530804891004182
+    ]
+   },
+   "gradient_boosting": {
+    "n_meals": 1229,
+    "n_subjects": 45,
+    "mae": 140.3603921431444,
+    "rmse": 216.44066037536277,
+    "r2": -0.40458161845169616,
+    "pearson_r": 0.1432493187815269,
+    "spearman": 0.2568246096168385,
+    "within_person_spearman": 0.4303790351612867,
+    "within_person_subjects": 45,
+    "calibration_slope": 0.4732620309467601,
+    "mae_ci95_subject_bootstrap": [
+     115.59640348265874,
+     165.76270480588272
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     0.0872378931830509,
+     0.22717270362970435
+    ]
+   },
+   "catboost": {
+    "n_meals": 1229,
+    "n_subjects": 45,
+    "mae": 141.545681343241,
+    "rmse": 218.02565693375104,
+    "r2": -0.4252284643419959,
+    "pearson_r": 0.06051936903994803,
+    "spearman": 0.15194004645329823,
+    "within_person_spearman": 0.36476403114169526,
+    "within_person_subjects": 45,
+    "calibration_slope": 0.22443087336453896,
+    "mae_ci95_subject_bootstrap": [
+     116.49673604779531,
+     168.19457771897115
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     -0.004088981753134927,
+     0.15687054289360355
+    ]
+   }
+  },
+  "cgmacros->but": {
+   "population_mean_of_source": {
+    "n_meals": 1116,
+    "n_subjects": 58,
+    "mae": 107.93971602884366,
+    "rmse": 122.0688531848535,
+    "r2": -1.3431241108253862,
+    "pearson_r": null,
+    "spearman": null,
+    "within_person_spearman": NaN,
+    "within_person_subjects": 10,
+    "mae_ci95_subject_bootstrap": [
+     104.45218436292336,
+     111.89550860742305
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     NaN,
+     NaN
+    ]
+   },
+   "ridge": {
+    "n_meals": 1116,
+    "n_subjects": 58,
+    "mae": 66.5836728800168,
+    "rmse": 90.85200564132184,
+    "r2": -0.29793995713073373,
+    "pearson_r": 0.2170668995095398,
+    "spearman": 0.2634953314479982,
+    "within_person_spearman": 0.22393639440814872,
+    "within_person_subjects": 57,
+    "calibration_slope": 0.27619085497906654,
+    "mae_ci95_subject_bootstrap": [
+     62.16523714712715,
+     71.33882724796538
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     0.1541911926130585,
+     0.28549743205839473
+    ]
+   },
+   "gradient_boosting": {
+    "n_meals": 1116,
+    "n_subjects": 58,
+    "mae": 66.71936802353054,
+    "rmse": 86.10155693398413,
+    "r2": -0.1657557690381437,
+    "pearson_r": 0.21940443340213175,
+    "spearman": 0.23161237806904555,
+    "within_person_spearman": 0.2090904661445568,
+    "within_person_subjects": 57,
+    "calibration_slope": 0.3414467466997661,
+    "mae_ci95_subject_bootstrap": [
+     63.6445158011764,
+     70.38726749397448
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     0.15978324967243146,
+     0.28282962900090425
+    ]
+   },
+   "catboost": {
+    "n_meals": 1116,
+    "n_subjects": 58,
+    "mae": 80.20605011502049,
+    "rmse": 100.24823406238555,
+    "r2": -0.5802981291984175,
+    "pearson_r": 0.2996076940336655,
+    "spearman": 0.3026630189181611,
+    "within_person_spearman": 0.28211704584414254,
+    "within_person_subjects": 57,
+    "calibration_slope": 0.4019639440837107,
+    "mae_ci95_subject_bootstrap": [
+     74.80995744613622,
+     84.34776192685213
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     0.23307444762131357,
+     0.3756088638037253
+    ]
+   }
+  },
+  "duke->but": {
+   "population_mean_of_source": {
+    "n_meals": 1116,
+    "n_subjects": 58,
+    "mae": 67.13631211068241,
+    "rmse": 83.09772839699036,
+    "r2": -0.08583507858610107,
+    "pearson_r": NaN,
+    "spearman": NaN,
+    "within_person_spearman": NaN,
+    "within_person_subjects": 32,
+    "calibration_slope": 0.3998718304306798,
+    "mae_ci95_subject_bootstrap": [
+     63.606288416975005,
+     71.48191753126922
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     NaN,
+     NaN
+    ]
+   },
+   "ridge": {
+    "n_meals": 1116,
+    "n_subjects": 58,
+    "mae": 57.638486176638374,
+    "rmse": 81.02111618264306,
+    "r2": -0.03224314593966171,
+    "pearson_r": 0.36370317893235626,
+    "spearman": 0.4117183822696007,
+    "within_person_spearman": 0.40795647715197203,
+    "within_person_subjects": 57,
+    "calibration_slope": 0.5707248466815554,
+    "mae_ci95_subject_bootstrap": [
+     53.69820052166009,
+     62.41555811561044
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     0.3113899462431763,
+     0.43096483849283446
+    ]
+   },
+   "gradient_boosting": {
+    "n_meals": 1116,
+    "n_subjects": 58,
+    "mae": 58.33800762975237,
+    "rmse": 82.93137406012437,
+    "r2": -0.0814919377597958,
+    "pearson_r": 0.2969489771727083,
+    "spearman": 0.3940579005111179,
+    "within_person_spearman": 0.4052845471739528,
+    "within_person_subjects": 57,
+    "calibration_slope": 0.4502016473699669,
+    "mae_ci95_subject_bootstrap": [
+     54.540937009546646,
+     63.06226485863833
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     0.24807460816264834,
+     0.35531427251655273
+    ]
+   },
+   "catboost": {
+    "n_meals": 1116,
+    "n_subjects": 58,
+    "mae": 55.7753521494676,
+    "rmse": 76.85524966709906,
+    "r2": 0.07117768786239231,
+    "pearson_r": 0.353211643466106,
+    "spearman": 0.43290010318276967,
+    "within_person_spearman": 0.43354318952995585,
+    "within_person_subjects": 57,
+    "calibration_slope": 0.604106276639967,
+    "mae_ci95_subject_bootstrap": [
+     52.74397590055628,
+     60.07309019157741
+    ],
+    "pearson_ci95_subject_bootstrap": [
+     0.30537241000096127,
+     0.40587428036028694
+    ]
+   }
+  },
+  "notes": [
+   "BUT has no fiber: source-median imputation (training only).",
+   "Different sensors, logging protocols and populations; no participant overlap or linkage."
+  ]
+ },
+ "distribution_shift": {
+  "cgmacros__vs__duke": {
+   "standardized_mean_difference": {
+    "energy": 0.19517163346201777,
+    "carbohydrate": -0.037352156521044025,
+    "protein": 0.5834949170332714,
+    "fat": 0.07922600505279989,
+    "hour": -0.09889202792657578,
+    "baseline_glucose": 0.8249785785205769,
+    "y": 0.4541673300321516
+   },
+   "domain_classifier_auc": 0.7726977399414643,
+   "target_mean": [
+    185.7246931885825,
+    116.66842900368498
+   ]
+  },
+  "cgmacros__vs__but": {
+   "standardized_mean_difference": {
+    "energy": 0.2444984321963804,
+    "carbohydrate": 0.027725715917244678,
+    "protein": 0.5522096262150005,
+    "fat": 0.2033962648155059,
+    "hour": -0.07751485020173278,
+    "baseline_glucose": 0.832255439696758,
+    "y": 0.6556008217540025
+   },
+   "domain_classifier_auc": 0.7743517619301761,
+   "target_mean": [
+    185.7246931885825,
+    93.3048365183513
+   ]
+  },
+  "duke__vs__but": {
+   "standardized_mean_difference": {
+    "energy": 0.016771284851377563,
+    "carbohydrate": 0.05915858626746264,
+    "protein": -0.04258483963686502,
+    "fat": 0.08954359196992641,
+    "hour": 0.019228730925968565,
+    "baseline_glucose": 0.015927358711121872,
+    "y": 0.23830596638205165
+   },
+   "domain_classifier_auc": 0.5704943026801477,
+   "target_mean": [
+    116.66842900368498,
+    93.3048365183513
+   ]
+  }
+ }
+}

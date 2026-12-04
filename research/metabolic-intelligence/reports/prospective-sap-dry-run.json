@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-12-03T18:45:19.000275+00:00",
+  "analysis_version": "prospective-sap-v0.1",
+  "power_table_exact": {
+    "30": {
+      "critical_value": 20,
+      "0.78": 0.9515231753567178,
+      "0.7": 0.7303703863027231,
+      "0.65": 0.5077582144883536
+    },
+    "45": {
+      "critical_value": 29,
+      "0.78": 0.9881037924931854,
+      "0.7": 0.8358418181075505,
+      "0.65": 0.5982684690816991
+    }
+  },
+  "synthetic_operating_characteristics": [
+    {
+      "scenario": "null",
+      "carbohydrate_slope_mean_per_50g": 0.0,
+      "participants_per_trial": 30,
+      "test_meals_per_participant": 6,
+      "trials": 200,
+      "rejection_rate": 0.0,
+      "proportion_benefit_median": 0.3333333333333333,
+      "mean_difference_median": 2.7180618431077983
+    },
+    {
+      "scenario": "null",
+      "carbohydrate_slope_mean_per_50g": 0.0,
+      "participants_per_trial": 45,
+      "test_meals_per_participant": 6,
+      "trials": 200,
+      "rejection_rate": 0.0,
+      "proportion_benefit_median": 0.3333333333333333,
+      "mean_difference_median": 2.59977717120096
+    },
+    {
+      "scenario": "effect",
+      "carbohydrate_slope_mean_per_50g": 30.0,
+      "participants_per_trial": 30,
+      "test_meals_per_participant": 6,
+      "trials": 200,
+      "rejection_rate": 0.02,
+      "proportion_benefit_median": 0.4666666666666667,
+      "mean_difference_median": 0.1399042392829717
+    },
+    {
+      "scenario": "effect",
+      "carbohydrate_slope_mean_per_50g": 30.0,
+      "participants_per_trial": 45,
+      "test_meals_per_participant": 6,
+      "trials": 200,
+      "rejection_rate": 0.01,
+      "proportion_benefit_median": 0.4444444444444444,
+      "mean_difference_median": 0.36068101230386795
+    }
+  ],
+  "synthetic_sensitivity_n30": [
+    {
+      "scenario": "effect",
+      "carbohydrate_slope_mean_per_50g": 30.0,
+      "participants_per_trial": 30,
+      "test_meals_per_participant": 6,
+      "trials": 100,
+      "rejection_rate": 0.01,
+      "proportion_benefit_median": 0.4666666666666667,
+      "mean_difference_median": 0.6041564071146386
+    },
+    {
+      "scenario": "effect",
+      "carbohydrate_slope_mean_per_50g": 30.0,
+      "participants_per_trial": 30,
+      "test_meals_per_participant": 12,
+      "trials": 100,
+      "rejection_rate": 0.01,
+      "proportion_benefit_median": 0.43333333333333335,
+      "mean_difference_median": 0.13538615059915146
+    },
+    {
+      "scenario": "effect",
+      "carbohydrate_slope_mean_per_50g": 60.0,
+      "participants_per_trial": 30,
+      "test_meals_per_participant": 6,
+      "trials": 100,
+      "rejection_rate": 0.29,
+      "proportion_benefit_median": 0.6,
+      "mean_difference_median": -3.4078373550976124
+    },
+    {
+      "scenario": "effect",
+      "carbohydrate_slope_mean_per_50g": 60.0,
+      "participants_per_trial": 30,
+      "test_meals_per_participant": 12,
+      "trials": 100,
+      "rejection_rate": 0.41,
+      "proportion_benefit_median": 0.6333333333333333,
+      "mean_difference_median": -3.599553094087934
+    },
+    {
+      "scenario": "effect",
+      "carbohydrate_slope_mean_per_50g": 90.0,
+      "participants_per_trial": 30,
+      "test_meals_per_participant": 6,
+      "trials": 100,
+      "rejection_rate": 0.8,
+      "proportion_benefit_median": 0.7333333333333333,
+      "mean_difference_median": -9.087430869036908
+    },
+    {
+      "scenario": "effect",
+      "carbohydrate_slope_mean_per_50g": 90.0,
+      "participants_per_trial": 30,
+      "test_meals_per_participant": 12,
+      "trials": 100,
+      "rejection_rate": 0.99,
+      "proportion_benefit_median": 0.8,
+      "mean_difference_median": -8.977259916548807
+    }
+  ],
+  "synthetic_note": "Synthetic participants only; level ~ N(70, 30), slope per 50 g ~ N(mean, 25), residual SD 55, 12-25 history meals, 6 test meals.",
+  "retrospective_replay_but": {
+    "design": "history = scorable meals in days 0-6; test = scorable meals from day 7 on",
+    "paired_test_meals_per_participant": {
+      "median": 6.0,
+      "iqr": [
+        5.0,
+        8.0
+      ]
+    },
+    "version": "prospective-sap-v0.1",
+    "learner": "individual-bayes-v1",
+    "reference": "individual-mean-v1",
+    "n_participants": 56,
+    "n_evaluable": 54,
+    "n_benefit": 42,
+    "proportion_benefit": 0.7777777777777778,
+    "proportion_benefit_wilson95": [
+      0.6506132823082645,
+      0.8680458348756038
+    ],
+    "sign_test_one_sided_p": 2.604723600396763e-05,
+    "critical_value": 34,
+    "mean_difference": -10.101678623267427,
+    "mean_difference_ci95_bootstrap": [
+      -14.583403143729992,
+      -5.526764901447253
+    ],
+    "coverage90_mean": 0.8825202774712579,
+    "abstention_rate_mean": 0.08256985486502293,
+    "decision_rule_1": {
+      "primary_met": true,
+      "coverage_in_range": true,
+      "note": "Also requires no safety signal, independent replication and regulatory assessment before any use beyond research (protocol section 6)."
+    }
+  },
+  "seconds": 147.9
+}

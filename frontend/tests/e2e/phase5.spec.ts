@@ -1,12 +1,13 @@
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
+import { devPassword } from "./credentials";
 async function signIn(page: Page, clinical = true) {
   const response = await page.request.post("/api/v1/auth/login", {
     data: {
       email: clinical
         ? "synthetic-clinician@example.com"
         : "synthetic-patient-01@example.com",
-      password: "SyntheticLocalOnly123!",
+      password: devPassword,
     },
   });
   expect(response.ok()).toBeTruthy();
@@ -39,6 +40,7 @@ async function accessible(page: Page) {
     ).violations,
   ).toEqual([]);
 }
+const prefix = process.env.BH_SCREENSHOT_PREFIX || "phase5";
 const now = () => new Date().toISOString().slice(0, 16);
 
 test("clinical appointment and weekly outcome reach the client workspace", async ({
@@ -98,7 +100,7 @@ test("clinical appointment and weekly outcome reach the client workspace", async
   ).toContainText("6");
   await accessible(page);
   await page.screenshot({
-    path: "../documentation/screenshots/phase5-clinician-care.png",
+    path: `../documentation/screenshots/${prefix}-clinician-care.png`,
     fullPage: true,
   });
   await page.setViewportSize({ width: 390, height: 844 });
@@ -121,7 +123,7 @@ test("clinical appointment and weekly outcome reach the client workspace", async
   await client.setViewportSize({ width: 390, height: 844 });
   await accessible(client);
   await client.screenshot({
-    path: "../documentation/screenshots/phase5-client-progress.png",
+    path: `../documentation/screenshots/${prefix}-client-progress.png`,
     fullPage: true,
   });
   await context.close();

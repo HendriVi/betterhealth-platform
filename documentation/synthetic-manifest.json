@@ -184,6 +184,5 @@
       "email": "synthetic-patient-20@example.com"
     }
   ],
-  "clinician_email": "synthetic-clinician@example.com",
-  "development_password": "SyntheticLocalOnly123!"
+  "clinician_email": "synthetic-clinician@example.com"
 }

@@ -1,0 +1,117 @@
+{
+ "generated_at": "2026-12-03T16:23:35.481708+00:00",
+ "target": "iauc-v1-premeal15min-positive-linear-maxgap15",
+ "research_only": true,
+ "licenses": {
+  "cgmacros": "CC-BY-NC-SA-4.0 (non-commercial research only)",
+  "duke": "PhysioNet ODC-By 1.0",
+  "but": "PhysioNet CC BY 4.0"
+ },
+ "hyperparameters": "fixed in advance; no tuning on evaluation splits",
+ "quick_mode": false,
+ "conventions": {
+  "dataset": "cgmacros",
+  "v1": "iauc-v1-premeal15min-positive-linear-maxgap15",
+  "zeevi": "iauc-zeevi2015op-premeal30min-positive-linear-maxgap20",
+  "status_counts_v1": {
+   "ok": 1229,
+   "contaminated_window": 250,
+   "contaminated_previous_meal": 185,
+   "insufficient_data": 31,
+   "insufficient_coverage": 11
+  },
+  "status_counts_zeevi": {
+   "ok": 1264,
+   "contaminated_window": 250,
+   "contaminated_previous_meal": 155,
+   "insufficient_data": 29,
+   "insufficient_coverage": 8
+  },
+  "n_scored_both": 1229,
+  "spearman_v1_vs_zeevi": 0.9879957495289169,
+  "median_ratio_zeevi_over_v1": 0.9902496582459996,
+  "note": "Zeevi operational convention reconstructed from the 2015 methods (30-min median baseline, 90-min prior-meal exclusion); not the original code."
+ },
+ "sensor_agreement": {
+  "convention_used": "iauc-zeevi2015op-premeal30min-positive-linear-maxgap20",
+  "fraction_scorable_under_v1": {
+   "dexcom": 0.720398593200469,
+   "libre": 0.05216881594372802
+  },
+  "n_meals_both_sensors_scored": 1263,
+  "n_subjects": 45,
+  "spearman_across_meals": 0.8286360385808283,
+  "within_person_kendall_tau_median": 0.7,
+  "within_person_kendall_tau_iqr": [
+   0.5751768821395733,
+   0.8185437643472859
+  ],
+  "n_subjects_tau": 45,
+  "reference": "Howard et al. 2020: Dexcom vs Libre meal ranking Kendall tau 0.43 (abstract-level)",
+  "note": "Libre reduced to native 15-min samples; Dexcom to 5-min. Same meals, same people."
+ },
+ "perturbation_sensitivity": {
+  "n_meals": 91,
+  "meal_time_shift_minutes": {
+   "-15": {
+    "median_abs_relative_change": 0.31324204956128143,
+    "n": 88
+   },
+   "-10": {
+    "median_abs_relative_change": 0.20210433170925074,
+    "n": 88
+   },
+   "-5": {
+    "median_abs_relative_change": 0.09890878479931402,
+    "n": 88
+   },
+   "5": {
+    "median_abs_relative_change": 0.07707583050048805,
+    "n": 89
+   },
+   "10": {
+    "median_abs_relative_change": 0.20357350959407655,
+    "n": 89
+   },
+   "15": {
+    "median_abs_relative_change": 0.27950007323146,
+    "n": 89
+   }
+  },
+  "sensor_noise_sd_mmol_l": {
+   "0.2": {
+    "median_relative_sd": 0.11908647776798455,
+    "n": 89
+   },
+   "0.4": {
+    "median_relative_sd": 0.21586497535075402,
+    "n": 89
+   }
+  },
+  "halved_sampling": {
+   "median_abs_relative_change": 0.026963491601846586,
+   "n_scored": 18,
+   "n_no_longer_scorable": 72
+  },
+  "random_20pct_missing": {
+   "median_abs_relative_change": 0.010159631898950805,
+   "n_scored": 48,
+   "n_no_longer_scorable": 42
+  },
+  "alternative_conventions": {
+   "iauc-zeevi2015op-premeal30min-positive-linear-maxgap20": {
+    "median_relative_change": -0.03654434462424331,
+    "n": 89
+   }
+  }
+ },
+ "repeated_meals": {
+  "definition": "Same participant, identical logged energy/macronutrients (rounded 0.1); not verified identical foods",
+  "n_groups": 183,
+  "n_meals": 374,
+  "icc1": 0.7586696519180265,
+  "within_sd": 110.90738522783334,
+  "median_cv_percent": 31.593614366733117,
+  "reference": "Zeevi 2015 standardized-meal replicate correlations R=0.71-0.77"
+ }
+}

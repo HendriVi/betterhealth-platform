@@ -1,0 +1,58 @@
+{
+  "scope": "Synthetic software integration; no clinical validation",
+  "clinical_activation": false,
+  "postgres": {
+    "passed": 156,
+    "warnings": 35,
+    "seconds": 243.34
+  },
+  "sqlite": {
+    "passed": 155,
+    "skipped": 1,
+    "warnings": 30,
+    "seconds": 189.47
+  },
+  "frontend_unit": 6,
+  "browser": {
+    "startTime": "2026-12-04T13:36:11.367Z",
+    "duration": 94051.31,
+    "expected": 7,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "http_acceptance": {
+    "checks": 56,
+    "failures": 0
+  },
+  "openapi": {
+    "phase5_paths": 157,
+    "upstream_paths": 166,
+    "integrated_paths": 187,
+    "integrated_operations": 221,
+    "removed_phase5_operations": [],
+    "removed_upstream_operations": []
+  },
+  "scientific_preservation": {
+    "historical_artifacts": 77,
+    "unchanged": 77,
+    "mismatches": []
+  },
+  "provenance_status": "failed",
+  "unresolved_artifact_hashes": [
+    "duke-catboost.joblib",
+    "duke-hierarchical.nc",
+    "nhanes-hierarchical.nc"
+  ],
+  "exact_compose_startup_verified": false,
+  "real_provider_credentials_verified": false,
+  "production_image": {
+    "id": "sha256:f9073d204290f47dc12940cf3a6fa64e4d9e18eac2b2655cde13bbc982e7f63d",
+    "bytes": 569873797,
+    "user": "10001:10001"
+  },
+  "private_backup": {
+    "preintegration": "authenticated 1358-file snapshot outside repository",
+    "postintegration": "authenticated PostgreSQL/object backup, 81 tables and 2 objects, restoration passed"
+  }
+}

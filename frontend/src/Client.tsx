@@ -13,7 +13,21 @@ import {
 } from "./components";
 import type { Data, Meal, Patient, Plan } from "./types";
 import Billing from "./Billing";
+import Precision from "./precision/Precision";
+import WeeklyPlan, { type WeeklyContent } from "./precision/WeeklyPlan";
 export function PlanDetails({ plan }: { plan: Plan }) {
+  if (plan.content.version === "planner-v1" && Array.isArray(plan.content.days))
+    return (
+      <div className="plan-detail">
+        <div className="section-heading">
+          <h3>{plan.strategy.replaceAll("_", " ")} nutrition</h3>
+          <Tag>
+            {plan.status} · v{plan.version}
+          </Tag>
+        </div>
+        <WeeklyPlan content={plan.content as unknown as WeeklyContent} />
+      </div>
+    );
   const content = plan.content as {
     items?: { id: string; name: string; grams: number }[];
     nutrients?: Record<string, number>;
@@ -304,6 +318,7 @@ export default function Client({
             ))}
           </div>
         )}
+        <Precision pid={pid} data={data} saved={saved} />
       </>
     );
   if (page === "health")

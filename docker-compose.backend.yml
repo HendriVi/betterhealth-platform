@@ -1,0 +1,47 @@
+# Backend-only development stack: PostgreSQL + migrations + API (no frontend, Redis, object
+# storage, worker or ML extras). Ports bind to 127.0.0.1 only. Credentials are development-only
+# placeholders; production configuration rejects them (see app/core/config.py).
+# Uses its own named volume, so it never touches the full stack's postgres-data volume.
+name: betterhealth-backend
+x-app: &app
+  image: betterhealth-backend-api:dev
+  build:
+    context: .
+    dockerfile: Dockerfile.backend
+  environment:
+    ENVIRONMENT: development
+    DATABASE_URL: postgresql+psycopg://betterhealth:${POSTGRES_PASSWORD:-development-only}@db:5432/betterhealth
+    SECRET_KEY: ${SECRET_KEY:-development-only-change-this-secret-key-123456}
+    TRUSTED_HOSTS: '["localhost", "127.0.0.1", "api"]'
+  security_opt: [no-new-privileges:true]
+  cap_drop: [ALL]
+  read_only: true
+  tmpfs: [/tmp]
+services:
+  db:
+    image: postgres:17.6-alpine
+    environment:
+      POSTGRES_USER: betterhealth
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-development-only}
+      POSTGRES_DB: betterhealth
+    volumes: [backend-postgres-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U betterhealth -d betterhealth]
+      interval: 5s
+      retries: 20
+  migrate:
+    <<: *app
+    command: [alembic, upgrade, head]
+    depends_on:
+      db: {condition: service_healthy}
+  api:
+    <<: *app
+    ports: ['127.0.0.1:3000:3000']
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://localhost:3000/health/ready')"]
+      interval: 10s
+      retries: 20
+volumes:
+  backend-postgres-data:

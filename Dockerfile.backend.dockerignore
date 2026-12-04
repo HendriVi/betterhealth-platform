@@ -1,0 +1,10 @@
+# BuildKit uses this file for Dockerfile.backend only.
+*
+!pyproject.toml
+!uv.lock
+!alembic.ini
+!backend/app
+!backend/migrations
+!ml
+**/__pycache__
+ml/**/*.ipynb

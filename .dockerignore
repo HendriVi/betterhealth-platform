@@ -29,3 +29,9 @@ frontend/vitest.config.ts
 *.partial
 .secrets
 .runtime-tools
+.local
+release
+research/weizmann
+research/metabolic-intelligence
+
+research/phase5-integration

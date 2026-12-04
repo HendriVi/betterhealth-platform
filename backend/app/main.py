@@ -21,6 +21,8 @@ from app.operations.routes import router as operations_router
 from app.operations.telemetry import OperationalTelemetry
 from app.operations.telemetry import router as telemetry_router
 from app.pilot.routes import router as pilot_router
+from app.precision.routes import router as precision_router
+from app.precision.study_routes import router as study_router
 from app.product.browser_auth import router as browser_router
 from app.product.commerce import router as commerce_router
 from app.product.routes import router as product_router
@@ -35,7 +37,7 @@ app = FastAPI(
         422: {"model": ErrorOutput},
     },
     title="BetterHealth Precision Metabolic Psychiatry API",
-    version="0.1.0",
+    version="0.5.0rc1",
     description="Descriptive research backend. Synthetic development data. Clinical prediction and deployment require explicit activation gates.",
     openapi_url="/api/v1/openapi.json",
     docs_url="/docs",
@@ -54,6 +56,8 @@ app.include_router(commerce_router, prefix="/api/v1")
 app.include_router(operations_router, prefix="/api/v1")
 app.include_router(payments_router, prefix="/api/v1")
 app.include_router(pilot_router, prefix="/api/v1")
+app.include_router(precision_router, prefix="/api/v1")
+app.include_router(study_router, prefix="/api/v1")
 app.include_router(telemetry_router)
 
 

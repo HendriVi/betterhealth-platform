@@ -1,3 +1,5 @@
+> Current integration: earlier fixed demo passwords are retired. Use `scripts/dev_credentials.py` and explicitly build synthetic preview assets with `scripts/build_frontend.py --synthetic-preview`. Keep `.local/` private.
+
 # Run the Phase 4 demonstration
 
 The existing repository now contains one React/TypeScript client/clinician application connected to the existing FastAPI backend. No separate repository, external hosting service or commercial model was created.
@@ -25,7 +27,7 @@ cd ..
 uv run uvicorn app.main:app --host 0.0.0.0 --port 3000 --no-access-log --no-proxy-headers
 ```
 
-Use the login screen's client, follow-up and clinician demonstration buttons, or `synthetic-patient-01@example.com`, `synthetic-patient-02@example.com`, `synthetic-clinician@example.com`, password `SyntheticLocalOnly123!`. Credentials are local-development-only. IDs are regenerated on fresh seeding; see phase4-demo-accounts.json. A clinical package covers the first case; an approved conventional plan and fictional documented rTMS history illustrate the follow-up case. No generated stimulation parameters or clinical efficacy are implied.
+Use the login screen's client, follow-up and clinician demonstration buttons, or `synthetic-patient-01@example.com`, `synthetic-patient-02@example.com`, `synthetic-clinician@example.com`, password `GENERATED_LOCAL_DEMO_PASSWORD`. Credentials are local-development-only. IDs are regenerated on fresh seeding; see phase4-demo-accounts.json. A clinical package covers the first case; an approved conventional plan and fictional documented rTMS history illustrate the follow-up case. No generated stimulation parameters or clinical efficacy are implied.
 
 Development HMR: run API on 127.0.0.1:3001, then `npm run dev` in frontend on port 3000. The Vite proxy preserves the same-origin API contract. Browser access/refresh tokens are HttpOnly cookies; GET `/auth/browser/config` establishes the CSRF nonce used by mutations. Secure cookies and product-release gates apply to staging/production. Do not expose a development server to real patient use.
 

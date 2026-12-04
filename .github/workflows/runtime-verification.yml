@@ -12,8 +12,14 @@ jobs:
       - uses: astral-sh/setup-uv@v6
         with: {version: '0.9.9'}
       - run: uv sync --frozen
-      - run: npm ci && npm run build
+      - run: npm ci
         working-directory: frontend
+      - name: Generate isolated demonstration credentials
+        run: |
+          PASSWORD=$(openssl rand -base64 32)
+          echo "::add-mask::$PASSWORD"
+          echo "BETTERHEALTH_DEV_PASSWORD=$PASSWORD" >> "$GITHUB_ENV"
+      - run: uv run python scripts/build_frontend.py --synthetic-preview
       - run: docker build -t betterhealth:runtime-ci .
       - name: Prepare independent synthetic secrets
         run: uv run python scripts/prepare_synthetic_stage.py --directory /tmp/betterhealth-synthetic-ci --public-url https://localhost:3443 --app-image betterhealth:runtime-ci

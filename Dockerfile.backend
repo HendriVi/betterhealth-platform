@@ -1,0 +1,20 @@
+# syntax=docker/dockerfile:1
+# Backend-only image: API + migrations. No Node/frontend build, no GPU, no ml/research/neuro
+# extras (CatBoost, XGBoost, PyMC, MNE). Only the files the API needs are copied.
+FROM python:3.12.12-slim-bookworm
+WORKDIR /app
+COPY pyproject.toml uv.lock alembic.ini ./
+RUN --mount=from=ghcr.io/astral-sh/uv:0.9.9,source=/uv,target=/usr/local/bin/uv \
+    --mount=type=secret,id=proxy_ca \
+    if [ -f /run/secrets/proxy_ca ]; then export SSL_CERT_FILE=/run/secrets/proxy_ca; fi && \
+    UV_CACHE_DIR=/tmp/uv-cache UV_LINK_MODE=copy uv sync --frozen --no-dev --no-install-project && \
+    rm -rf /tmp/uv-cache
+COPY backend/app backend/app
+COPY backend/migrations backend/migrations
+COPY ml ml
+RUN groupadd --gid 10001 app && useradd --uid 10001 --gid app --no-create-home app && \
+    find /app -name "__pycache__" -prune -exec rm -rf {} + && chown -R 10001:10001 /app
+ENV PYTHONPATH=/app/backend:/app PATH=/app/.venv/bin:$PATH PYTHONDONTWRITEBYTECODE=1
+USER 10001:10001
+EXPOSE 3000
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "3000", "--no-access-log", "--no-proxy-headers"]

@@ -1,4 +1,5 @@
 import Timeline from "./Timeline";
+import Precision from "./precision/Precision";
 import Evidence from "./Evidence";
 import { useState } from "react";
 import { api, date, download, number, stamp } from "./api";
@@ -375,6 +376,7 @@ export default function Clinical({
               </table>
             </div>
           </Panel>
+          <Precision pid={pid} data={data} clinical saved={saved} />
           <Panel title="Conventional comparator">
             <p>
               Use clinically configured energy and nutrient requirements,
@@ -623,7 +625,7 @@ export default function Clinical({
             {ws?.plans.items.map((p) => (
               <article className="plan-version" key={p.id}>
                 <PlanDetails plan={p} />
-                {p.status !== "approved" && (
+                {p.status === "draft" && (
                   <Form
                     label="Approve exact plan version"
                     onSave={async (f) => {

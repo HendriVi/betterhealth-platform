@@ -4,6 +4,7 @@ from app.core.config import get_settings
 from app.database.session import Base, make_engine
 from app.models import entities  # noqa: F401
 from app.operations import models as operations_models  # noqa: F401
+from app.precision import models as precision_models  # noqa: F401
 from app.product import models as product_models  # noqa: F401
 from app.research import models  # noqa: F401
 

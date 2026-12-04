@@ -1,0 +1,154 @@
+{
+ "generated_at": "2026-12-03T16:23:35.481708+00:00",
+ "target": "iauc-v1-premeal15min-positive-linear-maxgap15",
+ "research_only": true,
+ "licenses": {
+  "cgmacros": "CC-BY-NC-SA-4.0 (non-commercial research only)",
+  "duke": "PhysioNet ODC-By 1.0",
+  "but": "PhysioNet CC BY 4.0"
+ },
+ "hyperparameters": "fixed in advance; no tuning on evaluation splits",
+ "quick_mode": false,
+ "basis": "leave-one-group-out MAE change from the full CatBoost model (positive = removing the group hurts)",
+ "unseen_individuals": {
+  "time_of_day": {
+   "n_meals": 1229,
+   "n_subjects": 45,
+   "mae_difference": 0.5621564545601042,
+   "ci95": [
+    -2.56531786577367,
+    3.19564700421063
+   ]
+  },
+  "glucose_state": {
+   "n_meals": 1229,
+   "n_subjects": 45,
+   "mae_difference": 5.200795522280953,
+   "ci95": [
+    -0.2262277813000394,
+    9.582060949933846
+   ]
+  },
+  "previous_meals": {
+   "n_meals": 1229,
+   "n_subjects": 45,
+   "mae_difference": 2.6515026455325788,
+   "ci95": [
+    0.9005913075439039,
+    4.51430769659815
+   ]
+  },
+  "activity_heart_rate": {
+   "n_meals": 1229,
+   "n_subjects": 45,
+   "mae_difference": 0.8131521267259332,
+   "ci95": [
+    -1.880687875397776,
+    2.8326174276827527
+   ]
+  },
+  "demographics_anthropometrics": {
+   "n_meals": 1229,
+   "n_subjects": 45,
+   "mae_difference": 0.40571432837003457,
+   "ci95": [
+    -2.526260389818192,
+    3.218694569103141
+   ]
+  },
+  "bloodwork": {
+   "n_meals": 1229,
+   "n_subjects": 45,
+   "mae_difference": 7.689020063895829,
+   "ci95": [
+    2.0156942134045694,
+    14.039337573077079
+   ]
+  },
+  "microbiome": {
+   "n_meals": 1229,
+   "n_subjects": 45,
+   "mae_difference": -3.2134463584904345,
+   "ci95": [
+    -9.997082536809398,
+    2.1502286674462425
+   ]
+  }
+ },
+ "prospective_with_history": {
+  "time_of_day": {
+   "n_meals": 370,
+   "n_subjects": 45,
+   "mae_difference": -0.5920689776864259,
+   "ci95": [
+    -4.2629531820606985,
+    3.1136255242250734
+   ]
+  },
+  "glucose_state": {
+   "n_meals": 370,
+   "n_subjects": 45,
+   "mae_difference": 3.4410749542629047,
+   "ci95": [
+    -0.31052112191578196,
+    7.202377814298973
+   ]
+  },
+  "previous_meals": {
+   "n_meals": 370,
+   "n_subjects": 45,
+   "mae_difference": 1.6454128624497864,
+   "ci95": [
+    -0.5784261010784029,
+    3.96281158283696
+   ]
+  },
+  "activity_heart_rate": {
+   "n_meals": 370,
+   "n_subjects": 45,
+   "mae_difference": -2.1088847256390864,
+   "ci95": [
+    -5.1557427686810104,
+    0.5764222662255485
+   ]
+  },
+  "demographics_anthropometrics": {
+   "n_meals": 370,
+   "n_subjects": 45,
+   "mae_difference": -0.5407190417872583,
+   "ci95": [
+    -2.563070894668837,
+    1.7631537250123759
+   ]
+  },
+  "bloodwork": {
+   "n_meals": 370,
+   "n_subjects": 45,
+   "mae_difference": 1.0101910491042636,
+   "ci95": [
+    -1.7721452397277213,
+    4.007004252030326
+   ]
+  },
+  "microbiome": {
+   "n_meals": 370,
+   "n_subjects": 45,
+   "mae_difference": -1.0731210673692941,
+   "ci95": [
+    -3.4917678183519003,
+    1.2377014270613174
+   ]
+  },
+  "personal_response_history": {
+   "n_meals": 370,
+   "n_subjects": 45,
+   "mae_difference": 1.094379043934439,
+   "ci95": [
+    -1.5241990269822085,
+    3.860704005759322
+   ]
+  }
+ },
+ "minimum_dataset_rule": "A group is retained only if its removal raises MAE with a CI excluding 0 in the relevant design.",
+ "microbiome_note": "CGMacros microbiome is binary presence (1,979 taxa, summarized as richness) plus vendor functional scores; sampling time relative to meals unknown."
+}

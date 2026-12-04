@@ -1403,3 +1403,35 @@ dialog header {
   gap: 12px;
   flex-wrap: wrap;
 }
+
+/* Integrated measured-data workflows reuse the approved design tokens. */
+.precision-workspace {
+  margin-top: 2rem;
+}
+.precision-workspace details {
+  margin: 1rem 0;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+}
+.precision-workspace summary {
+  cursor: pointer;
+  font-weight: 500;
+}
+.precision-workspace fieldset {
+  min-width: 0;
+  border: 1px solid var(--line);
+  padding: 1rem;
+}
+.ingredient-editor {
+  margin-block: 1rem;
+}
+.research-result {
+  max-height: 28rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 0.85rem;
+}
+.weekly-plan details {
+  margin-block: 1rem;
+}

@@ -1,0 +1,934 @@
+{
+  "generated_at": "2026-12-03T18:41:32.359694+00:00",
+  "target": "iauc-v1-premeal15min-positive-linear-maxgap15",
+  "datasets": {
+    "duke": {
+      "license": "ODC-By-1.0",
+      "commercially_usable_evidence": true,
+      "yield": {
+        "n_subjects": 15,
+        "recorded_days": {
+          "median": 7.9373611111111115,
+          "iqr": [
+            7.803657407407407,
+            8.913368055555555
+          ]
+        },
+        "logged_meals_per_day": {
+          "median": 5.040500316327695,
+          "iqr": [
+            4.538534411710267,
+            6.359367891175662
+          ]
+        },
+        "scorable_meals_per_day": {
+          "median": 2.497867850070108,
+          "iqr": [
+            1.5087983706804944,
+            2.7526424582141953
+          ]
+        },
+        "scorable_fraction_without_spacing_instruction": {
+          "median": 0.5111111111111111,
+          "iqr": [
+            0.25809716599190285,
+            0.6104336043360434
+          ]
+        },
+        "scorable_in_first_7_days_observed": {
+          "median": 18.0,
+          "iqr": [
+            11.0,
+            19.5
+          ]
+        },
+        "projected_scorable_in_14_days": {
+          "median": 34.97014990098151,
+          "iqr": [
+            21.12317718952692,
+            38.53699441499874
+          ],
+          "fraction_reaching_10": 0.9333333333333333,
+          "fraction_reaching_20": 0.7333333333333333,
+          "note": "Extrapolation: per-day rate x 14 days; recordings last about 7-10 days."
+        }
+      },
+      "calibration_length": {
+        "test_definition": "scorable meals from day 7 on; >= 3 per person",
+        "windows": {
+          "3": {
+            "n_subjects": 4,
+            "n_test_meals": 25,
+            "history_meals_per_person": {
+              "median": 8.5,
+              "fraction_ge_5": 1.0,
+              "fraction_ge_10": 0.25
+            },
+            "methods": {
+              "individual-mean-v1": {
+                "answered_fraction": 1.0,
+                "mae": 97.77776050038494,
+                "coverage90": 0.76
+              },
+              "repeated-meal-v1": {
+                "answered_fraction": 0.12
+              },
+              "similar-meal-v1": {
+                "answered_fraction": 0.4,
+                "mae": 43.68707102207189,
+                "coverage90": 0.8,
+                "vs_individual_mean": {
+                  "mae_difference": -13.601639322118876,
+                  "ci95_subject_bootstrap": [
+                    -44.17388807647131,
+                    -0.16570585535302793
+                  ]
+                }
+              },
+              "individual-bayes-v1": {
+                "answered_fraction": 0.92,
+                "mae": 77.83513082201456,
+                "coverage90": 0.8695652173913043,
+                "vs_individual_mean": {
+                  "mae_difference": -24.62335782369089,
+                  "ci95_subject_bootstrap": [
+                    -56.49927667766759,
+                    -3.281774726429146
+                  ]
+                }
+              },
+              "sequential-kalman-v1": {
+                "answered_fraction": 0.92,
+                "mae": 72.15806383140695,
+                "coverage90": 0.9130434782608695,
+                "vs_individual_mean": {
+                  "mae_difference": -30.300424814298495,
+                  "ci95_subject_bootstrap": [
+                    -71.6828615825645,
+                    -3.0696598947149853
+                  ]
+                }
+              },
+              "individual-auto-v1": {
+                "answered_fraction": 0.92,
+                "mae": 81.47550087169212,
+                "coverage90": 0.782608695652174,
+                "vs_individual_mean": {
+                  "mae_difference": -20.982987774013345,
+                  "ci95_subject_bootstrap": [
+                    -62.94896332204003,
+                    0.0
+                  ]
+                }
+              },
+              "population-dataset-mean": {
+                "answered_fraction": 1.0,
+                "mae": 97.82637157133233,
+                "vs_individual_mean": {
+                  "mae_difference": 0.04861107094739992,
+                  "ci95_subject_bootstrap": [
+                    -12.940974761775458,
+                    10.602978511185416
+                  ]
+                }
+              }
+            }
+          },
+          "5": {
+            "n_subjects": 4,
+            "n_test_meals": 25,
+            "history_meals_per_person": {
+              "median": 14.0,
+              "fraction_ge_5": 1.0,
+              "fraction_ge_10": 1.0
+            },
+            "methods": {
+              "individual-mean-v1": {
+                "answered_fraction": 1.0,
+                "mae": 95.98119174450883,
+                "coverage90": 0.88
+              },
+              "repeated-meal-v1": {
+                "answered_fraction": 0.12
+              },
+              "similar-meal-v1": {
+                "answered_fraction": 0.56,
+                "mae": 75.08998716305639,
+                "coverage90": 0.9285714285714286,
+                "vs_individual_mean": {
+                  "mae_difference": -4.903065162963421,
+                  "ci95_subject_bootstrap": [
+                    -11.534056031816085,
+                    6.1766983079235
+                  ]
+                }
+              },
+              "individual-bayes-v1": {
+                "answered_fraction": 0.92,
+                "mae": 66.26776145882363,
+                "coverage90": 0.9565217391304348,
+                "vs_individual_mean": {
+                  "mae_difference": -33.994199212605274,
+                  "ci95_subject_bootstrap": [
+                    -67.66542982079801,
+                    -11.835186005932714
+                  ]
+                }
+              },
+              "sequential-kalman-v1": {
+                "answered_fraction": 0.92,
+                "mae": 68.59984987161492,
+                "coverage90": 1.0,
+                "vs_individual_mean": {
+                  "mae_difference": -31.662110799813973,
+                  "ci95_subject_bootstrap": [
+                    -65.06948520529309,
+                    -9.722444447739472
+                  ]
+                }
+              },
+              "individual-auto-v1": {
+                "answered_fraction": 0.92,
+                "mae": 71.00680283130905,
+                "coverage90": 1.0,
+                "vs_individual_mean": {
+                  "mae_difference": -29.25515784011985,
+                  "ci95_subject_bootstrap": [
+                    -60.56678114278629,
+                    -10.026853905300493
+                  ]
+                }
+              },
+              "population-dataset-mean": {
+                "answered_fraction": 1.0,
+                "mae": 97.82637157133233,
+                "vs_individual_mean": {
+                  "mae_difference": 1.8451798268235038,
+                  "ci95_subject_bootstrap": [
+                    -11.138330882968987,
+                    11.28710320537529
+                  ]
+                }
+              }
+            }
+          },
+          "7": {
+            "n_subjects": 4,
+            "n_test_meals": 25,
+            "history_meals_per_person": {
+              "median": 19.0,
+              "fraction_ge_5": 1.0,
+              "fraction_ge_10": 1.0
+            },
+            "methods": {
+              "individual-mean-v1": {
+                "answered_fraction": 1.0,
+                "mae": 96.11773912608047,
+                "coverage90": 0.92
+              },
+              "repeated-meal-v1": {
+                "answered_fraction": 0.12
+              },
+              "similar-meal-v1": {
+                "answered_fraction": 0.64,
+                "mae": 76.34371707876073,
+                "coverage90": 0.9375,
+                "vs_individual_mean": {
+                  "mae_difference": -18.556747709515925,
+                  "ci95_subject_bootstrap": [
+                    -48.46553535900379,
+                    4.415583072815481
+                  ]
+                }
+              },
+              "individual-bayes-v1": {
+                "answered_fraction": 0.96,
+                "mae": 69.66001744080923,
+                "coverage90": 0.875,
+                "vs_individual_mean": {
+                  "mae_difference": -27.208940605226108,
+                  "ci95_subject_bootstrap": [
+                    -74.56084041044575,
+                    3.300110677855567
+                  ]
+                }
+              },
+              "sequential-kalman-v1": {
+                "answered_fraction": 0.96,
+                "mae": 80.09764118433671,
+                "coverage90": 0.9166666666666666,
+                "vs_individual_mean": {
+                  "mae_difference": -16.77131686169863,
+                  "ci95_subject_bootstrap": [
+                    -53.324313507042085,
+                    10.413735485575373
+                  ]
+                }
+              },
+              "individual-auto-v1": {
+                "answered_fraction": 0.96,
+                "mae": 83.95716734204193,
+                "coverage90": 0.9166666666666666,
+                "vs_individual_mean": {
+                  "mae_difference": -12.911790703993406,
+                  "ci95_subject_bootstrap": [
+                    -38.751925593932945,
+                    -0.24267543812752793
+                  ]
+                }
+              },
+              "population-dataset-mean": {
+                "answered_fraction": 1.0,
+                "mae": 97.82637157133233,
+                "vs_individual_mean": {
+                  "mae_difference": 1.708632445251868,
+                  "ci95_subject_bootstrap": [
+                    -11.582546281543031,
+                    10.724793782630638
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "but": {
+      "license": "CC-BY-4.0",
+      "commercially_usable_evidence": true,
+      "yield": {
+        "n_subjects": 58,
+        "recorded_days": {
+          "median": 10.357719907407407,
+          "iqr": [
+            9.983631365740742,
+            10.479392361111111
+          ]
+        },
+        "logged_meals_per_day": {
+          "median": 6.516722737919645,
+          "iqr": [
+            5.62817784071477,
+            7.714887440137665
+          ]
+        },
+        "scorable_meals_per_day": {
+          "median": 1.8080858040673955,
+          "iqr": [
+            1.3975860657398436,
+            2.0803860548047304
+          ]
+        },
+        "scorable_fraction_without_spacing_instruction": {
+          "median": 0.29526825633383014,
+          "iqr": [
+            0.18601190476190477,
+            0.359816384180791
+          ]
+        },
+        "scorable_in_first_7_days_observed": {
+          "median": 12.0,
+          "iqr": [
+            8.25,
+            14.75
+          ]
+        },
+        "projected_scorable_in_14_days": {
+          "median": 25.313201256943536,
+          "iqr": [
+            19.566204920357812,
+            29.125404767266225
+          ],
+          "fraction_reaching_10": 0.9137931034482759,
+          "fraction_reaching_20": 0.7241379310344828,
+          "note": "Extrapolation: per-day rate x 14 days; recordings last about 7-10 days."
+        }
+      },
+      "calibration_length": {
+        "test_definition": "scorable meals from day 7 on; >= 3 per person",
+        "windows": {
+          "3": {
+            "n_subjects": 51,
+            "n_test_meals": 429,
+            "history_meals_per_person": {
+              "median": 5.0,
+              "fraction_ge_5": 0.6274509803921569,
+              "fraction_ge_10": 0.0392156862745098
+            },
+            "methods": {
+              "individual-mean-v1": {
+                "answered_fraction": 0.7855477855477856,
+                "mae": 64.03060050680199,
+                "coverage90": 0.8961424332344213
+              },
+              "repeated-meal-v1": {
+                "answered_fraction": 0.03496503496503497,
+                "mae": 41.1717124228395,
+                "coverage90": 1.0,
+                "vs_individual_mean": {
+                  "mae_difference": -7.268538219028067,
+                  "ci95_subject_bootstrap": [
+                    -33.5710374290767,
+                    8.567456048118034
+                  ]
+                }
+              },
+              "similar-meal-v1": {
+                "answered_fraction": 0.5571095571095571,
+                "mae": 62.77817997478594,
+                "coverage90": 0.8493723849372385,
+                "vs_individual_mean": {
+                  "mae_difference": 2.998374777876849,
+                  "ci95_subject_bootstrap": [
+                    -2.5401012550546684,
+                    9.797951727006982
+                  ]
+                }
+              },
+              "individual-bayes-v1": {
+                "answered_fraction": 0.5477855477855478,
+                "mae": 58.485555497793726,
+                "coverage90": 0.9191489361702128,
+                "vs_individual_mean": {
+                  "mae_difference": -1.0861617675913915,
+                  "ci95_subject_bootstrap": [
+                    -6.993431159801372,
+                    5.372292872306258
+                  ]
+                }
+              },
+              "sequential-kalman-v1": {
+                "answered_fraction": 0.5477855477855478,
+                "mae": 59.928556856020855,
+                "coverage90": 0.9446808510638298,
+                "vs_individual_mean": {
+                  "mae_difference": 0.3568395906357385,
+                  "ci95_subject_bootstrap": [
+                    -5.196893663880307,
+                    6.861857999641017
+                  ]
+                }
+              },
+              "individual-auto-v1": {
+                "answered_fraction": 0.6993006993006993,
+                "mae": 62.40771812618606,
+                "coverage90": 0.8966666666666666,
+                "vs_individual_mean": {
+                  "mae_difference": 1.0670526838214227,
+                  "ci95_subject_bootstrap": [
+                    -0.16351393001373107,
+                    3.980522819261048
+                  ]
+                }
+              },
+              "population-dataset-mean": {
+                "answered_fraction": 1.0,
+                "mae": 59.622576569593335,
+                "vs_individual_mean": {
+                  "mae_difference": -3.840942886521675,
+                  "ci95_subject_bootstrap": [
+                    -9.555121794404187,
+                    0.512696958829144
+                  ]
+                }
+              }
+            }
+          },
+          "5": {
+            "n_subjects": 51,
+            "n_test_meals": 429,
+            "history_meals_per_person": {
+              "median": 9.0,
+              "fraction_ge_5": 0.8627450980392157,
+              "fraction_ge_10": 0.37254901960784315
+            },
+            "methods": {
+              "individual-mean-v1": {
+                "answered_fraction": 0.9627039627039627,
+                "mae": 63.05595900487406,
+                "coverage90": 0.8983050847457628
+              },
+              "repeated-meal-v1": {
+                "answered_fraction": 0.04195804195804196,
+                "mae": 48.0112109696502,
+                "coverage90": 0.9444444444444444,
+                "vs_individual_mean": {
+                  "mae_difference": -0.9340306771534451,
+                  "ci95_subject_bootstrap": [
+                    -36.06176139096729,
+                    33.73745483144984
+                  ]
+                }
+              },
+              "similar-meal-v1": {
+                "answered_fraction": 0.6993006993006993,
+                "mae": 58.47710091602516,
+                "coverage90": 0.8433333333333334,
+                "vs_individual_mean": {
+                  "mae_difference": -3.3369213888102913,
+                  "ci95_subject_bootstrap": [
+                    -10.345861557538163,
+                    2.0988755146156803
+                  ]
+                }
+              },
+              "individual-bayes-v1": {
+                "answered_fraction": 0.8508158508158508,
+                "mae": 54.419957154223894,
+                "coverage90": 0.9232876712328767,
+                "vs_individual_mean": {
+                  "mae_difference": -5.5728367481378465,
+                  "ci95_subject_bootstrap": [
+                    -9.851172274392125,
+                    -1.6253366221317993
+                  ]
+                }
+              },
+              "sequential-kalman-v1": {
+                "answered_fraction": 0.8508158508158508,
+                "mae": 57.55419750754344,
+                "coverage90": 0.9506849315068493,
+                "vs_individual_mean": {
+                  "mae_difference": -2.438596394818305,
+                  "ci95_subject_bootstrap": [
+                    -6.346314144369918,
+                    2.518118884117492
+                  ]
+                }
+              },
+              "individual-auto-v1": {
+                "answered_fraction": 0.9184149184149184,
+                "mae": 59.42300023787786,
+                "coverage90": 0.8908629441624365,
+                "vs_individual_mean": {
+                  "mae_difference": -2.6637762342160647,
+                  "ci95_subject_bootstrap": [
+                    -5.522164934941006,
+                    0.3243921888889791
+                  ]
+                }
+              },
+              "population-dataset-mean": {
+                "answered_fraction": 1.0,
+                "mae": 59.622576569593335,
+                "vs_individual_mean": {
+                  "mae_difference": -2.670482082905917,
+                  "ci95_subject_bootstrap": [
+                    -6.4463640642479465,
+                    0.19336769662768155
+                  ]
+                }
+              }
+            }
+          },
+          "7": {
+            "n_subjects": 51,
+            "n_test_meals": 429,
+            "history_meals_per_person": {
+              "median": 12.0,
+              "fraction_ge_5": 0.9607843137254902,
+              "fraction_ge_10": 0.7450980392156863
+            },
+            "methods": {
+              "individual-mean-v1": {
+                "answered_fraction": 0.993006993006993,
+                "mae": 62.131683340365825,
+                "coverage90": 0.9366197183098591
+              },
+              "repeated-meal-v1": {
+                "answered_fraction": 0.06060606060606061,
+                "mae": 42.94293450473139,
+                "coverage90": 0.9230769230769231,
+                "vs_individual_mean": {
+                  "mae_difference": -13.765062186007917,
+                  "ci95_subject_bootstrap": [
+                    -33.43194422596566,
+                    1.4022868214593236
+                  ]
+                }
+              },
+              "similar-meal-v1": {
+                "answered_fraction": 0.7762237762237763,
+                "mae": 55.26115628126665,
+                "coverage90": 0.8678678678678678,
+                "vs_individual_mean": {
+                  "mae_difference": -4.434896756175319,
+                  "ci95_subject_bootstrap": [
+                    -9.903261933892344,
+                    1.2741972806964112
+                  ]
+                }
+              },
+              "individual-bayes-v1": {
+                "answered_fraction": 0.9417249417249417,
+                "mae": 53.225044040552554,
+                "coverage90": 0.9084158415841584,
+                "vs_individual_mean": {
+                  "mae_difference": -8.338274951370815,
+                  "ci95_subject_bootstrap": [
+                    -13.032617753284944,
+                    -4.309949252310214
+                  ]
+                }
+              },
+              "sequential-kalman-v1": {
+                "answered_fraction": 0.9417249417249417,
+                "mae": 55.61405448713018,
+                "coverage90": 0.948019801980198,
+                "vs_individual_mean": {
+                  "mae_difference": -5.949264504793191,
+                  "ci95_subject_bootstrap": [
+                    -10.257049358687519,
+                    -1.7922663359941884
+                  ]
+                }
+              },
+              "individual-auto-v1": {
+                "answered_fraction": 0.951048951048951,
+                "mae": 55.874386131437234,
+                "coverage90": 0.9044117647058824,
+                "vs_individual_mean": {
+                  "mae_difference": -5.336058813218608,
+                  "ci95_subject_bootstrap": [
+                    -9.459659233122999,
+                    -0.8680723399829526
+                  ]
+                }
+              },
+              "population-dataset-mean": {
+                "answered_fraction": 1.0,
+                "mae": 59.622576569593335,
+                "vs_individual_mean": {
+                  "mae_difference": -2.227208537244305,
+                  "ci95_subject_bootstrap": [
+                    -5.610291651161521,
+                    0.901651771720853
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "cgmacros": {
+      "license": "CC-BY-NC-SA-4.0",
+      "commercially_usable_evidence": false,
+      "yield": {
+        "n_subjects": 45,
+        "recorded_days": {
+          "median": 9.909722222222221,
+          "iqr": [
+            9.909722222222221,
+            9.909722222222221
+          ]
+        },
+        "logged_meals_per_day": {
+          "median": 3.834618079887877,
+          "iqr": [
+            3.0273300630693765,
+            4.33917309039944
+          ]
+        },
+        "scorable_meals_per_day": {
+          "median": 2.724597056762439,
+          "iqr": [
+            2.4218640504555013,
+            3.0273300630693765
+          ]
+        },
+        "scorable_fraction_without_spacing_instruction": {
+          "median": 0.7631578947368421,
+          "iqr": [
+            0.6666666666666666,
+            0.9090909090909091
+          ]
+        },
+        "scorable_in_first_7_days_observed": {
+          "median": 21.0,
+          "iqr": [
+            18.0,
+            21.0
+          ]
+        },
+        "projected_scorable_in_14_days": {
+          "median": 38.14435879467415,
+          "iqr": [
+            33.90609670637702,
+            42.38262088297127
+          ],
+          "fraction_reaching_10": 1.0,
+          "fraction_reaching_20": 0.9777777777777777,
+          "note": "Extrapolation: per-day rate x 14 days; recordings last about 7-10 days."
+        }
+      },
+      "calibration_length": {
+        "test_definition": "scorable meals from day 7 on; >= 3 per person",
+        "windows": {
+          "3": {
+            "n_subjects": 44,
+            "n_test_meals": 348,
+            "history_meals_per_person": {
+              "median": 9.0,
+              "fraction_ge_5": 0.9772727272727273,
+              "fraction_ge_10": 0.25
+            },
+            "methods": {
+              "individual-mean-v1": {
+                "answered_fraction": 0.9310344827586207,
+                "mae": 119.6936776363938,
+                "coverage90": 0.941358024691358
+              },
+              "repeated-meal-v1": {
+                "answered_fraction": 0.13218390804597702,
+                "mae": 133.97763224258813,
+                "coverage90": 0.9130434782608695,
+                "vs_individual_mean": {
+                  "mae_difference": -4.544317755867668,
+                  "ci95_subject_bootstrap": [
+                    -43.52044056156551,
+                    40.02526787723443
+                  ]
+                }
+              },
+              "similar-meal-v1": {
+                "answered_fraction": 0.3218390804597701,
+                "mae": 139.240181675434,
+                "coverage90": 0.9107142857142857,
+                "vs_individual_mean": {
+                  "mae_difference": 17.629029435152464,
+                  "ci95_subject_bootstrap": [
+                    -1.2309354658101985,
+                    38.698287357353834
+                  ]
+                }
+              },
+              "individual-bayes-v1": {
+                "answered_fraction": 0.8850574712643678,
+                "mae": 109.05516202631468,
+                "coverage90": 0.8571428571428571,
+                "vs_individual_mean": {
+                  "mae_difference": -11.535540715365483,
+                  "ci95_subject_bootstrap": [
+                    -24.839077812242586,
+                    2.2672164271507684
+                  ]
+                }
+              },
+              "sequential-kalman-v1": {
+                "answered_fraction": 0.8850574712643678,
+                "mae": 115.3653311352117,
+                "coverage90": 0.9448051948051948,
+                "vs_individual_mean": {
+                  "mae_difference": -5.225371606468472,
+                  "ci95_subject_bootstrap": [
+                    -11.04148222669758,
+                    0.3160615184413663
+                  ]
+                }
+              },
+              "individual-auto-v1": {
+                "answered_fraction": 0.8850574712643678,
+                "mae": 120.05913224162717,
+                "coverage90": 0.935064935064935,
+                "vs_individual_mean": {
+                  "mae_difference": -0.5315705000529731,
+                  "ci95_subject_bootstrap": [
+                    -3.296928368217008,
+                    2.4826223534529896
+                  ]
+                }
+              },
+              "population-dataset-mean": {
+                "answered_fraction": 1.0,
+                "mae": 129.36831984242147,
+                "vs_individual_mean": {
+                  "mae_difference": 11.754976445705003,
+                  "ci95_subject_bootstrap": [
+                    1.2928807587797977,
+                    23.409281814313612
+                  ]
+                }
+              }
+            }
+          },
+          "5": {
+            "n_subjects": 44,
+            "n_test_meals": 348,
+            "history_meals_per_person": {
+              "median": 15.0,
+              "fraction_ge_5": 0.9772727272727273,
+              "fraction_ge_10": 0.9772727272727273
+            },
+            "methods": {
+              "individual-mean-v1": {
+                "answered_fraction": 0.9310344827586207,
+                "mae": 114.81653375144205,
+                "coverage90": 0.9598765432098766
+              },
+              "repeated-meal-v1": {
+                "answered_fraction": 0.25,
+                "mae": 113.10353573208371,
+                "coverage90": 0.9655172413793104,
+                "vs_individual_mean": {
+                  "mae_difference": -2.788623982216786,
+                  "ci95_subject_bootstrap": [
+                    -23.069452224082294,
+                    18.03211568036898
+                  ]
+                }
+              },
+              "similar-meal-v1": {
+                "answered_fraction": 0.47126436781609193,
+                "mae": 123.66216585487892,
+                "coverage90": 0.9451219512195121,
+                "vs_individual_mean": {
+                  "mae_difference": 10.751454352936294,
+                  "ci95_subject_bootstrap": [
+                    -1.6798372708723732,
+                    24.52526972863237
+                  ]
+                }
+              },
+              "individual-bayes-v1": {
+                "answered_fraction": 0.9022988505747126,
+                "mae": 102.6464172183485,
+                "coverage90": 0.8375796178343949,
+                "vs_individual_mean": {
+                  "mae_difference": -12.74137610884161,
+                  "ci95_subject_bootstrap": [
+                    -23.73961174642926,
+                    -1.959845655679857
+                  ]
+                }
+              },
+              "sequential-kalman-v1": {
+                "answered_fraction": 0.9022988505747126,
+                "mae": 114.0348196727767,
+                "coverage90": 0.9585987261146497,
+                "vs_individual_mean": {
+                  "mae_difference": -1.3529736544134103,
+                  "ci95_subject_bootstrap": [
+                    -6.62286026050465,
+                    3.76418074868092
+                  ]
+                }
+              },
+              "individual-auto-v1": {
+                "answered_fraction": 0.9022988505747126,
+                "mae": 106.66285893328795,
+                "coverage90": 0.9076433121019108,
+                "vs_individual_mean": {
+                  "mae_difference": -8.724934393902169,
+                  "ci95_subject_bootstrap": [
+                    -20.666127298321836,
+                    1.1407948075638807
+                  ]
+                }
+              },
+              "population-dataset-mean": {
+                "answered_fraction": 1.0,
+                "mae": 129.36831984242147,
+                "vs_individual_mean": {
+                  "mae_difference": 16.632120330656743,
+                  "ci95_subject_bootstrap": [
+                    7.42903741501863,
+                    27.391465416973478
+                  ]
+                }
+              }
+            }
+          },
+          "7": {
+            "n_subjects": 44,
+            "n_test_meals": 348,
+            "history_meals_per_person": {
+              "median": 21.0,
+              "fraction_ge_5": 0.9772727272727273,
+              "fraction_ge_10": 0.9772727272727273
+            },
+            "methods": {
+              "individual-mean-v1": {
+                "answered_fraction": 0.9310344827586207,
+                "mae": 114.36227823943575,
+                "coverage90": 0.9629629629629629
+              },
+              "repeated-meal-v1": {
+                "answered_fraction": 0.27298850574712646,
+                "mae": 110.61020514583767,
+                "coverage90": 0.7263157894736842,
+                "vs_individual_mean": {
+                  "mae_difference": 1.6555085415495234,
+                  "ci95_subject_bootstrap": [
+                    -16.524300162891503,
+                    21.861722597253546
+                  ]
+                }
+              },
+              "similar-meal-v1": {
+                "answered_fraction": 0.49712643678160917,
+                "mae": 119.8907536001313,
+                "coverage90": 0.9248554913294798,
+                "vs_individual_mean": {
+                  "mae_difference": 9.119353198147092,
+                  "ci95_subject_bootstrap": [
+                    -1.4753342686211164,
+                    22.17592213179506
+                  ]
+                }
+              },
+              "individual-bayes-v1": {
+                "answered_fraction": 0.9166666666666666,
+                "mae": 99.63936524566317,
+                "coverage90": 0.8683385579937304,
+                "vs_individual_mean": {
+                  "mae_difference": -15.081043794843993,
+                  "ci95_subject_bootstrap": [
+                    -24.776346850221813,
+                    -5.187296586869662
+                  ]
+                }
+              },
+              "sequential-kalman-v1": {
+                "answered_fraction": 0.9166666666666666,
+                "mae": 110.07763311094278,
+                "coverage90": 0.9686520376175548,
+                "vs_individual_mean": {
+                  "mae_difference": -4.642775929564389,
+                  "ci95_subject_bootstrap": [
+                    -10.595589528058097,
+                    0.8996182125836013
+                  ]
+                }
+              },
+              "individual-auto-v1": {
+                "answered_fraction": 0.9166666666666666,
+                "mae": 101.01326179352434,
+                "coverage90": 0.8934169278996865,
+                "vs_individual_mean": {
+                  "mae_difference": -13.70714724698284,
+                  "ci95_subject_bootstrap": [
+                    -24.008531949041867,
+                    -3.102261136243029
+                  ]
+                }
+              },
+              "population-dataset-mean": {
+                "answered_fraction": 1.0,
+                "mae": 129.36831984242147,
+                "vs_individual_mean": {
+                  "mae_difference": 17.086375842663045,
+                  "ci95_subject_bootstrap": [
+                    7.659900267674788,
+                    27.42612088866231
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "seconds": 26.1
+}

@@ -1,0 +1,1105 @@
+{
+ "generated_at": "2026-12-03T16:23:35.481708+00:00",
+ "target": "iauc-v1-premeal15min-positive-linear-maxgap15",
+ "research_only": true,
+ "licenses": {
+  "cgmacros": "CC-BY-NC-SA-4.0 (non-commercial research only)",
+  "duke": "PhysioNet ODC-By 1.0",
+  "but": "PhysioNet CC BY 4.0"
+ },
+ "hyperparameters": "fixed in advance; no tuning on evaluation splits",
+ "quick_mode": false,
+ "results": [
+  {
+   "dataset": "cgmacros",
+   "design": "known individuals; per-subject chronological last-30% test; first k earlier meals as calibration history; subject-grouped 5-fold for population components",
+   "features": [
+    "energy",
+    "carbohydrate",
+    "protein",
+    "fat",
+    "fiber",
+    "hour_sin",
+    "hour_cos",
+    "baseline_glucose"
+   ],
+   "learning_curve": {
+    "5": {
+     "n_subjects": 45,
+     "n_test_meals": 370,
+     "methods": {
+      "population_gb": {
+       "n_meals": 370,
+       "n_subjects": 45,
+       "mae": 118.50847312111108,
+       "rmse": 160.7812141508316,
+       "r2": 0.12442507286736648,
+       "pearson_r": 0.42493865579204976,
+       "spearman": 0.4598247808135228,
+       "within_person_spearman": 0.4127118449109325,
+       "within_person_subjects": 44,
+       "calibration_slope": 0.6437673172202674,
+       "mae_ci95_subject_bootstrap": [
+        103.62663393530231,
+        132.76791282988546
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.3477153598199778,
+        0.49774439704556267
+       ]
+      },
+      "individual_mean": {
+       "n_meals": 370,
+       "n_subjects": 45,
+       "mae": 119.69299960571654,
+       "rmse": 160.10470840073523,
+       "r2": 0.13177773933423476,
+       "pearson_r": 0.390120386355183,
+       "spearman": 0.36171642676153126,
+       "within_person_spearman": NaN,
+       "within_person_subjects": 12,
+       "calibration_slope": 0.748325050364927,
+       "mae_ci95_subject_bootstrap": [
+        99.13634570217465,
+        135.14610663538338
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.2996927244245608,
+        0.46854970616070846
+       ]
+      },
+      "gb_plus_shrunken_offset": {
+       "n_meals": 370,
+       "n_subjects": 45,
+       "mae": 110.72091556045714,
+       "rmse": 151.26068968698684,
+       "r2": 0.22504789671625436,
+       "pearson_r": 0.5321251505402183,
+       "spearman": 0.5429936880601326,
+       "within_person_spearman": 0.41201403639886097,
+       "within_person_subjects": 44,
+       "calibration_slope": 0.6899651309133136,
+       "mae_ci95_subject_bootstrap": [
+        96.02073346238097,
+        123.09489721480767
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.4427982682911029,
+        0.6215357289276837
+       ]
+      },
+      "gb_plus_unshrunk_offset": {
+       "n_meals": 370,
+       "n_subjects": 45,
+       "mae": 111.76847254921839,
+       "rmse": 152.50864496798312,
+       "r2": 0.21220787784797035,
+       "pearson_r": 0.5408665153971234,
+       "spearman": 0.5390801350890384,
+       "within_person_spearman": 0.4113574802661278,
+       "within_person_subjects": 44,
+       "calibration_slope": 0.6570501911536573,
+       "mae_ci95_subject_bootstrap": [
+        96.01810364143383,
+        124.40098533284777
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.44578526382412004,
+        0.6380979002777334
+       ]
+      },
+      "random_slopes": {
+       "n_meals": 354,
+       "n_subjects": 45,
+       "mae": 115.40940442031574,
+       "rmse": 155.09941305363972,
+       "r2": 0.19222738094276837,
+       "pearson_r": 0.44162671207344073,
+       "spearman": 0.41474378303213905,
+       "within_person_spearman": 0.28733464542769505,
+       "within_person_subjects": 43,
+       "calibration_slope": 0.8936403994533333,
+       "mae_ci95_subject_bootstrap": [
+        95.82213337455686,
+        130.80109837614222
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.3493629377926385,
+        0.5195624924966903
+       ]
+      },
+      "ridge_to_population": {
+       "n_meals": 370,
+       "n_subjects": 45,
+       "mae": 122.885678677628,
+       "rmse": 161.9100411360695,
+       "r2": 0.11208728530261036,
+       "pearson_r": 0.34207582341749954,
+       "spearman": 0.2903293840135367,
+       "within_person_spearman": 0.24268100073190532,
+       "within_person_subjects": 44,
+       "calibration_slope": 0.8422962003711728,
+       "mae_ci95_subject_bootstrap": [
+        105.44644865764948,
+        141.60434774285602
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.2435024075192213,
+        0.4214052246453759
+       ]
+      }
+     },
+     "vs_population_gb": {
+      "individual_mean": {
+       "n_meals": 370,
+       "n_subjects": 45,
+       "mae_difference": 1.1845264846054606,
+       "ci95": [
+        -11.811019617625723,
+        13.332003396658655
+       ]
+      },
+      "gb_plus_shrunken_offset": {
+       "n_meals": 370,
+       "n_subjects": 45,
+       "mae_difference": -7.78755756065394,
+       "ci95": [
+        -15.801128039190571,
+        -0.6706261475198952
+       ]
+      },
+      "gb_plus_unshrunk_offset": {
+       "n_meals": 370,
+       "n_subjects": 45,
+       "mae_difference": -6.740000571892692,
+       "ci95": [
+        -16.943326907683932,
+        2.312560578913307
+       ]
+      },
+      "random_slopes": {
+       "n_meals": 354,
+       "n_subjects": 45,
+       "mae_difference": -4.065593646404952,
+       "ci95": [
+        -14.647404687987995,
+        5.99609145360834
+       ]
+      },
+      "ridge_to_population": {
+       "n_meals": 370,
+       "n_subjects": 45,
+       "mae_difference": 4.377205556516926,
+       "ci95": [
+        -4.954192511840028,
+        12.719296907626964
+       ]
+      }
+     }
+    },
+    "10": {
+     "n_subjects": 44,
+     "n_test_meals": 366,
+     "methods": {
+      "population_gb": {
+       "n_meals": 366,
+       "n_subjects": 44,
+       "mae": 118.68047014433604,
+       "rmse": 161.2432736735267,
+       "r2": 0.12535322533792426,
+       "pearson_r": 0.4250025125397049,
+       "spearman": 0.45974281079353624,
+       "within_person_spearman": 0.4127118449109325,
+       "within_person_subjects": 44,
+       "calibration_slope": 0.6458332169218788,
+       "mae_ci95_subject_bootstrap": [
+        104.66503218264799,
+        132.87831789189084
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.328227650519411,
+        0.4971788240397702
+       ]
+      },
+      "individual_mean": {
+       "n_meals": 366,
+       "n_subjects": 44,
+       "mae": 118.32157282134955,
+       "rmse": 154.9912966184261,
+       "r2": 0.19186464307719142,
+       "pearson_r": 0.4518491132214719,
+       "spearman": 0.38607657335853474,
+       "within_person_spearman": NaN,
+       "within_person_subjects": 4,
+       "calibration_slope": 0.852271967058583,
+       "mae_ci95_subject_bootstrap": [
+        100.59628937633234,
+        136.31751203746768
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.3158937189317418,
+        0.529377489135244
+       ]
+      },
+      "gb_plus_shrunken_offset": {
+       "n_meals": 366,
+       "n_subjects": 44,
+       "mae": 108.18862557135176,
+       "rmse": 146.52099058570417,
+       "r2": 0.27778055458416606,
+       "pearson_r": 0.5701935439494131,
+       "spearman": 0.5613681819646916,
+       "within_person_spearman": 0.4160257055226012,
+       "within_person_subjects": 44,
+       "calibration_slope": 0.7240432964114163,
+       "mae_ci95_subject_bootstrap": [
+        93.0160743461842,
+        121.42777062647531
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.4581437388990317,
+        0.6569201324455611
+       ]
+      },
+      "gb_plus_unshrunk_offset": {
+       "n_meals": 366,
+       "n_subjects": 44,
+       "mae": 108.54858041435273,
+       "rmse": 146.70168441929508,
+       "r2": 0.275998133263078,
+       "pearson_r": 0.5774447148154498,
+       "spearman": 0.5591112583840252,
+       "within_person_spearman": 0.4151886363987567,
+       "within_person_subjects": 44,
+       "calibration_slope": 0.7066995766411986,
+       "mae_ci95_subject_bootstrap": [
+        92.8043137626805,
+        121.64643025315172
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.4594131968219445,
+        0.6627776317565737
+       ]
+      },
+      "random_slopes": {
+       "n_meals": 349,
+       "n_subjects": 44,
+       "mae": 112.22250057398378,
+       "rmse": 149.27974660961095,
+       "r2": 0.2608122150861303,
+       "pearson_r": 0.5275168334888723,
+       "spearman": 0.41283673863956205,
+       "within_person_spearman": 0.2773154204387959,
+       "within_person_subjects": 44,
+       "calibration_slope": 0.8059825787281317,
+       "mae_ci95_subject_bootstrap": [
+        95.22821606876776,
+        129.35043929932334
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.4217279997532984,
+        0.6099872147814477
+       ]
+      },
+      "ridge_to_population": {
+       "n_meals": 366,
+       "n_subjects": 44,
+       "mae": 117.00780149054316,
+       "rmse": 153.13623180658539,
+       "r2": 0.21109374817032378,
+       "pearson_r": 0.45953483315044513,
+       "spearman": 0.35143628141290933,
+       "within_person_spearman": 0.2941994378620509,
+       "within_person_subjects": 44,
+       "calibration_slope": 0.9869211239262076,
+       "mae_ci95_subject_bootstrap": [
+        99.22180040168651,
+        133.06485020810356
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.3560922135668672,
+        0.5292022417977141
+       ]
+      }
+     },
+     "vs_population_gb": {
+      "individual_mean": {
+       "n_meals": 366,
+       "n_subjects": 44,
+       "mae_difference": -0.35889732298647975,
+       "ci95": [
+        -11.997911028683546,
+        9.962179009085864
+       ]
+      },
+      "gb_plus_shrunken_offset": {
+       "n_meals": 366,
+       "n_subjects": 44,
+       "mae_difference": -10.491844572984258,
+       "ci95": [
+        -17.556234220918665,
+        -3.6201752186042095
+       ]
+      },
+      "gb_plus_unshrunk_offset": {
+       "n_meals": 366,
+       "n_subjects": 44,
+       "mae_difference": -10.131889729983321,
+       "ci95": [
+        -17.967103818793287,
+        -2.4351372346757025
+       ]
+      },
+      "random_slopes": {
+       "n_meals": 349,
+       "n_subjects": 44,
+       "mae_difference": -8.616837593772317,
+       "ci95": [
+        -20.240695036641352,
+        0.9020626495829762
+       ]
+      },
+      "ridge_to_population": {
+       "n_meals": 366,
+       "n_subjects": 44,
+       "mae_difference": -1.6726686537928792,
+       "ci95": [
+        -11.96830245880209,
+        6.644088657618348
+       ]
+      }
+     }
+    },
+    "20": {
+     "n_subjects": 20,
+     "n_test_meals": 187,
+     "methods": {
+      "population_gb": {
+       "n_meals": 187,
+       "n_subjects": 20,
+       "mae": 112.84483994612589,
+       "rmse": 152.82195412351805,
+       "r2": 0.19514188771054453,
+       "pearson_r": 0.4689333699013264,
+       "spearman": 0.44154395098562,
+       "within_person_spearman": 0.4038029671731033,
+       "within_person_subjects": 20,
+       "calibration_slope": 0.7745853791340389,
+       "mae_ci95_subject_bootstrap": [
+        97.59135470119365,
+        130.61818783312648
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.35976922968853253,
+        0.5862002575271801
+       ]
+      },
+      "individual_mean": {
+       "n_meals": 187,
+       "n_subjects": 20,
+       "mae": 107.45970000091677,
+       "rmse": 147.13940589615532,
+       "r2": 0.2538849080673409,
+       "pearson_r": 0.5044325341918333,
+       "spearman": 0.4647758983349611,
+       "within_person_spearman": NaN,
+       "within_person_subjects": 6,
+       "calibration_slope": 0.9645723825589932,
+       "mae_ci95_subject_bootstrap": [
+        87.37903440953009,
+        137.2778284838277
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.3690498951985962,
+        0.5740048301416699
+       ]
+      },
+      "gb_plus_shrunken_offset": {
+       "n_meals": 187,
+       "n_subjects": 20,
+       "mae": 104.46215279107774,
+       "rmse": 136.56250792272021,
+       "r2": 0.35729630598748985,
+       "pearson_r": 0.6231673266435663,
+       "spearman": 0.5841856862326142,
+       "within_person_spearman": 0.3997836402797216,
+       "within_person_subjects": 20,
+       "calibration_slope": 0.7803714199990269,
+       "mae_ci95_subject_bootstrap": [
+        88.20650530873395,
+        125.54267710231906
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.4997843351161427,
+        0.7160051018230869
+       ]
+      },
+      "gb_plus_unshrunk_offset": {
+       "n_meals": 187,
+       "n_subjects": 20,
+       "mae": 104.43773435492287,
+       "rmse": 136.65413939504674,
+       "r2": 0.3564335268184343,
+       "pearson_r": 0.626613262939975,
+       "spearman": 0.5821848019006498,
+       "within_person_spearman": 0.3902765511896502,
+       "within_person_subjects": 20,
+       "calibration_slope": 0.7673327735003361,
+       "mae_ci95_subject_bootstrap": [
+        88.33124518648165,
+        126.13444558881807
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.5030596279481443,
+        0.7183857783847448
+       ]
+      },
+      "random_slopes": {
+       "n_meals": 179,
+       "n_subjects": 20,
+       "mae": 102.68596280315255,
+       "rmse": 140.58994302213162,
+       "r2": 0.3218076384292967,
+       "pearson_r": 0.5767579961059821,
+       "spearman": 0.47689204476172403,
+       "within_person_spearman": 0.30774466419197594,
+       "within_person_subjects": 20,
+       "calibration_slope": 0.8474683634374002,
+       "mae_ci95_subject_bootstrap": [
+        82.35736054641905,
+        130.01033451216225
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.435920350883992,
+        0.651434128679948
+       ]
+      },
+      "ridge_to_population": {
+       "n_meals": 187,
+       "n_subjects": 20,
+       "mae": 98.52570970432778,
+       "rmse": 133.3388323078576,
+       "r2": 0.3872813163709673,
+       "pearson_r": 0.6311769561004209,
+       "spearman": 0.547270265544419,
+       "within_person_spearman": 0.41233903579334397,
+       "within_person_subjects": 20,
+       "calibration_slope": 1.1759629820750637,
+       "mae_ci95_subject_bootstrap": [
+        79.29361383495261,
+        123.45432375203698
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.5371222903135677,
+        0.7141487813882668
+       ]
+      }
+     },
+     "vs_population_gb": {
+      "individual_mean": {
+       "n_meals": 187,
+       "n_subjects": 20,
+       "mae_difference": -5.385139945209123,
+       "ci95": [
+        -23.094467135238634,
+        12.096820467829964
+       ]
+      },
+      "gb_plus_shrunken_offset": {
+       "n_meals": 187,
+       "n_subjects": 20,
+       "mae_difference": -8.38268715504813,
+       "ci95": [
+        -18.29600662945803,
+        1.1119523467614894
+       ]
+      },
+      "gb_plus_unshrunk_offset": {
+       "n_meals": 187,
+       "n_subjects": 20,
+       "mae_difference": -8.407105591203022,
+       "ci95": [
+        -18.836450751796228,
+        1.6554270242072997
+       ]
+      },
+      "random_slopes": {
+       "n_meals": 179,
+       "n_subjects": 20,
+       "mae_difference": -11.293764891270872,
+       "ci95": [
+        -27.321016268031112,
+        4.372352994869881
+       ]
+      },
+      "ridge_to_population": {
+       "n_meals": 187,
+       "n_subjects": 20,
+       "mae_difference": -14.319130241798101,
+       "ci95": [
+        -29.111246019596148,
+        -0.8538217406767937
+       ]
+      }
+     }
+    }
+   },
+   "significant_improvements_over_population": {
+    "5": [
+     "gb_plus_shrunken_offset"
+    ],
+    "10": [
+     "gb_plus_shrunken_offset",
+     "gb_plus_unshrunk_offset"
+    ],
+    "20": [
+     "ridge_to_population"
+    ],
+    "40": "not evaluable: 0 participants had >= 40 history meals plus a test set"
+   },
+   "retain_simpler_model_rule": "Individual calibration is adopted only where its CI shows improvement at that k.",
+   "multiplicity": "20 method-by-k comparisons without adjustment; isolated CI exclusions may be chance."
+  },
+  {
+   "dataset": "duke",
+   "design": "known individuals; per-subject chronological last-30% test; first k earlier meals as calibration history; subject-grouped 5-fold for population components",
+   "features": [
+    "energy",
+    "carbohydrate",
+    "protein",
+    "fat",
+    "fiber",
+    "hour_sin",
+    "hour_cos",
+    "baseline_glucose"
+   ],
+   "learning_curve": {
+    "5": {
+     "n_subjects": 12,
+     "n_test_meals": 78,
+     "methods": {
+      "population_gb": {
+       "n_meals": 78,
+       "n_subjects": 12,
+       "mae": 90.99380675108786,
+       "rmse": 135.50206886757243,
+       "r2": 0.007284521525213639,
+       "pearson_r": 0.2763217584208115,
+       "spearman": 0.4252943335072961,
+       "within_person_spearman": 0.45174491505364933,
+       "within_person_subjects": 10,
+       "calibration_slope": 0.522093941973054,
+       "mae_ci95_subject_bootstrap": [
+        66.95574996323177,
+        126.0171497101809
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.022459461060663145,
+        0.524260942856412
+       ]
+      },
+      "individual_mean": {
+       "n_meals": 78,
+       "n_subjects": 12,
+       "mae": 94.53086455306548,
+       "rmse": 137.59690346688876,
+       "r2": -0.023647104119040252,
+       "pearson_r": 0.25096414602568345,
+       "spearman": 0.31042062021908556,
+       "within_person_spearman": NaN,
+       "within_person_subjects": 3,
+       "calibration_slope": 0.99923884808917,
+       "mae_ci95_subject_bootstrap": [
+        68.97895878799922,
+        121.02186962477286
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.05622030291297572,
+        0.5391976649519061
+       ]
+      },
+      "gb_plus_shrunken_offset": {
+       "n_meals": 78,
+       "n_subjects": 12,
+       "mae": 93.24809558385274,
+       "rmse": 137.44464628518273,
+       "r2": -0.02138293410555958,
+       "pearson_r": 0.26362767774349705,
+       "spearman": 0.38417957635156486,
+       "within_person_spearman": 0.45174491505364933,
+       "within_person_subjects": 10,
+       "calibration_slope": 0.49134470699521127,
+       "mae_ci95_subject_bootstrap": [
+        69.76785833794382,
+        127.76977837920698
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.03051740118344787,
+        0.49984082687616826
+       ]
+      },
+      "gb_plus_unshrunk_offset": {
+       "n_meals": 78,
+       "n_subjects": 12,
+       "mae": 100.07869185890146,
+       "rmse": 144.21580908416934,
+       "r2": -0.12449798820001057,
+       "pearson_r": 0.2286216991329066,
+       "spearman": 0.2887860284301129,
+       "within_person_spearman": 0.44515805274525044,
+       "within_person_subjects": 10,
+       "calibration_slope": 0.38974897553090737,
+       "mae_ci95_subject_bootstrap": [
+        75.5539343548795,
+        130.91791128103276
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.0018330312719435345,
+        0.4868338077253404
+       ]
+      },
+      "random_slopes": {
+       "n_meals": 73,
+       "n_subjects": 12,
+       "mae": 87.37857478781314,
+       "rmse": 123.90594126753777,
+       "r2": 0.1251236292862301,
+       "pearson_r": 0.38467500952202427,
+       "spearman": 0.4635771808074895,
+       "within_person_spearman": 0.501293081954701,
+       "within_person_subjects": 10,
+       "calibration_slope": 1.0345956583043188,
+       "mae_ci95_subject_bootstrap": [
+        70.80072093679046,
+        104.03997395757312
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.2059849187123484,
+        0.5597855590552774
+       ]
+      },
+      "ridge_to_population": {
+       "n_meals": 78,
+       "n_subjects": 12,
+       "mae": 86.5432658053707,
+       "rmse": 124.95266908434012,
+       "r2": 0.15584146459040848,
+       "pearson_r": 0.4264704411892439,
+       "spearman": 0.5349595965139053,
+       "within_person_spearman": 0.5985610760609164,
+       "within_person_subjects": 10,
+       "calibration_slope": 1.006336002006579,
+       "mae_ci95_subject_bootstrap": [
+        65.57832918241063,
+        112.2667455532177
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.20128509224576682,
+        0.6166931147579814
+       ]
+      }
+     },
+     "vs_population_gb": {
+      "individual_mean": {
+       "n_meals": 78,
+       "n_subjects": 12,
+       "mae_difference": 3.537057801977605,
+       "ci95": [
+        -20.42860951967851,
+        21.090080663357565
+       ]
+      },
+      "gb_plus_shrunken_offset": {
+       "n_meals": 78,
+       "n_subjects": 12,
+       "mae_difference": 2.2542888327648676,
+       "ci95": [
+        -1.103544625671208,
+        5.922295661569365
+       ]
+      },
+      "gb_plus_unshrunk_offset": {
+       "n_meals": 78,
+       "n_subjects": 12,
+       "mae_difference": 9.084885107813587,
+       "ci95": [
+        -1.7644548406759237,
+        21.312148438721234
+       ]
+      },
+      "random_slopes": {
+       "n_meals": 73,
+       "n_subjects": 12,
+       "mae_difference": -2.0231423638332715,
+       "ci95": [
+        -19.64683071772838,
+        11.187590953814981
+       ]
+      },
+      "ridge_to_population": {
+       "n_meals": 78,
+       "n_subjects": 12,
+       "mae_difference": -4.450540945717175,
+       "ci95": [
+        -23.944689178938173,
+        12.104116188331796
+       ]
+      }
+     }
+    },
+    "10": {
+     "n_subjects": 11,
+     "n_test_meals": 75,
+     "methods": {
+      "population_gb": {
+       "n_meals": 75,
+       "n_subjects": 11,
+       "mae": 83.57683225338972,
+       "rmse": 124.02859421470211,
+       "r2": 0.04153037615196098,
+       "pearson_r": 0.3235352162185809,
+       "spearman": 0.44877521427021805,
+       "within_person_spearman": 0.45174491505364933,
+       "within_person_subjects": 10,
+       "calibration_slope": 0.5633909316053176,
+       "mae_ci95_subject_bootstrap": [
+        59.17449252383398,
+        112.16479609869093
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.08716526780801602,
+        0.5504338999746459
+       ]
+      },
+      "individual_mean": {
+       "n_meals": 75,
+       "n_subjects": 11,
+       "mae": 84.15295659969462,
+       "rmse": 122.79740230953303,
+       "r2": 0.060464768042730044,
+       "pearson_r": 0.3280751491980604,
+       "spearman": 0.36049768038653474,
+       "within_person_spearman": NaN,
+       "within_person_subjects": 4,
+       "calibration_slope": 1.1326009987332477,
+       "mae_ci95_subject_bootstrap": [
+        60.44054649250311,
+        111.43220801522743
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.16471982270947538,
+        0.48161327198198217
+       ]
+      },
+      "gb_plus_shrunken_offset": {
+       "n_meals": 75,
+       "n_subjects": 11,
+       "mae": 82.73157777148741,
+       "rmse": 124.35786710533257,
+       "r2": 0.036434503014649566,
+       "pearson_r": 0.325504431017289,
+       "spearman": 0.41537564233410745,
+       "within_person_spearman": 0.4502985742011486,
+       "within_person_subjects": 10,
+       "calibration_slope": 0.5760560297488517,
+       "mae_ci95_subject_bootstrap": [
+        58.93424335825019,
+        112.68465492702403
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.10901429000111446,
+        0.5462530282856188
+       ]
+      },
+      "gb_plus_unshrunk_offset": {
+       "n_meals": 75,
+       "n_subjects": 11,
+       "mae": 82.76048842287227,
+       "rmse": 125.61909627350747,
+       "r2": 0.01679055820866715,
+       "pearson_r": 0.32992316981125913,
+       "spearman": 0.40054079872788834,
+       "within_person_spearman": 0.4614560931326522,
+       "within_person_subjects": 10,
+       "calibration_slope": 0.5879976121554232,
+       "mae_ci95_subject_bootstrap": [
+        58.313889499150456,
+        117.25243384852226
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.13847380210838173,
+        0.5641525996845689
+       ]
+      },
+      "random_slopes": {
+       "n_meals": 70,
+       "n_subjects": 11,
+       "mae": 72.62180775292673,
+       "rmse": 102.28255849210625,
+       "r2": 0.2964070234996472,
+       "pearson_r": 0.5651773839426791,
+       "spearman": 0.571081133448538,
+       "within_person_spearman": 0.5098645105261295,
+       "within_person_subjects": 10,
+       "calibration_slope": 1.0645386498440432,
+       "mae_ci95_subject_bootstrap": [
+        58.952154969852934,
+        88.5266931356977
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.3396603458743228,
+        0.7493386819776608
+       ]
+      },
+      "ridge_to_population": {
+       "n_meals": 75,
+       "n_subjects": 11,
+       "mae": 76.6517800042481,
+       "rmse": 105.72104759351505,
+       "r2": 0.3036018208521353,
+       "pearson_r": 0.5659551247174573,
+       "spearman": 0.575777404995605,
+       "within_person_spearman": 0.567989282253866,
+       "within_person_subjects": 10,
+       "calibration_slope": 1.1197451484924064,
+       "mae_ci95_subject_bootstrap": [
+        58.58915846755253,
+        98.00308577597393
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.2354481107248583,
+        0.7809857013390581
+       ]
+      }
+     },
+     "vs_population_gb": {
+      "individual_mean": {
+       "n_meals": 75,
+       "n_subjects": 11,
+       "mae_difference": 0.5761243463048952,
+       "ci95": [
+        -21.731014282527838,
+        16.10977159293156
+       ]
+      },
+      "gb_plus_shrunken_offset": {
+       "n_meals": 75,
+       "n_subjects": 11,
+       "mae_difference": -0.8452544819023144,
+       "ci95": [
+        -5.67426957182612,
+        3.4307661873412636
+       ]
+      },
+      "gb_plus_unshrunk_offset": {
+       "n_meals": 75,
+       "n_subjects": 11,
+       "mae_difference": -0.8163438305174594,
+       "ci95": [
+        -10.50860633607851,
+        7.766935105736649
+       ]
+      },
+      "random_slopes": {
+       "n_meals": 70,
+       "n_subjects": 11,
+       "mae_difference": -8.764918596924176,
+       "ci95": [
+        -34.57806196844542,
+        9.63228167459725
+       ]
+      },
+      "ridge_to_population": {
+       "n_meals": 75,
+       "n_subjects": 11,
+       "mae_difference": -6.925052249141633,
+       "ci95": [
+        -30.67672768347017,
+        11.777058933896729
+       ]
+      }
+     }
+    },
+    "20": {
+     "n_subjects": 1,
+     "n_test_meals": 9,
+     "methods": {
+      "population_gb": {
+       "n_meals": 9,
+       "n_subjects": 1,
+       "mae": 89.59753017423802,
+       "rmse": 128.89764327021405,
+       "r2": -0.43855477974106405,
+       "pearson_r": 0.13100447781106683,
+       "spearman": 0.19999999999999998,
+       "within_person_spearman": 0.19999999999999998,
+       "within_person_subjects": 1,
+       "calibration_slope": 0.18145852173644322,
+       "mae_ci95_subject_bootstrap": [
+        89.59753017423802,
+        89.59753017423802
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.13100447781106683,
+        0.13100447781106683
+       ]
+      },
+      "individual_mean": {
+       "n_meals": 9,
+       "n_subjects": 1,
+       "mae": 97.87523359745877,
+       "rmse": 110.95603237206326,
+       "r2": -0.06595356829408772,
+       "pearson_r": null,
+       "spearman": null,
+       "within_person_spearman": null,
+       "within_person_subjects": 0,
+       "mae_ci95_subject_bootstrap": [
+        97.87523359745877,
+        97.87523359745877
+       ]
+      },
+      "gb_plus_shrunken_offset": {
+       "n_meals": 9,
+       "n_subjects": 1,
+       "mae": 92.48434840988136,
+       "rmse": 136.4626829616967,
+       "r2": -0.6123683394179367,
+       "pearson_r": 0.1310044778110669,
+       "spearman": 0.19999999999999998,
+       "within_person_spearman": 0.19999999999999998,
+       "within_person_subjects": 1,
+       "calibration_slope": 0.181458521736443,
+       "mae_ci95_subject_bootstrap": [
+        92.48434840988136,
+        92.48434840988136
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.1310044778110669,
+        0.1310044778110669
+       ]
+      },
+      "gb_plus_unshrunk_offset": {
+       "n_meals": 9,
+       "n_subjects": 1,
+       "mae": 95.42368992643793,
+       "rmse": 140.3424371452946,
+       "r2": -0.7053537428612082,
+       "pearson_r": 0.1315996083624882,
+       "spearman": 0.19999999999999998,
+       "within_person_spearman": 0.19999999999999998,
+       "within_person_subjects": 1,
+       "calibration_slope": 0.18237251995653186,
+       "mae_ci95_subject_bootstrap": [
+        95.42368992643793,
+        95.42368992643793
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.1315996083624882,
+        0.1315996083624882
+       ]
+      },
+      "random_slopes": {
+       "n_meals": 8,
+       "n_subjects": 1,
+       "mae": 101.88871489417829,
+       "rmse": 124.90980623440834,
+       "r2": -0.3503509409261043,
+       "pearson_r": 0.5035036427088274,
+       "spearman": 0.4047619047619048,
+       "within_person_spearman": 0.4047619047619048,
+       "within_person_subjects": 1,
+       "calibration_slope": 2.050066182913314,
+       "mae_ci95_subject_bootstrap": [
+        101.88871489417829,
+        101.88871489417829
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        0.5035036427088274,
+        0.5035036427088274
+       ]
+      },
+      "ridge_to_population": {
+       "n_meals": 9,
+       "n_subjects": 1,
+       "mae": 122.81358054457763,
+       "rmse": 163.79747279426408,
+       "r2": -1.3230087421030974,
+       "pearson_r": -0.1896739643837744,
+       "spearman": 0.0,
+       "within_person_spearman": 0.0,
+       "within_person_subjects": 1,
+       "calibration_slope": -0.19511553501435375,
+       "mae_ci95_subject_bootstrap": [
+        122.81358054457763,
+        122.81358054457763
+       ],
+       "pearson_ci95_subject_bootstrap": [
+        -0.1896739643837744,
+        -0.1896739643837744
+       ]
+      }
+     },
+     "vs_population_gb": {
+      "individual_mean": {
+       "n_meals": 9,
+       "n_subjects": 1,
+       "mae_difference": 8.277703423220757,
+       "ci95": [
+        8.277703423220757,
+        8.277703423220757
+       ]
+      },
+      "gb_plus_shrunken_offset": {
+       "n_meals": 9,
+       "n_subjects": 1,
+       "mae_difference": 2.886818235643347,
+       "ci95": [
+        2.886818235643347,
+        2.886818235643347
+       ]
+      },
+      "gb_plus_unshrunk_offset": {
+       "n_meals": 9,
+       "n_subjects": 1,
+       "mae_difference": 5.826159752199891,
+       "ci95": [
+        5.826159752199891,
+        5.826159752199891
+       ]
+      },
+      "random_slopes": {
+       "n_meals": 8,
+       "n_subjects": 1,
+       "mae_difference": 5.943400839711659,
+       "ci95": [
+        5.943400839711659,
+        5.943400839711659
+       ]
+      },
+      "ridge_to_population": {
+       "n_meals": 9,
+       "n_subjects": 1,
+       "mae_difference": 33.21605037033961,
+       "ci95": [
+        33.21605037033961,
+        33.21605037033961
+       ]
+      }
+     }
+    }
+   },
+   "significant_improvements_over_population": {
+    "5": "no method showed an improvement whose 95% CI excluded 0",
+    "10": "no method showed an improvement whose 95% CI excluded 0",
+    "20": "not evaluable: 1 participants had >= 20 history meals plus a test set",
+    "40": "not evaluable: 0 participants had >= 40 history meals plus a test set"
+   },
+   "retain_simpler_model_rule": "Individual calibration is adopted only where its CI shows improvement at that k.",
+   "multiplicity": "20 method-by-k comparisons without adjustment; isolated CI exclusions may be chance."
+  }
+ ],
+ "prior_negative_findings_preserved": {
+  "phase4": "No individual calibration gain at 5/10/20/40 meals (Duke/BUT); only two BUT participants reached 40 meals"
+ }
+}

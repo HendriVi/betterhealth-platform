@@ -1,5 +1,6 @@
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
+import { devPassword } from "./credentials";
 const screenshots = "../documentation/screenshots/";
 const prefix = process.env.BH_SCREENSHOT_PREFIX || "phase4";
 async function demo(page: Page, clinical = false) {
@@ -154,6 +155,9 @@ test("clinician drafts and approves an adequate plan; client sees only the appro
   await demo(client);
   await nav(client, "Plan");
   const before = await client.locator(".plan-detail").count();
+  const draftsBefore = await page
+    .getByRole("button", { name: "Approve exact plan version" })
+    .count();
   const draft = page
     .locator(".plan-version")
     .filter({
@@ -169,8 +173,8 @@ test("clinician drafts and approves an adequate plan; client sees only the appro
     .getByRole("button", { name: "Approve exact plan version" })
     .click();
   await expect(
-    draft.getByRole("button", { name: "Approve exact plan version" }),
-  ).not.toBeVisible();
+    page.getByRole("button", { name: "Approve exact plan version" }),
+  ).toHaveCount(draftsBefore - 1);
   await client.reload();
   await expect(client.locator(".plan-detail")).toHaveCount(before + 1);
   await expect(client.locator("main")).toContainText("approved");
@@ -194,15 +198,11 @@ test("external signup verifies local email, sandbox upgrade changes access and c
   await page.getByLabel("Your name").fill("SYNTHETIC external client");
   await page.getByLabel("Age", { exact: true }).fill("32");
   await page.getByLabel("Email address").fill(email);
-  await page
-    .getByLabel("Password (at least 12 characters)")
-    .fill("SyntheticBrowserPass123!");
+  await page.getByLabel("Password (at least 12 characters)").fill(devPassword);
   await page.getByRole("checkbox", { name: /I consent to processing/ }).check();
   await page.getByRole("button", { name: "Create demo account" }).click();
   await page.getByRole("button", { name: "Verify demo email" }).click();
-  await page
-    .getByLabel("Password", { exact: true })
-    .fill("SyntheticBrowserPass123!");
+  await page.getByLabel("Password", { exact: true }).fill(devPassword);
   await page.getByRole("button", { name: "Sign in", exact: true }).click();
   await expect(
     page.getByRole("heading", { name: "Your daily essentials" }),

@@ -749,6 +749,8 @@ def timeline(
     user=AUTH,
     db: Session = DB,
 ):
+    from app.services.plan_visibility import visible_plan
+
     checked(db, user, patient_id)
     events = []
     for r in db.scalars(current_observations(patient_id)):
@@ -762,11 +764,7 @@ def timeline(
         (MicrobiomeSample, "collected_at", "microbiome"),
     ]:
         for r in db.scalars(select(model).where(getattr(model, "patient_id") == patient_id)):
-            if (
-                model is NutritionPlan
-                and user.role == "patient"
-                and getattr(r, "status") != "approved"
-            ):
+            if model is NutritionPlan and not visible_plan(db, user, r):
                 continue
             events.append({"at": getattr(r, timefield), "type": label, "record": encoded(r)})
     events.sort(key=lambda e: e["at"])
@@ -989,6 +987,10 @@ def approve(plan_id: UUID, body: ApprovalInput, user=AUTH, db: Session = DB):
     if not row:
         raise HTTPException(404, "Plan not found")
     checked(db, user, row.patient_id)
+    from app.services.plan_visibility import research_plan
+
+    if research_plan(row):
+        raise HTTPException(409, "Research drafts cannot be approved for clinical care")
     if row.status != "draft":
         raise HTTPException(409, "Plan already reviewed")
     row.status = "approved"
@@ -1004,7 +1006,9 @@ def plans(patient_id: UUID, user=AUTH, db: Session = DB):
     q = select(NutritionPlan).where(NutritionPlan.patient_id == patient_id)
     if user.role == "patient":
         q = q.where(NutritionPlan.status == "approved")
-    return {"items": [encoded(x) for x in db.scalars(q)]}
+    from app.services.plan_visibility import visible_plan
+
+    return {"items": [encoded(x) for x in db.scalars(q) if visible_plan(db, user, x)]}
 
 
 @router.post("/treatments", status_code=201, tags=["treatments"])
@@ -1109,6 +1113,8 @@ def export(patient_id: UUID, user=AUTH, db: Session = DB):
         "individual_bayesian_beliefs",
         "individual_belief_updates",
         "research_recommendations",
+        "prospective_meal_analyses",
+        "individual_calibrations",
     ]:
         if name in result.get("records", {}):
             result["records"][name] = [
@@ -1132,6 +1138,11 @@ def export(patient_id: UUID, user=AUTH, db: Session = DB):
                 }
                 for r in result["records"][name]
             ]
+    from app.services.plan_visibility import research_plan
+
+    result.get("records", {})["nutrition_plans"] = [
+        r for r in result.get("records", {}).get("nutrition_plans", []) if not research_plan(r)
+    ]
     if user.role == "patient":
         result.get("records", {})["nutrition_plans"] = [
             r

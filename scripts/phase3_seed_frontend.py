@@ -14,6 +14,8 @@ from app.models.entities import Audit, Organization, Patient, Treatment, User
 from app.research.models import ClinicalHypothesis
 from sqlalchemy import select
 
+from scripts.dev_credentials import dev_password
+
 
 def augment(db):
     org = db.scalar(select(Organization).where(Organization.name == "SYNTHETIC BetterHealth"))
@@ -166,7 +168,7 @@ def augment(db):
         "synthetic": True,
         "clinical_validation": False,
         "clinician_email": clinician.email,
-        "development_password": "SyntheticLocalOnly123!",
+        "development_password": dev_password(),
         "cases": cases,
         "existing_longitudinal_days": 14,
         "n_existing_patients": len(patients),
@@ -176,11 +178,13 @@ def augment(db):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--manifest", default="documentation/phase3-demo-accounts.json")
+    # Local-only manifest (contains the development password); git-ignored, never committed.
+    parser.add_argument("--manifest", default=".local/phase3-demo-accounts.json")
     args = parser.parse_args()
     if get_settings().environment not in {"development", "test"}:
         raise SystemExit("Synthetic seeding only allowed in development/test")
     with SessionLocal() as db:
         manifest = augment(db)
+    Path(args.manifest).parent.mkdir(parents=True, exist_ok=True)
     Path(args.manifest).write_text(json.dumps(manifest, indent=2))
     print("Prepared three fictional brain-health frontend scenarios")

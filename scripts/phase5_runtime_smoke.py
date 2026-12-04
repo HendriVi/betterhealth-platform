@@ -8,6 +8,8 @@ from urllib.parse import urlparse
 
 import httpx
 
+from scripts.dev_credentials import dev_password
+
 
 def checked(response, expected=200):
     if response.status_code != expected:
@@ -31,7 +33,7 @@ def verify(url, ca):
             token = checked(
                 client.post(
                     "/api/v1/auth/login",
-                    json={"email": email, "password": "SyntheticLocalOnly123!"},
+                    json={"email": email, "password": dev_password()},
                 )
             )["access_token"]
             return {"Authorization": "Bearer " + token}
@@ -76,7 +78,7 @@ def verify(url, ca):
         )
         exported = checked(client.get("/api/v1/patients/" + pid + "/export", headers=patient))
         assert exported["synthetic"]
-        checked(client.post("/api/v1/operations/audit/checkpoints", headers=clinician))
+        checked(client.post("/api/v1/operations/audit/checkpoint", headers=clinician), 201)
         audit = checked(client.get("/api/v1/operations/audit/verify", headers=clinician))
         assert audit["valid"] is True
         return {

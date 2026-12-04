@@ -13,6 +13,8 @@ from app.product.models import Entitlement, Episode, Offer
 from app.schemas.inputs import ApprovalInput, PlanInput
 from sqlalchemy import select
 
+from scripts.dev_credentials import dev_password
+
 if __name__ == "__main__":
     if (
         get_settings().environment not in {"development", "test"}
@@ -147,12 +149,13 @@ if __name__ == "__main__":
             "synthetic": True,
             "clinician": "synthetic-clinician@example.com",
             "clients": ["synthetic-patient-01@example.com", "synthetic-patient-02@example.com"],
-            "development_password": "SyntheticLocalOnly123!",
+            "development_password": dev_password(),
             "patient_ids": [str(p.id) for p in patients[:2]],
             "supplier_integration": False,
             "real_payment": False,
         }
-        Path(
-            os.environ.get("DEMO_MANIFEST_PATH", "documentation/phase4-demo-accounts.json")
-        ).write_text(json.dumps(manifest, indent=2))
+        target = Path(os.environ.get("DEMO_MANIFEST_PATH", ".local/phase4-demo-accounts.json"))
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(manifest, indent=2))
+        target.chmod(0o600)
     print("Two fictional client journeys, clinical package and sandbox offers prepared")

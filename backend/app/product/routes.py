@@ -19,6 +19,7 @@ from app.product.models import DiaryEntry, Episode, EpisodeEvent, LabReview
 from app.product.schemas import DiaryInput, EpisodeInput, Review, Transition
 from app.repositories.observations import add_observation
 from app.schemas.inputs import ObservationInput
+from app.services.plan_visibility import visible_plan
 
 router = APIRouter(prefix="/product", tags=["clinical product"])
 DB = Depends(get_db)
@@ -567,6 +568,7 @@ def product_timeline(
         output.extend(
             {"at": getattr(r, timefield), "type": label, "record": encoded(r)}
             for r in db.scalars(stmt.order_by(getattr(model, timefield).desc()).limit(limit))
+            if model is not NutritionPlan or visible_plan(db, user, r)
         )
     output.sort(key=lambda e: e["at"], reverse=True)
     return {

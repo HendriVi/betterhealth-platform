@@ -1,3 +1,5 @@
+> rc2 integration: use generated local synthetic credentials, never the retired fixed password. See [current readiness](backend-integration-rc2-readiness.md).
+
 # Phase 5 frontend/API extension guide
 
 The existing React/TypeScript application and `/api/v1` backend remain one origin. There is no local role switch or local health-record/token cache. Browser mutations obtain the CSRF nonce from `/auth/browser/config`; access/refresh cookies are HttpOnly, Secure for HTTPS synthetic previews/staging/production, and session renewal remains rotating. Native clients use the existing bearer-token endpoints and patient/organization authorization. All errors use the existing error envelope; forms expose pending/error/empty states.
@@ -24,6 +26,6 @@ Care operations also connects the existing biomarker CSV importer, item-value ps
 
 All statistical associations, experimental predictions, reviewed measurements and clinician-approved plans retain their distinct API status fields. Review of an experimental neurophysiological measurement is not validation of a disease biomarker. No subscription, purchase, consent or hypothetical model authorizes autonomous treatment selection.
 
-Demonstration accounts: `synthetic-clinician@example.com`, `synthetic-patient-01@example.com`, `synthetic-patient-02@example.com`, password `SyntheticLocalOnly123!`. They are explicitly fictional and limited to the isolated preview. `phase5_seed.py` creates 30 fictional 14-day histories and a target-40 protocol, with CGM only for the first two cases; absent CGM is not replaced with zero. Buttons for these accounts are suppressed outside sandbox configuration.
+Demonstration accounts: `synthetic-clinician@example.com`, `synthetic-patient-01@example.com`, `synthetic-patient-02@example.com`, password `GENERATED_LOCAL_DEMO_PASSWORD`. They are explicitly fictional and limited to the isolated preview. `phase5_seed.py` creates 30 fictional 14-day histories and a target-40 protocol, with CGM only for the first two cases; absent CGM is not replaced with zero. Buttons for these accounts are suppressed outside sandbox configuration.
 
 Five headless real-API browser journeys cover client logging/persistence, clinician plan approval and patient visibility, external signup/verification/subscription/cancellation with records retained, appointment/weekly pilot exchange, and processed qEEG/psychiatric-response clinical review. Selected desktop/mobile Axe checks passed after scroll regions were made keyboard focusable. These checks do not establish complete manual WCAG coverage, all suppliers/devices, all browser families or visual equivalence to missing approved mockups.

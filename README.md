@@ -24,7 +24,7 @@ uv run python scripts/seed_synthetic.py
 uv run uvicorn app.main:app --host 0.0.0.0 --port 3000 --no-access-log
 ```
 
-Seed once per fresh database. Synthetic clinician login: `synthetic-clinician@example.com`, development-only password `SyntheticLocalOnly123!`. Twenty fictional patient accounts and two contrasting profiles are listed in `documentation/synthetic-manifest.json`. No email is sent in unconfigured development mode. Never seed staging/production or reuse development credentials.
+Seed once per fresh database. Synthetic clinician login: `synthetic-clinician@example.com`, development-only password `GENERATED_LOCAL_DEMO_PASSWORD`. Twenty fictional patient accounts and two contrasting profiles are listed in `documentation/synthetic-manifest.json`. No email is sent in unconfigured development mode. Never seed staging/production or reuse development credentials.
 
 Docker Compose starts API, PostgreSQL, Redis, worker and encrypted S3-compatible storage, with migration/bucket initialization jobs:
 
@@ -74,3 +74,5 @@ Official wearable/CGM OAuth, AI food/voice/PDF extraction, real clinical dataset
 Phase 2 extends this backend with public-data ingestion, dataset/evidence registries, experimental Bayesian/causal modelling, N-of-1 protocols, individual updates, value-of-information, empirical synthesis and `/api/v1/research` endpoints. It includes actual NHANES/Duke training and independent BUT CGM testing. The metabolic panel did not improve the initial NHANES baseline; predictive candidates remain unsuitable for clinical release.
 
 See [Phase 2 reproduction/API guide](documentation/phase2-research.md), [executed numerical results](documentation/phase2-results.md), [clinical roadmap](documentation/phase2-clinical-roadmap.md), [dataset registry](research/registry/datasets.json) and [primary evidence](research/evidence/studies.json). Install `uv sync --frozen --extra ml --extra research` for the optional research environment. Raw human research data are separate from synthetic clinical demonstration cases and are not committed or included in the default application image.
+
+The metabolic backend rc2 is integrated into the existing Phase 5 application. See [integration readiness and verified scope](documentation/backend-integration-rc2-readiness.md) and [generated API](documentation/openapi.json). Clinical activation remains disabled. Source-only distributions exclude private backups, raw datasets, machine credentials and model binaries. Use `PYTHONPATH=backend:. uv run python scripts/build_frontend.py` for ordinary assets; explicitly add `--synthetic-preview` only for isolated fictional accounts.

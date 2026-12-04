@@ -1,0 +1,23 @@
+{
+  "duke-catboost.joblib": {
+    "registry_sha256": "da0fafad99d08810d7417d2f15fa0a887f8bfaf0e8f923e880985bea378e976f",
+    "current_sha256": "81969d454d34c35a2657d8575529da4afe72653c7b153fbdbb9bb12c70d9ac8b",
+    "unchanged_since_verified_preintegration_snapshot": true,
+    "eligible_for_deployment": false,
+    "resolution": "Preserve original bytes and historical manifest; offline curator must reconcile lineage before any use."
+  },
+  "duke-hierarchical.nc": {
+    "registry_sha256": "f3f5cf64fe17e25f3a1c4f219b82bf6e05c13e000f8347723c6f09ae722bd829",
+    "current_sha256": "9711636260967c027a31fb838bb23e9c11b2b0d7883674525a927b663a95359b",
+    "unchanged_since_verified_preintegration_snapshot": true,
+    "eligible_for_deployment": false,
+    "resolution": "Preserve original bytes and historical manifest; offline curator must reconcile lineage before any use."
+  },
+  "nhanes-hierarchical.nc": {
+    "registry_sha256": "fdc6dcfb6b48d0a663351996d31e712e68ab0d62c4921bd6656dfb446fd7631c",
+    "current_sha256": "d3ee3501d359e6257a74e3ecf77f4c2a7fc7f166e215c8b6ec14e891226d6125",
+    "unchanged_since_verified_preintegration_snapshot": true,
+    "eligible_for_deployment": false,
+    "resolution": "Preserve original bytes and historical manifest; offline curator must reconcile lineage before any use."
+  }
+}

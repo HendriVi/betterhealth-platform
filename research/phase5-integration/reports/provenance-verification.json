@@ -1,0 +1,182 @@
+{
+  "generated_at": "2026-12-04T13:34:52.796877+00:00",
+  "datasets": {
+    "duke": {
+      "license": "ODC-By-1.0",
+      "commercial_use": true,
+      "commercial_artifacts_allowed": true,
+      "raw_present": true,
+      "license_file": true,
+      "checksums": {
+        "status": "verified",
+        "files_listed": 130,
+        "files_verified": 34,
+        "listed_not_downloaded": 96,
+        "mismatched": 0,
+        "checksums_file_sha256": "d2cd60ae6dd68e2848b06e9e50dc1f17699881121de5a7d6bd35f69210cfc3eb"
+      },
+      "redistribution_in_backup": true
+    },
+    "but": {
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "commercial_artifacts_allowed": true,
+      "raw_present": true,
+      "license_file": true,
+      "checksums": {
+        "status": "verified",
+        "files_listed": 2498,
+        "files_verified": 133,
+        "listed_not_downloaded": 2365,
+        "mismatched": 0,
+        "checksums_file_sha256": "e340391f80a2aa336e4d3b242eae14a997aed7b914ff35e104b16283a79a86c1"
+      },
+      "redistribution_in_backup": true
+    },
+    "hall": {
+      "license": "CC-BY-4.0",
+      "commercial_use": true,
+      "commercial_artifacts_allowed": true,
+      "raw_present": false,
+      "license_file": null,
+      "checksums": {
+        "status": "absent"
+      },
+      "redistribution_in_backup": true
+    },
+    "cgmacros": {
+      "license": "CC-BY-NC-SA-4.0",
+      "commercial_use": false,
+      "commercial_artifacts_allowed": false,
+      "raw_present": false,
+      "license_file": null,
+      "checksums": {
+        "status": "absent"
+      },
+      "redistribution_in_backup": false
+    }
+  },
+  "population_prior": {
+    "artifact": "population-prior-duke-but-v1",
+    "sha256": "91408dcf9294fc470496104aab232696945abcfab3725427c84d3013902426cb",
+    "recorded_sha256": "91408dcf9294fc470496104aab232696945abcfab3725427c84d3013902426cb",
+    "license": "ODC-By-1.0 AND CC-BY-4.0",
+    "sources": [
+      "but",
+      "duke"
+    ],
+    "excluded": [
+      "cgmacros",
+      "shanghai"
+    ],
+    "allowed_uses": [
+      "research"
+    ],
+    "clinical_use": false,
+    "installed": false,
+    "status": "verified",
+    "problems": []
+  },
+  "swiss_food_composition": {
+    "dataset": "Swiss Food Composition Database V7.1 (FSVO)",
+    "terms": "Free commercial and scientific use subject to acknowledgment (THIRD_PARTY.md)",
+    "attribution": "Swiss Food Composition Database, Federal Food Safety and Veterinary Office FSVO",
+    "present": true,
+    "sha256": "323bae2eecd639d2c3b3bf3797d30b1426ccb0253fb62810f522778b38089196",
+    "status": "verified",
+    "redistribution_in_backup": false,
+    "note": "Project policy: the workbook is not redistributed; re-download from naehrwertdaten.ch and verify the checksum."
+  },
+  "phase2_registered_artifacts": {
+    "manifest_version": "phase2-v1",
+    "clinical_release": false,
+    "artifacts": {
+      "duke-carbohydrate.joblib": {
+        "recorded_sha256": "8f13a50f9e9bd5ff272e53f238d09eb5b51a9d0cbd9bf73978e79710b37b187f",
+        "actual_sha256": "8f13a50f9e9bd5ff272e53f238d09eb5b51a9d0cbd9bf73978e79710b37b187f",
+        "path": "research/artifacts/duke-carbohydrate.joblib",
+        "present": true,
+        "verified": true
+      },
+      "duke-catboost.joblib": {
+        "recorded_sha256": "da0fafad99d08810d7417d2f15fa0a887f8bfaf0e8f923e880985bea378e976f",
+        "actual_sha256": "81969d454d34c35a2657d8575529da4afe72653c7b153fbdbb9bb12c70d9ac8b",
+        "path": "research/artifacts/duke-catboost.joblib",
+        "present": true,
+        "verified": false
+      },
+      "duke-hierarchical.nc": {
+        "recorded_sha256": "f3f5cf64fe17e25f3a1c4f219b82bf6e05c13e000f8347723c6f09ae722bd829",
+        "actual_sha256": "9711636260967c027a31fb838bb23e9c11b2b0d7883674525a927b663a95359b",
+        "path": "research/artifacts/duke-hierarchical.nc",
+        "present": true,
+        "verified": false
+      },
+      "duke-ridge.joblib": {
+        "recorded_sha256": "28509076bb8b1f7a7d2a6119108e0fe032acbce529d79e747987f6d5ec752abd",
+        "actual_sha256": "28509076bb8b1f7a7d2a6119108e0fe032acbce529d79e747987f6d5ec752abd",
+        "path": "research/artifacts/duke-ridge.joblib",
+        "present": true,
+        "verified": true
+      },
+      "duke-xgboost.joblib": {
+        "recorded_sha256": "7789749c7e085b58db4930807e0e215be825d70c2cd9d363637ca66ef0555bde",
+        "actual_sha256": "7789749c7e085b58db4930807e0e215be825d70c2cd9d363637ca66ef0555bde",
+        "path": "research/artifacts/duke-xgboost.joblib",
+        "present": true,
+        "verified": true
+      },
+      "generator.json": {
+        "recorded_sha256": "b58d2fffc670d3b94cbf8604c6b0a008e5d94afff5c222ccdaa51a9ed2097888",
+        "actual_sha256": "b58d2fffc670d3b94cbf8604c6b0a008e5d94afff5c222ccdaa51a9ed2097888",
+        "path": "research/artifacts/generator.json",
+        "present": true,
+        "verified": true
+      },
+      "nhanes-conventional.joblib": {
+        "recorded_sha256": "c626bae39dabf70efdbfe4f7126ee1f2f536ffa918c5f5285664947a38b4a92d",
+        "actual_sha256": "c626bae39dabf70efdbfe4f7126ee1f2f536ffa918c5f5285664947a38b4a92d",
+        "path": "research/artifacts/nhanes-conventional.joblib",
+        "present": true,
+        "verified": true
+      },
+      "nhanes-hierarchical.nc": {
+        "recorded_sha256": "fdc6dcfb6b48d0a663351996d31e712e68ab0d62c4921bd6656dfb446fd7631c",
+        "actual_sha256": "d3ee3501d359e6257a74e3ecf77f4c2a7fc7f166e215c8b6ec14e891226d6125",
+        "path": "research/artifacts/nhanes-hierarchical.nc",
+        "present": true,
+        "verified": false
+      },
+      "nhanes-phenotypes.joblib": {
+        "recorded_sha256": "791b64cae7ed87a909e35fb816ff8945663ebd526dc0ab60d4d6824c80d72974",
+        "actual_sha256": "791b64cae7ed87a909e35fb816ff8945663ebd526dc0ab60d4d6824c80d72974",
+        "path": "research/artifacts/nhanes-phenotypes.joblib",
+        "present": true,
+        "verified": true
+      },
+      "nhanes-plus_metabolic.joblib": {
+        "recorded_sha256": "17553a983dd015d539c376305db42bbca7e29d258e7cf968d5af89e02432feae",
+        "actual_sha256": "17553a983dd015d539c376305db42bbca7e29d258e7cf968d5af89e02432feae",
+        "path": "research/artifacts/nhanes-plus_metabolic.joblib",
+        "present": true,
+        "verified": true
+      }
+    },
+    "note": "Phase-2 research models; registered but not deployed. Absent artifacts are reported, not reconstructed."
+  },
+  "commercially_usable_datasets": [
+    "but",
+    "duke",
+    "hall"
+  ],
+  "non_commercial_datasets": [
+    "cgmacros"
+  ],
+  "notice": "Verifies recorded licences and checksums; not legal advice. Commercial deployment needs legal review (documentation/metabolic-intelligence-data-rights.md).",
+  "status": "failed",
+  "failures": [
+    "phase2_artifact:duke-catboost.joblib",
+    "phase2_artifact:duke-hierarchical.nc",
+    "phase2_artifact:nhanes-hierarchical.nc"
+  ]
+}

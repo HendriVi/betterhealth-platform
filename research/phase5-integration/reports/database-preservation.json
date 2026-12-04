@@ -1,0 +1,624 @@
+{
+  "databases": [
+    {
+      "database": "betterhealth.db",
+      "old_heads": [
+        "851a8f258be8"
+      ],
+      "new_heads": [
+        "769654dbb045"
+      ],
+      "preexisting_tables_verified": 73,
+      "new_tables": 8,
+      "original_row_values_and_counts_match": true,
+      "sqlite_integrity": "ok",
+      "isolated_copy_upgrade_and_no_drift": "passed",
+      "live_upgrade_and_no_drift": "passed",
+      "table_digests": {
+        "foods": {
+          "rows": 1217,
+          "sha256": "43b8ac80011b2abbf8264143039e6e1204eb1f999eb203707b8f9c46f33540e2"
+        },
+        "organizations": {
+          "rows": 12,
+          "sha256": "1679cc5782caff3370bea454bd389a965603abecd941edd870c35fccb684d836"
+        },
+        "role_permissions": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "nutrients": {
+          "rows": 16766,
+          "sha256": "4fb6272d3bf055629c910144770b93520f4a741167383e6011b99458c5f16332"
+        },
+        "recipes": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "users": {
+          "rows": 33,
+          "sha256": "b0f5dd7618de620c8725c5733d125e45b35b8e7e537bda6f27d8e9d851b9371d"
+        },
+        "action_tokens": {
+          "rows": 11,
+          "sha256": "648bd28d8a14b492d6a24faeaf27292ea19546c7c6195aaa21762d0a90e3d42b"
+        },
+        "model_versions": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "patients": {
+          "rows": 31,
+          "sha256": "cb739ab9730ba3cfbdd29bc3752cc75cc141027eac29c294834195fa582e367b"
+        },
+        "recipe_ingredients": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "sessions": {
+          "rows": 45,
+          "sha256": "a2a9a151f022000d7b6cfbc210691d8d6d4bf4e4e66169574a5437f67d4f7186"
+        },
+        "analyses": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "assessments": {
+          "rows": 280,
+          "sha256": "fb0ced0b69d1a23b2f1a2f1d6b9315d1bbf33a3965e6622c47e4fb332b9dfd4b"
+        },
+        "assignments": {
+          "rows": 20,
+          "sha256": "d66baff47f88174b9792e084606ffdbf63f76dbf941fc6498d229093200cca74"
+        },
+        "audit_logs": {
+          "rows": 349,
+          "sha256": "c17dd0cc99295d6ee30b06e25d0a2f377c0ad93baae5a0115bc0727e60e3ed3e"
+        },
+        "consents": {
+          "rows": 51,
+          "sha256": "247bdb3ce009bf3f98578f73a2f7968f3730d96a90035957cbb4225a2dddb4b3"
+        },
+        "jobs": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "meals": {
+          "rows": 851,
+          "sha256": "fb3bd80a1469edb055799f8ad790dad4b8445c69e178034ffd712eaad35b233e"
+        },
+        "medical_history": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "medications": {
+          "rows": 11,
+          "sha256": "2a1fd2b9093f0bace4103e7ea44c6b28e8e60393adffc0751014c6e6e55d2ebc"
+        },
+        "microbiome_samples": {
+          "rows": 20,
+          "sha256": "db2f717f292e4ec397529109dd24eff79414cad90cb85195d91139f8fa382c1c"
+        },
+        "nutrition_plans": {
+          "rows": 10,
+          "sha256": "c0c153a7b365ebbbb3c7946851a52034e589932d49a37315f4195522438cde84"
+        },
+        "observations": {
+          "rows": 81619,
+          "sha256": "6f32f3f444104e44897caa12e4be58ffc4dbefa3e25f0611a9a4c35657692189"
+        },
+        "onboarding": {
+          "rows": 20,
+          "sha256": "2e9b6d40b8dd90ab43647d701e95fe562bbf77bb99eb47aee72ac99d806a9b83"
+        },
+        "sensors": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "treatments": {
+          "rows": 23,
+          "sha256": "d34cfcca7c405fe389c39023d1746a3b28c2112b9826183d04df6d7bad1497d0"
+        },
+        "uploads": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "clinical_approvals": {
+          "rows": 10,
+          "sha256": "9fe3286d58cf2fad9edd4cfd000c4351dbdc2e3a288cbeaf5faf43fb0d0fd33c"
+        },
+        "escalations": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "glucose_readings": {
+          "rows": 80660,
+          "sha256": "3a8577b80fd91ae2084ea30937e58c517f962f927a4521de064c67946339aab3"
+        },
+        "lab_results": {
+          "rows": 60,
+          "sha256": "dc517ecad397c4158b291d7e8937748d4b535009f81125fc2102afe263a61f8e"
+        },
+        "meal_items": {
+          "rows": 851,
+          "sha256": "135a03f8702cdac9b0bc0a672dfd7392bf1d3ea9d7edbca49c21cab996467755"
+        },
+        "microbiome_features": {
+          "rows": 40,
+          "sha256": "b74081a8bd2a967bf2498f4b97d25f90f3ae2557232329ac6e68f5a5cb824faf"
+        },
+        "outcomes": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "predictions": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "evidence_studies": {
+          "rows": 12,
+          "sha256": "e2c503f704f05e65e24c4a5cd4473b7e3066fa24141837ca8f3b6852ef5bf978"
+        },
+        "research_datasets": {
+          "rows": 14,
+          "sha256": "74c806cde199f63bdde6e88b28a2364bb0aa1b986b0e99ed709182db44123be9"
+        },
+        "evidence_estimates": {
+          "rows": 13,
+          "sha256": "39f49cd4f36fa76e391f7b235315a790c3f3d09e1768a9158c3738a69f589738"
+        },
+        "research_cohorts": {
+          "rows": 4,
+          "sha256": "42cb216362a7d2f6a46ff9d63a56b6d7356d36f8e26824ef2e8578f51f58dd2b"
+        },
+        "individual_bayesian_beliefs": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "n_of_1_experiments": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "research_hypotheses": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "research_recommendations": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "individual_belief_updates": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "research_runs": {
+          "rows": 4,
+          "sha256": "1c3bedeb6ad83a7f4fe7d27a6df57daf997ebac0922eb26fa7e89571aa5dbb86"
+        },
+        "learning_snapshots": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "adaptive_meal_states": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "brain_formulations": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "learning_candidates": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "adaptive_meal_updates": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "learning_members": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "model_deployments": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "model_drift_events": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "neuro_recordings": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "commerce_offers": {
+          "rows": 2,
+          "sha256": "8cdf15c781f0982451a0b84c75e42b30cb83fcac5b2e684cf440ff3d3a12ed85"
+        },
+        "commerce_webhook_receipts": {
+          "rows": 10,
+          "sha256": "1ac3b290c9a83ae3af88a187ff77bf4d9c9db394640606e956477ec566825f2e"
+        },
+        "care_diary": {
+          "rows": 23,
+          "sha256": "818814921777b9e82fbb6b82795b0b1b3e78376d7ec1f438d46542017a801646"
+        },
+        "care_episodes": {
+          "rows": 2,
+          "sha256": "d70c4fb361ae0f22fb7291e16abee94853b6f25c89235dff58c012df099f2bd9"
+        },
+        "commerce_checkouts": {
+          "rows": 10,
+          "sha256": "298169bb1e77510dc5192e7a8b8f770d7debd4f5ee91d234608e449a20e5502e"
+        },
+        "care_episode_events": {
+          "rows": 4,
+          "sha256": "275aab3ed039130a422fae3dbbfcd640865d1657e7fd756fb10d76065d2c6a69"
+        },
+        "care_lab_reviews": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "commerce_entitlements": {
+          "rows": 11,
+          "sha256": "ea72aac1c172afce08dd5c6fa54f18fa7e1e361c9af8da8035ad80d5987bf9a9"
+        },
+        "diagnostic_orders": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "diagnostic_order_events": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "care_sites": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "audit_checkpoints": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pilot_protocols": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "care_referrals": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pilot_enrollments": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "commerce_invoices": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "payment_attempts": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pilot_visits": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "appointment_requests": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    {
+      "database": "betterhealth-phase5-synthetic-review.db",
+      "old_heads": [
+        "851a8f258be8"
+      ],
+      "new_heads": [
+        "769654dbb045"
+      ],
+      "preexisting_tables_verified": 73,
+      "new_tables": 8,
+      "original_row_values_and_counts_match": true,
+      "sqlite_integrity": "ok",
+      "isolated_copy_upgrade_and_no_drift": "passed",
+      "live_upgrade_and_no_drift": "passed",
+      "table_digests": {
+        "foods": {
+          "rows": 1217,
+          "sha256": "7c20df4323e1a285f920a14f0e6790d4249c2559608bab09e7dc61ea2e6401a5"
+        },
+        "organizations": {
+          "rows": 4,
+          "sha256": "ef5c23c883341c67c6a6bd735ca9ad27b3fd6c0c8b1b45a3d0ab9e2a36008576"
+        },
+        "role_permissions": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "nutrients": {
+          "rows": 16766,
+          "sha256": "2a850ee93b920ccc8dad56d154c77882fb498a33f479e9378f3c6e84749b5bac"
+        },
+        "recipes": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "users": {
+          "rows": 35,
+          "sha256": "82eff6d3edaf740d8868a7a1de7430a1f1fd872b80c30c4f9bdc172e3ff24e90"
+        },
+        "action_tokens": {
+          "rows": 3,
+          "sha256": "09720dda90b64351a9df3c3b4cf7a8136d5e54443d46be9a4b776d3003fef493"
+        },
+        "model_versions": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "patients": {
+          "rows": 33,
+          "sha256": "04105d7680877ac35604e4bcc8c658fdf8080c0d6eadb7afa88d726cadcde48f"
+        },
+        "recipe_ingredients": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "sessions": {
+          "rows": 20,
+          "sha256": "9759386eddef7d48b653b855752b1415f3293f69405bdcf3ba969785d018425e"
+        },
+        "analyses": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "assessments": {
+          "rows": 423,
+          "sha256": "b6c7d21ce6941777ed012bbf19fcb0e7b5f138b52aef5a6ea3fde5e6e0102cd2"
+        },
+        "assignments": {
+          "rows": 30,
+          "sha256": "65c95e20f9f393ca31602aa6153aed0ecd21e8fe5510da8717fefed0d5f436cf"
+        },
+        "audit_logs": {
+          "rows": 175,
+          "sha256": "b059ce23e21f5bda514391cd02830cf46cd44b0569b9375b46f195a56c5a8087"
+        },
+        "consents": {
+          "rows": 63,
+          "sha256": "4ff761a0eae395b5d6b3cd6a90bbe686c7e9321582d59a43a96d52ff699678e3"
+        },
+        "jobs": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "meals": {
+          "rows": 1263,
+          "sha256": "b06b7a4fdc42015acdd7573578ede9d39615ac75ef3d876dd68d4a7827c62a96"
+        },
+        "medical_history": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "medications": {
+          "rows": 3,
+          "sha256": "6508768ca0882d8f0509bde5e861af3eb475fb221f12bac0151790a566fc4cb6"
+        },
+        "microbiome_samples": {
+          "rows": 30,
+          "sha256": "bb1d5c98bb1dde31867d19fd03d600e1874af3fa6992b78ea4543437c1b43954"
+        },
+        "nutrition_plans": {
+          "rows": 4,
+          "sha256": "7f14e67791e06968739ca563842cf1cd7cd99d8237b90861d4a220410bc0e5bd"
+        },
+        "observations": {
+          "rows": 9431,
+          "sha256": "fd16b798f4fe6674d776db58a3758b161cfcb56ebe586b1fddd7b61a0eee7b60"
+        },
+        "onboarding": {
+          "rows": 30,
+          "sha256": "98f0d9bb7b0b8d71283c2d737b4cd556e1b3d6f7f5e4778e749c6521c355130b"
+        },
+        "sensors": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "treatments": {
+          "rows": 36,
+          "sha256": "ec781e2bf48798f5db46f8641ff6a3b85edcb3b8c10c0370f36823740cd089db"
+        },
+        "uploads": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "clinical_approvals": {
+          "rows": 4,
+          "sha256": "6f25f65a0ea5897a8f62226e0f60bab07c21daef4f97d49499f52b69234382a1"
+        },
+        "escalations": {
+          "rows": 3,
+          "sha256": "c5b93d2e43830ca903bf20d51e2e91958840097fac11b512260c24626ac7cbf8"
+        },
+        "glucose_readings": {
+          "rows": 8066,
+          "sha256": "0c2ce48375816bc76e391680f50a3e49e31815800c72ef84134cc95a20f9f6ff"
+        },
+        "lab_results": {
+          "rows": 90,
+          "sha256": "edaab62a4821a5d77a8a1ea200f8017dd33cf504035b64d04e2d84f9a100e0a9"
+        },
+        "meal_items": {
+          "rows": 1263,
+          "sha256": "b2723201ce508933e32cfe599b77d1b704d956d0830b994dcf6880b154fb5474"
+        },
+        "microbiome_features": {
+          "rows": 60,
+          "sha256": "8c50016b7f80d1a42bd854624044040b2a481549343e6385979ab5302712c0fe"
+        },
+        "outcomes": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "predictions": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "evidence_studies": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "research_datasets": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "evidence_estimates": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "research_cohorts": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "individual_bayesian_beliefs": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "n_of_1_experiments": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "research_hypotheses": {
+          "rows": 6,
+          "sha256": "464eed003ff506dd5d7e84fbcdc957440d6f89b23bf23f7c2de7ed81f886dca4"
+        },
+        "research_recommendations": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "individual_belief_updates": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "research_runs": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "learning_snapshots": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "adaptive_meal_states": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "brain_formulations": {
+          "rows": 3,
+          "sha256": "bc791c3b767c5119d1380b3047de42d3e28a529c76c5e4f7837420fd35597e14"
+        },
+        "learning_candidates": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "adaptive_meal_updates": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "learning_members": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "model_deployments": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "model_drift_events": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "neuro_recordings": {
+          "rows": 9,
+          "sha256": "6988c7871a55ee19f48563a44bfc1814aaa25ddca43ffc819cd233904eca7eb8"
+        },
+        "commerce_offers": {
+          "rows": 5,
+          "sha256": "9aff5fbba4ce28f36f614e73398d7cb80469a448ab514a617d9bcf48633f0dcd"
+        },
+        "commerce_webhook_receipts": {
+          "rows": 3,
+          "sha256": "8d55fd3b813ced62f1a2f06170cb5f3e5fbb8ec868438fd53b0e90d99daf1cc1"
+        },
+        "care_diary": {
+          "rows": 6,
+          "sha256": "9dcc2175d872ee6a828ae45510aad92991d4f543ecc0e681287aaa5d2895e49f"
+        },
+        "care_episodes": {
+          "rows": 2,
+          "sha256": "3bb300289d7320edc8b848b1726a9b704b7d5e5c782a3b6818b19824646a698d"
+        },
+        "commerce_checkouts": {
+          "rows": 3,
+          "sha256": "6db2f21ca7a1e08f890f31035fbbabca23c90e9a42130d972b8e11b4cc8db5e1"
+        },
+        "care_episode_events": {
+          "rows": 3,
+          "sha256": "09e94f3098f19c3a21452eef77303ae8103830f4659d8e53cdc4bc287576d621"
+        },
+        "care_lab_reviews": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "commerce_entitlements": {
+          "rows": 4,
+          "sha256": "3b8d85a0aba02af8ee5eaf958212d180663021bb5f5430ca0494b92c29495772"
+        },
+        "diagnostic_orders": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "diagnostic_order_events": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "care_sites": {
+          "rows": 1,
+          "sha256": "61a6685fc8f2990d55c228b43f68682ffe3de910b2598a3090245fc870c48bd3"
+        },
+        "audit_checkpoints": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pilot_protocols": {
+          "rows": 1,
+          "sha256": "910ac254bc6444f7fb5e9fcd4ddeb143c85b47054927a19ef0eba7779347ac6b"
+        },
+        "care_referrals": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pilot_enrollments": {
+          "rows": 30,
+          "sha256": "3149b59f04a4ad6ea4f1c96a1192859100c8cf31a445fb5433ab8b9245ecbc03"
+        },
+        "commerce_invoices": {
+          "rows": 3,
+          "sha256": "eb60b1348cded223c4804c08d49894cd21f6363481c1ed4bd41303c5380ff836"
+        },
+        "payment_attempts": {
+          "rows": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pilot_visits": {
+          "rows": 93,
+          "sha256": "74a64ffc3d16a867779159b28132d83af98bef97440c614528f9a886a9c3e0c3"
+        },
+        "appointment_requests": {
+          "rows": 3,
+          "sha256": "1db83c2c18aa12bd5817b8043cfdc71dc82c73712a3a6a9efa5834b5f33058b7"
+        }
+      }
+    }
+  ],
+  "applied_revisions_renumbered": false,
+  "merge_revision": "769654dbb045"
+}

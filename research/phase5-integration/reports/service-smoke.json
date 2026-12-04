@@ -1,0 +1,23 @@
+{
+  "synthetic_only": true,
+  "ready": {
+    "status": "ready",
+    "clinical_activation": false,
+    "profile": "synthetic_review",
+    "dependencies_checked": [
+      "database",
+      "redis",
+      "object_storage"
+    ]
+  },
+  "patient_isolation": "passed",
+  "real_queue_persisted_report": "passed",
+  "real_object_upload": "passed",
+  "unscanned_download_blocked": "passed",
+  "missing_scanner_fail_closed": "passed",
+  "data_export": "passed",
+  "signed_audit_checkpoint": "passed",
+  "external_audit_anchoring": false,
+  "real_payment_test": false,
+  "clinical_validation": false
+}

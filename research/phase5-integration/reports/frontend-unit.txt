@@ -1,0 +1,16 @@
+
+> betterhealth-client@0.4.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /workspace/betterhealth-platform/frontend
+
+
+ Test Files  3 passed (3)
+      Tests  6 passed (6)
+   Start at  13:31:30
+   Duration  3.81s (environment 82%, import 7%, tests 6%, transform 5%)
+
+Environment  jsdom was created 3 times · 2.77s total, 82% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments

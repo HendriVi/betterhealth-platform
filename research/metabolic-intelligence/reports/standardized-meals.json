@@ -1,0 +1,360 @@
+{
+  "generated_at": "2026-12-03T18:38:03.318775+00:00",
+  "dataset": {
+    "dataset": "Hall et al. 2018 Glucotypes, PLoS Biol 16(7):e2005143, supporting information",
+    "license": "CC-BY-4.0",
+    "commercial_use": true,
+    "derived_models": "Permitted with attribution and indication of changes (CC BY 4.0 s.3)",
+    "attribution": "Hall H, Perelman D, Breschi A, et al. Glucotypes reveal new patterns of glucose dysregulation. PLoS Biol 2018;16(7):e2005143. CC BY 4.0. Changes: meal-level responses derived; no raw data redistributed."
+  },
+  "target": "iauc-v1-premeal15min-positive-linear-maxgap15",
+  "characterisation": {
+    "n_subjects": 30,
+    "n_meals": 176,
+    "status_counts": {
+      "ok": 150,
+      "insufficient_coverage": 22,
+      "insufficient_data": 4
+    },
+    "fraction_scorable_v1": 0.8522727272727273,
+    "iauc_by_meal": {
+      "standardized:Bar": {
+        "n": 49,
+        "median": 109.67498603264109,
+        "iqr": [
+          65.90558435359799,
+          178.98569224450836
+        ]
+      },
+      "standardized:CF": {
+        "n": 50,
+        "median": 160.65700236427614,
+        "iqr": [
+          70.28050110443886,
+          263.73816771772044
+        ]
+      },
+      "standardized:PB": {
+        "n": 51,
+        "median": 62.33280793863987,
+        "iqr": [
+          29.94690289342363,
+          111.21691242347026
+        ]
+      }
+    },
+    "timestamp_confidence_on_recorded_meal_starts": {
+      "high": 0.665,
+      "low": 0.324,
+      "medium": 0.011
+    },
+    "timestamp_confidence_reasons": {
+      "high: rise begins within the expected 0-35 min": 117,
+      "low: no glucose rise after a carbohydrate-containing meal (timing, portion or logging may be wrong)": 29,
+      "low: glucose rose before the logged time (logged late or earlier intake)": 21,
+      "low: rise begins >50 min after the logged time (logged early?)": 7,
+      "medium: rise begins later than expected": 2
+    },
+    "onset_minutes_median": 5.0,
+    "onset_minutes_iqr": [
+      0.0,
+      20.0
+    ],
+    "participants": {
+      "diagnosis_counts": {
+        "non-diabetic": 20,
+        "pre-diabetic": 7,
+        "diabetic": 3
+      }
+    },
+    "note": "Meal starts were set by the study protocol, so 'low' timestamp confidence here estimates how often quality-v1 flags a correctly timed meal (false-alarm rate)."
+  },
+  "reproducibility": {
+    "all_meals": {
+      "n_groups": 60,
+      "n_meals": 120,
+      "icc1": 0.7046211496141808,
+      "median_cv_percent": 44.19204523790795,
+      "fraction_reproducible": 0.43333333333333335,
+      "pooled_within_sd": 72.9899870839152
+    },
+    "excluding_low_timestamp_confidence": {
+      "n_groups": 33,
+      "n_meals": 66,
+      "icc1": 0.5298181543282526,
+      "median_cv_percent": 33.37340845511828,
+      "fraction_reproducible": 0.5757575757575758,
+      "pooled_within_sd": 66.68120282120118
+    }
+  },
+  "reproducibility_by_meal": {
+    "standardized:Bar": {
+      "n_groups": 19,
+      "n_meals": 38,
+      "icc1": 0.32647554788329597,
+      "median_cv_percent": 51.91805463660038,
+      "fraction_reproducible": 0.42105263157894735,
+      "pooled_within_sd": 91.91606535932603
+    },
+    "standardized:CF": {
+      "n_groups": 20,
+      "n_meals": 40,
+      "icc1": 0.8380868777987447,
+      "median_cv_percent": 33.63324050972108,
+      "fraction_reproducible": 0.55,
+      "pooled_within_sd": 68.75362923454733
+    },
+    "standardized:PB": {
+      "n_groups": 21,
+      "n_meals": 42,
+      "icc1": 0.34772267517439304,
+      "median_cv_percent": 52.040502547259564,
+      "fraction_reproducible": 0.3333333333333333,
+      "pooled_within_sd": 55.45842022912573
+    }
+  },
+  "personal_ranking": {
+    "n_subjects_with_all_six_scorable": 10,
+    "population_order_lowest_to_highest": [
+      "standardized:PB",
+      "standardized:Bar",
+      "standardized:CF"
+    ],
+    "kendall_tau_replicate1_vs_2_median": 0.33333333333333337,
+    "lowest_response_meal_agreement": {
+      "personal_replicate1": 0.6,
+      "population_ranking": 0.6,
+      "difference_ci95": [
+        -0.5,
+        0.5
+      ],
+      "chance": 0.3333333333333333
+    },
+    "highest_response_meal_agreement": {
+      "personal_replicate1": 0.5,
+      "population_ranking": 0.3,
+      "difference_ci95": [
+        -0.1,
+        0.6
+      ],
+      "chance": 0.3333333333333333
+    },
+    "pairwise_order_agreement": {
+      "personal_replicate1": 0.6666666666666666,
+      "population_ranking": 0.6333333333333333,
+      "difference_ci95": [
+        -0.23333333333333334,
+        0.30000000000000004
+      ],
+      "chance": 0.5
+    }
+  },
+  "second_replicate_prediction": {
+    "n_queries": 76,
+    "n_subjects": 29,
+    "commercial-prior-personalised": {
+      "answered_fraction": 0.07894736842105263,
+      "n_answered": 6,
+      "mae": 57.797589426607495,
+      "interval_coverage": 1.0,
+      "vs_individual-mean-v1": {
+        "n": 6,
+        "mae_difference": 2.555225595796673,
+        "ci95_subject_bootstrap": [
+          -27.565364357657657,
+          41.69010469305655
+        ]
+      },
+      "vs_population-meal-mean": {
+        "n": 6,
+        "mae_difference": -2.4465579865835116,
+        "ci95_subject_bootstrap": [
+          -31.577384571097944,
+          24.594656076039183
+        ]
+      }
+    },
+    "commercial-prior-population": {
+      "answered_fraction": 0.6710526315789473,
+      "n_answered": 51,
+      "mae": 97.20432817158758,
+      "interval_coverage": null,
+      "vs_individual-mean-v1": {
+        "n": 30,
+        "mae_difference": 17.92627338437423,
+        "ci95_subject_bootstrap": [
+          -12.692368487321552,
+          46.08850643674986
+        ]
+      },
+      "vs_population-meal-mean": {
+        "n": 51,
+        "mae_difference": -0.7569150808535928,
+        "ci95_subject_bootstrap": [
+          -15.951030315171993,
+          15.37158556544093
+        ]
+      }
+    },
+    "individual-auto-v1": {
+      "answered_fraction": 0.5657894736842105,
+      "n_answered": 43,
+      "mae": 72.17526747984691,
+      "interval_coverage": 0.8604651162790697,
+      "vs_individual-mean-v1": {
+        "n": 43,
+        "mae_difference": 0.0,
+        "ci95_subject_bootstrap": [
+          0.0,
+          0.0
+        ]
+      },
+      "vs_population-meal-mean": {
+        "n": 43,
+        "mae_difference": -16.736083745150143,
+        "ci95_subject_bootstrap": [
+          -37.97454583126045,
+          -0.5391522522182217
+        ]
+      }
+    },
+    "individual-bayes-v1": {
+      "answered_fraction": 0.09210526315789473,
+      "n_answered": 7,
+      "mae": 65.73937896565903,
+      "interval_coverage": 1.0,
+      "vs_individual-mean-v1": {
+        "n": 7,
+        "mae_difference": 9.43759617720376,
+        "ci95_subject_bootstrap": [
+          -8.775523735436737,
+          31.099278341634715
+        ]
+      },
+      "vs_population-meal-mean": {
+        "n": 7,
+        "mae_difference": 13.721544675171504,
+        "ci95_subject_bootstrap": [
+          -10.926599893186458,
+          35.8354496598779
+        ]
+      }
+    },
+    "individual-mean-v1": {
+      "answered_fraction": 0.5657894736842105,
+      "n_answered": 43,
+      "mae": 72.17526747984691,
+      "interval_coverage": 0.8604651162790697,
+      "vs_population-meal-mean": {
+        "n": 43,
+        "mae_difference": -16.736083745150143,
+        "ci95_subject_bootstrap": [
+          -37.97454583126045,
+          -0.5391522522182217
+        ]
+      }
+    },
+    "individual-ridge-v1": {
+      "answered_fraction": 0.0,
+      "n_answered": 0
+    },
+    "population-meal-mean": {
+      "answered_fraction": 1.0,
+      "n_answered": 76,
+      "mae": 84.10657538851022,
+      "interval_coverage": 0.881578947368421,
+      "vs_individual-mean-v1": {
+        "n": 43,
+        "mae_difference": 16.736083745150143,
+        "ci95_subject_bootstrap": [
+          0.5391522522182188,
+          37.97454583126045
+        ]
+      }
+    },
+    "repeated-meal-v1": {
+      "answered_fraction": 0.5,
+      "n_answered": 38,
+      "mae": 83.0594245128317,
+      "interval_coverage": 0.8157894736842105,
+      "vs_individual-mean-v1": {
+        "n": 38,
+        "mae_difference": 5.066037319769206,
+        "ci95_subject_bootstrap": [
+          -14.157611093584167,
+          23.47673055922351
+        ]
+      },
+      "vs_population-meal-mean": {
+        "n": 38,
+        "mae_difference": -6.209286335739399,
+        "ci95_subject_bootstrap": [
+          -27.87077049660973,
+          14.39797847059334
+        ]
+      }
+    },
+    "sequential-kalman-v1": {
+      "answered_fraction": 0.09210526315789473,
+      "n_answered": 7,
+      "mae": 61.29178768919913,
+      "interval_coverage": 1.0,
+      "vs_individual-mean-v1": {
+        "n": 7,
+        "mae_difference": 4.990004900743864,
+        "ci95_subject_bootstrap": [
+          -5.770829764891675,
+          15.722931584215702
+        ]
+      },
+      "vs_population-meal-mean": {
+        "n": 7,
+        "mae_difference": 9.273953398711608,
+        "ci95_subject_bootstrap": [
+          -25.36572664550693,
+          40.82673890686887
+        ]
+      }
+    },
+    "similar-meal-v1": {
+      "answered_fraction": 0.5526315789473685,
+      "n_answered": 42,
+      "mae": 74.83217980127245,
+      "interval_coverage": 0.8095238095238095,
+      "vs_individual-mean-v1": {
+        "n": 42,
+        "mae_difference": 1.2777741243596208,
+        "ci95_subject_bootstrap": [
+          -15.562187447367277,
+          18.18024626295244
+        ]
+      },
+      "vs_population-meal-mean": {
+        "n": 42,
+        "mae_difference": -14.61328588106507,
+        "ci95_subject_bootstrap": [
+          -35.68091493047076,
+          8.89864256377984
+        ]
+      }
+    },
+    "notes": [
+      "Intervals: 90% for individual learners, 5-95% of other people's responses for the population meal mean, 95% for the commercial prior's personalised posterior.",
+      "commercial-prior-personalised needs 5 earlier meals (platform default), so it can only answer the sixth meal of each person."
+    ]
+  },
+  "commercial_prior_external_validation": {
+    "artifact": "population-prior-duke-but-v1",
+    "n_meals": 150,
+    "n_subjects": 30,
+    "mae": 91.21466971052288,
+    "mae_target_mean_oracle": 93.04204573832342,
+    "r2": -0.11486313051730024,
+    "spearman": 0.00030756949870628514,
+    "within_person_spearman_median": 0.2571428571428572,
+    "fraction_out_of_distribution": 0.34,
+    "mean_prediction": 112.79315221837673,
+    "mean_observed": 138.24460128728208
+  },
+  "seconds": 0.8
+}

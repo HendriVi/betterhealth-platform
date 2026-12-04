@@ -1,0 +1,1582 @@
+{
+  "generated_at": "2026-12-03T17:43:48.371988+00:00",
+  "characterization": {
+    "duke": {
+      "license": "ODC-By-1.0",
+      "sensor": "dexcom_g6",
+      "sampling_interval_minutes": {
+        "median_of_subject_medians": 5.0,
+        "range": [
+          5.0,
+          5.0
+        ]
+      },
+      "n_subjects": 15,
+      "n_logged_meals": 705,
+      "logged_meals_per_day": 5.769329127951582,
+      "fraction_scorable_v1": 0.3801418439716312,
+      "status_counts": {
+        "ok": 268,
+        "contaminated_window": 258,
+        "contaminated_previous_meal": 145,
+        "insufficient_data": 27,
+        "insufficient_coverage": 7
+      },
+      "carbohydrate_g": {
+        "median": 32.0,
+        "iqr": [
+          10.6,
+          56.5
+        ]
+      },
+      "energy_kcal_median": 280.0,
+      "fiber_recorded_fraction": 0.8865248226950354,
+      "carbohydrate_integer_fraction": 0.4907801418439716,
+      "meal_hour_median": 13.75,
+      "baseline_glucose_median": 5.744191983660965,
+      "iauc_v1": {
+        "median": 91.52544702155653,
+        "iqr": [
+          28.18030287894091,
+          165.3907576783474
+        ]
+      },
+      "per_person_iauc_per_10g_carb": {
+        "n_persons": 12,
+        "median": 10.74237222737441,
+        "iqr": [
+          0.14060004631898626,
+          14.701114360589365
+        ]
+      },
+      "onset_minutes_after_logged_time": {
+        "median": 7.95,
+        "iqr": [
+          -4.025,
+          16.041666666666668
+        ]
+      },
+      "timestamp_confidence": {
+        "high": 0.455,
+        "low": 0.377,
+        "unverifiable": 0.119,
+        "medium": 0.049
+      },
+      "participants": {
+        "hba1c": {
+          "median": 5.6,
+          "n": 15
+        }
+      },
+      "timestamp_basis": "food-log time_begin (start of eating), arbitrary UTC axis",
+      "nutrition_recording": "MyFitnessPal-style itemised log with fiber"
+    },
+    "but": {
+      "license": "CC-BY-4.0",
+      "sensor": "dexcom_g7",
+      "sampling_interval_minutes": {
+        "median_of_subject_medians": 5.0,
+        "range": [
+          5.0,
+          5.0
+        ]
+      },
+      "n_subjects": 58,
+      "n_logged_meals": 4218,
+      "logged_meals_per_day": 5.380054385856134,
+      "fraction_scorable_v1": 0.26458036984352773,
+      "status_counts": {
+        "contaminated_window": 1966,
+        "ok": 1116,
+        "contaminated_previous_meal": 1054,
+        "insufficient_coverage": 41,
+        "insufficient_data": 41
+      },
+      "carbohydrate_g": {
+        "median": 31.2,
+        "iqr": [
+          14.3,
+          60.0
+        ]
+      },
+      "energy_kcal_median": 268.0,
+      "fiber_recorded_fraction": 0.0,
+      "carbohydrate_integer_fraction": 0.23447131341868183,
+      "meal_hour_median": 14.833333333333334,
+      "baseline_glucose_median": 5.7,
+      "iauc_v1": {
+        "median": 78.0951388888889,
+        "iqr": [
+          31.18256944444444,
+          133.850625
+        ]
+      },
+      "per_person_iauc_per_10g_carb": {
+        "n_persons": 54,
+        "median": 8.755279112837702,
+        "iqr": [
+          5.479030641965517,
+          13.076782836844824
+        ]
+      },
+      "onset_minutes_after_logged_time": {
+        "median": 6.966666666666667,
+        "iqr": [
+          -5.416666666666667,
+          19.983333333333334
+        ]
+      },
+      "timestamp_confidence": {
+        "high": 0.488,
+        "low": 0.378,
+        "unverifiable": 0.099,
+        "medium": 0.034
+      },
+      "participants": {
+        "age": {
+          "median": 23.5,
+          "n": 58
+        },
+        "bmi": {
+          "median": 22.98,
+          "n": 58
+        }
+      },
+      "timestamp_basis": "app entry recorded immediately after consumption (end of eating); dates shifted per participant",
+      "nutrition_recording": "Czech nutrition app (Kalorick\u00e9 tabulky); no fiber; items within 10 min aggregated by source"
+    },
+    "cgmacros": {
+      "license": "CC-BY-NC-SA-4.0",
+      "sensor": "dexcom_g6",
+      "sampling_interval_minutes": {
+        "median_of_subject_medians": 5.0,
+        "range": [
+          5.0,
+          5.0
+        ]
+      },
+      "n_subjects": 45,
+      "n_logged_meals": 1706,
+      "logged_meals_per_day": 3.8593525643241136,
+      "fraction_scorable_v1": 0.720398593200469,
+      "status_counts": {
+        "ok": 1229,
+        "contaminated_window": 250,
+        "contaminated_previous_meal": 185,
+        "insufficient_data": 31,
+        "insufficient_coverage": 11
+      },
+      "carbohydrate_g": {
+        "median": 50.0,
+        "iqr": [
+          24.0,
+          73.0
+        ]
+      },
+      "energy_kcal_median": 448.0,
+      "fiber_recorded_fraction": 0.9994138335287222,
+      "carbohydrate_integer_fraction": 0.9988276670574443,
+      "meal_hour_median": 14.191666666666666,
+      "baseline_glucose_median": 6.604433295223719,
+      "iauc_v1": {
+        "median": 132.90728263644536,
+        "iqr": [
+          49.64424859308923,
+          268.17329144975633
+        ]
+      },
+      "per_person_iauc_per_10g_carb": {
+        "n_persons": 45,
+        "median": 14.458039613146743,
+        "iqr": [
+          8.649101337195935,
+          18.750464535360695
+        ]
+      },
+      "onset_minutes_after_logged_time": {
+        "median": 9.0,
+        "iqr": [
+          0.0,
+          19.0
+        ]
+      },
+      "timestamp_confidence": {
+        "high": 0.599,
+        "low": 0.312,
+        "unverifiable": 0.064,
+        "medium": 0.025
+      },
+      "participants": {
+        "age": {
+          "median": 51.0,
+          "n": 45
+        },
+        "bmi": {
+          "median": 30.03834865,
+          "n": 45
+        },
+        "hba1c": {
+          "median": 5.9,
+          "n": 45
+        }
+      },
+      "timestamp_basis": "meal photograph time (start of eating)",
+      "nutrition_recording": "macros from photographs/labels with fiber"
+    }
+  },
+  "carbohydrate_sensitivity_by_dataset": {
+    "duke": {
+      "iauc_per_10g_carb": 6.9909087609898695,
+      "ci95": [
+        1.3809668829377784,
+        14.590287620950956
+      ],
+      "intercept": 76.30793022997615
+    },
+    "but": {
+      "iauc_per_10g_carb": 6.058704996097881,
+      "ci95": [
+        4.257724879864593,
+        8.260058546713179
+      ],
+      "intercept": 60.028810853537315
+    },
+    "cgmacros": {
+      "iauc_per_10g_carb": 9.537334731194838,
+      "ci95": [
+        6.086970743359147,
+        14.810601681803126
+      ],
+      "intercept": 132.29389002241257
+    }
+  },
+  "timestamp_shift_profiles": {
+    "duke": {
+      "by_shift_minutes": {
+        "-20": {
+          "n_scorable": 266,
+          "iauc_median": 75.48617508963159,
+          "within_person_carb_spearman_median": 0.2546197518125981
+        },
+        "-10": {
+          "n_scorable": 268,
+          "iauc_median": 78.78561676527069,
+          "within_person_carb_spearman_median": 0.326512768136079
+        },
+        "-5": {
+          "n_scorable": 269,
+          "iauc_median": 82.53691637714456,
+          "within_person_carb_spearman_median": 0.35088378076336413
+        },
+        "0": {
+          "n_scorable": 268,
+          "iauc_median": 91.52544702155653,
+          "within_person_carb_spearman_median": 0.3726935281605445
+        },
+        "5": {
+          "n_scorable": 268,
+          "iauc_median": 97.20333699629633,
+          "within_person_carb_spearman_median": 0.4135028935311019
+        },
+        "10": {
+          "n_scorable": 268,
+          "iauc_median": 97.17396854291772,
+          "within_person_carb_spearman_median": 0.4309959404451059
+        },
+        "20": {
+          "n_scorable": 268,
+          "iauc_median": 86.8510265546318,
+          "within_person_carb_spearman_median": 0.4143466427865137
+        }
+      },
+      "shift_maximising_carb_response_coupling": 10,
+      "note": "Descriptive. Positive shift = meal assumed later than logged."
+    },
+    "but": {
+      "by_shift_minutes": {
+        "-20": {
+          "n_scorable": 1110,
+          "iauc_median": 73.62461580086581,
+          "within_person_carb_spearman_median": 0.4357142857142856
+        },
+        "-10": {
+          "n_scorable": 1112,
+          "iauc_median": 78.85111111111114,
+          "within_person_carb_spearman_median": 0.433767602534466
+        },
+        "-5": {
+          "n_scorable": 1111,
+          "iauc_median": 79.97833333333334,
+          "within_person_carb_spearman_median": 0.4316911097770388
+        },
+        "0": {
+          "n_scorable": 1116,
+          "iauc_median": 78.0951388888889,
+          "within_person_carb_spearman_median": 0.4236592728681617
+        },
+        "5": {
+          "n_scorable": 1106,
+          "iauc_median": 76.24444444444445,
+          "within_person_carb_spearman_median": 0.42611239662116224
+        },
+        "10": {
+          "n_scorable": 1115,
+          "iauc_median": 69.03958333333338,
+          "within_person_carb_spearman_median": 0.4196554812924697
+        },
+        "20": {
+          "n_scorable": 1114,
+          "iauc_median": 49.56124999999997,
+          "within_person_carb_spearman_median": 0.24390932436784188
+        }
+      },
+      "shift_maximising_carb_response_coupling": -20,
+      "note": "Descriptive. Positive shift = meal assumed later than logged."
+    },
+    "cgmacros": {
+      "by_shift_minutes": {
+        "-20": {
+          "n_scorable": 1229,
+          "iauc_median": 104.32044636349174,
+          "within_person_carb_spearman_median": 0.25351852583113554
+        },
+        "-10": {
+          "n_scorable": 1230,
+          "iauc_median": 118.61354710121346,
+          "within_person_carb_spearman_median": 0.2853120082717691
+        },
+        "-5": {
+          "n_scorable": 1226,
+          "iauc_median": 126.44583748037476,
+          "within_person_carb_spearman_median": 0.32071265475559174
+        },
+        "0": {
+          "n_scorable": 1229,
+          "iauc_median": 132.90728263644536,
+          "within_person_carb_spearman_median": 0.334088718637154
+        },
+        "5": {
+          "n_scorable": 1231,
+          "iauc_median": 141.96756612758216,
+          "within_person_carb_spearman_median": 0.34639036498414255
+        },
+        "10": {
+          "n_scorable": 1232,
+          "iauc_median": 151.97307444694806,
+          "within_person_carb_spearman_median": 0.3519986293269808
+        },
+        "20": {
+          "n_scorable": 1228,
+          "iauc_median": 153.9572950313202,
+          "within_person_carb_spearman_median": 0.345095585164208
+        }
+      },
+      "shift_maximising_carb_response_coupling": 10,
+      "note": "Descriptive. Positive shift = meal assumed later than logged."
+    }
+  },
+  "transfer_v1_target": {
+    "commercial_only": {
+      "duke->but": {
+        "n_source": 268,
+        "n_target": 1116,
+        "target_mean_oracle_mae": 61.668299945026405,
+        "source_mean_mae": 67.13631211068241,
+        "domain_classifier_auc": 0.5119864387738725,
+        "ridge:raw": {
+          "mae": 64.03983289260763,
+          "r2": -0.04607657226694162,
+          "spearman": 0.4188537794072047,
+          "within_person_spearman_median": 0.4035714285714285
+        },
+        "ridge:log_target": {
+          "mae": 62.96746934175693,
+          "r2": -0.6773057795659634,
+          "spearman": 0.46068344768008557,
+          "within_person_spearman_median": 0.4864957264957265
+        },
+        "ridge:importance_weighted": {
+          "mae": 64.94833713382293,
+          "r2": -0.09317793320406187,
+          "spearman": 0.43411728877559813,
+          "within_person_spearman_median": 0.4285714285714286
+        },
+        "ridge:per_dataset_standardized_inputs": {
+          "mae": 64.664148127626,
+          "r2": -0.08146721502559484,
+          "spearman": 0.42969119758459223,
+          "within_person_spearman_median": 0.39860139860139865
+        },
+        "ridge:raw+few_shot_affine_3_persons": {
+          "mae": 56.67769699039466,
+          "r2": 0.08308817482063023,
+          "spearman": 0.41932291525050636,
+          "within_person_spearman_median": 0.3975723221307631,
+          "mae_constant_from_calibration_persons": 62.5211623003895,
+          "calibration_persons": 3
+        },
+        "ridge:raw+few_shot_affine_5_persons": {
+          "mae": 56.735962200116674,
+          "r2": 0.09048334203559691,
+          "spearman": 0.42074793330626664,
+          "within_person_spearman_median": 0.3975778579526393,
+          "mae_constant_from_calibration_persons": 62.81933406654884,
+          "calibration_persons": 5
+        },
+        "ridge:raw+few_shot_affine_10_persons": {
+          "mae": 55.92560282838365,
+          "r2": 0.10879825830613425,
+          "spearman": 0.4172218546266617,
+          "within_person_spearman_median": 0.39719647107763567,
+          "mae_constant_from_calibration_persons": 62.01932055501952,
+          "calibration_persons": 10
+        },
+        "gbm:raw": {
+          "mae": 62.301494299753905,
+          "r2": -0.08422638574010488,
+          "spearman": 0.37673628722196784,
+          "within_person_spearman_median": 0.35566502463054184
+        },
+        "gbm:log_target": {
+          "mae": 63.8294986034393,
+          "r2": -0.2844509371055488,
+          "spearman": 0.3685861570639063,
+          "within_person_spearman_median": 0.3827895047600031
+        },
+        "gbm:importance_weighted": {
+          "mae": 57.85227108809314,
+          "r2": 0.039025560922149705,
+          "spearman": 0.38538821793687916,
+          "within_person_spearman_median": 0.3651960784313726
+        },
+        "gbm:per_dataset_standardized_inputs": {
+          "mae": 58.41111142471486,
+          "r2": 0.028441227844872685,
+          "spearman": 0.40945371273185144,
+          "within_person_spearman_median": 0.40193071004009645
+        },
+        "gbm:raw+few_shot_affine_3_persons": {
+          "mae": 58.952076736012735,
+          "r2": 0.041099308144362134,
+          "spearman": 0.37865649287625996,
+          "within_person_spearman_median": 0.3600776758320466,
+          "mae_constant_from_calibration_persons": 62.5211623003895,
+          "calibration_persons": 3
+        },
+        "gbm:raw+few_shot_affine_5_persons": {
+          "mae": 59.04125133749275,
+          "r2": 0.04440904294754619,
+          "spearman": 0.37504867122582025,
+          "within_person_spearman_median": 0.3513246808385292,
+          "mae_constant_from_calibration_persons": 62.81933406654884,
+          "calibration_persons": 5
+        },
+        "gbm:raw+few_shot_affine_10_persons": {
+          "mae": 58.09270179430414,
+          "r2": 0.08351227467938897,
+          "spearman": 0.3806728839904044,
+          "within_person_spearman_median": 0.3605839252206992,
+          "mae_constant_from_calibration_persons": 62.01932055501952,
+          "calibration_persons": 10
+        }
+      },
+      "but->duke": {
+        "n_source": 1116,
+        "n_target": 268,
+        "target_mean_oracle_mae": 85.71744183746445,
+        "source_mean_mae": 83.84286783417872,
+        "domain_classifier_auc": 0.5184861980420479,
+        "ridge:raw": {
+          "mae": 74.40286137607823,
+          "r2": 0.09241069018892356,
+          "spearman": 0.42695540176967595,
+          "within_person_spearman_median": 0.4818275910430864
+        },
+        "ridge:log_target": {
+          "mae": 85.84853119107254,
+          "r2": -0.72696690916018,
+          "spearman": 0.42560462933200177,
+          "within_person_spearman_median": 0.4452455084515242
+        },
+        "ridge:importance_weighted": {
+          "mae": 74.10246376770436,
+          "r2": 0.09624435585907287,
+          "spearman": 0.43348855792519286,
+          "within_person_spearman_median": 0.4862726627691912
+        },
+        "ridge:per_dataset_standardized_inputs": {
+          "mae": 75.07455806015047,
+          "r2": 0.07447779253868869,
+          "spearman": 0.4133462057423635,
+          "within_person_spearman_median": 0.4160964514955702
+        },
+        "ridge:raw+few_shot_affine_3_persons": {
+          "mae": 83.8602693702732,
+          "r2": -0.03517624720646182,
+          "spearman": 0.43342606968722813,
+          "within_person_spearman_median": 0.4606479257392891,
+          "mae_constant_from_calibration_persons": 89.49427906745777,
+          "calibration_persons": 3
+        },
+        "ridge:raw+few_shot_affine_5_persons": {
+          "mae": 80.3622491447431,
+          "r2": 0.03254839810874491,
+          "spearman": 0.4181213259278581,
+          "within_person_spearman_median": 0.4487703607257556,
+          "mae_constant_from_calibration_persons": 89.61001939979582,
+          "calibration_persons": 5
+        },
+        "gbm:raw": {
+          "mae": 76.32106380726648,
+          "r2": 0.034428028762595764,
+          "spearman": 0.38414240109985504,
+          "within_person_spearman_median": 0.4168488529014845
+        },
+        "gbm:log_target": {
+          "mae": 77.95646097896301,
+          "r2": -0.06742186061342026,
+          "spearman": 0.4253556064052903,
+          "within_person_spearman_median": 0.42197802197802203
+        },
+        "gbm:importance_weighted": {
+          "mae": 77.17740923039142,
+          "r2": 0.020272784421144996,
+          "spearman": 0.3686686845869416,
+          "within_person_spearman_median": 0.40379120879120883
+        },
+        "gbm:per_dataset_standardized_inputs": {
+          "mae": 76.28170668068884,
+          "r2": 0.034706702506773546,
+          "spearman": 0.38662575140834865,
+          "within_person_spearman_median": 0.42741758241758243
+        },
+        "gbm:raw+few_shot_affine_3_persons": {
+          "mae": 84.99706142779118,
+          "r2": -0.06809039982044451,
+          "spearman": 0.3812169919944467,
+          "within_person_spearman_median": 0.4089377585415755,
+          "mae_constant_from_calibration_persons": 89.49427906745777,
+          "calibration_persons": 3
+        },
+        "gbm:raw+few_shot_affine_5_persons": {
+          "mae": 82.172577556898,
+          "r2": -0.0012317588201896065,
+          "spearman": 0.37587452892920475,
+          "within_person_spearman_median": 0.38843260138279806,
+          "mae_constant_from_calibration_persons": 89.61001939979582,
+          "calibration_persons": 5
+        }
+      }
+    },
+    "research_with_cgmacros": {
+      "cgmacros->duke": {
+        "n_source": 1229,
+        "n_target": 268,
+        "target_mean_oracle_mae": 85.71744183746445,
+        "source_mean_mae": 113.10883320729921,
+        "domain_classifier_auc": 0.7797232308757271,
+        "ridge:raw": {
+          "mae": 112.55068477630049,
+          "r2": -0.4547062406594162,
+          "spearman": 0.3344866076913858,
+          "within_person_spearman_median": 0.19811839387940436
+        },
+        "ridge:log_target": {
+          "mae": 133.73015432503402,
+          "r2": -45.61288319509761,
+          "spearman": 0.46994188714041846,
+          "within_person_spearman_median": 0.39607836881918634
+        },
+        "ridge:importance_weighted": {
+          "mae": 122.57941389321923,
+          "r2": -0.5482479312235684,
+          "spearman": 0.16597821741490568,
+          "within_person_spearman_median": 0.3035008469791079
+        },
+        "ridge:per_dataset_standardized_inputs": {
+          "mae": 109.93310559221678,
+          "r2": -0.3548482518321263,
+          "spearman": 0.25597892270068157,
+          "within_person_spearman_median": 0.2549407114624506
+        },
+        "ridge:raw+few_shot_affine_3_persons": {
+          "mae": 87.7156208272674,
+          "r2": -0.09330467866823329,
+          "spearman": 0.2851484300115459,
+          "within_person_spearman_median": 0.1458947695619575,
+          "mae_constant_from_calibration_persons": 89.49427906745777,
+          "calibration_persons": 3
+        },
+        "ridge:raw+few_shot_affine_5_persons": {
+          "mae": 86.60102709046542,
+          "r2": -0.0891056648554854,
+          "spearman": 0.33010706425801994,
+          "within_person_spearman_median": 0.2286875190406675,
+          "mae_constant_from_calibration_persons": 89.61001939979582,
+          "calibration_persons": 5
+        },
+        "gbm:raw": {
+          "mae": 104.13205582502462,
+          "r2": -0.3086837325117209,
+          "spearman": 0.3826172542848736,
+          "within_person_spearman_median": 0.4160931720621199
+        },
+        "gbm:log_target": {
+          "mae": 82.53718864216135,
+          "r2": 0.031575865266990966,
+          "spearman": 0.5100808708344369,
+          "within_person_spearman_median": 0.508894419650844
+        },
+        "gbm:importance_weighted": {
+          "mae": 113.48591559343988,
+          "r2": -0.5525420218409771,
+          "spearman": 0.4471102367470089,
+          "within_person_spearman_median": 0.4272502713442424
+        },
+        "gbm:per_dataset_standardized_inputs": {
+          "mae": 108.2154073628752,
+          "r2": -0.5502003936104078,
+          "spearman": 0.32179702127197246,
+          "within_person_spearman_median": 0.2905844155844156
+        },
+        "gbm:raw+few_shot_affine_3_persons": {
+          "mae": 86.097389364019,
+          "r2": -0.03333285479058451,
+          "spearman": 0.3352734573420181,
+          "within_person_spearman_median": 0.3512635280613407,
+          "mae_constant_from_calibration_persons": 89.49427906745777,
+          "calibration_persons": 3
+        },
+        "gbm:raw+few_shot_affine_5_persons": {
+          "mae": 82.95058968541292,
+          "r2": 0.02012399244568248,
+          "spearman": 0.3786577436550136,
+          "within_person_spearman_median": 0.41406167939491084,
+          "mae_constant_from_calibration_persons": 89.61001939979582,
+          "calibration_persons": 5
+        }
+      },
+      "cgmacros->but": {
+        "n_source": 1229,
+        "n_target": 1116,
+        "target_mean_oracle_mae": 61.668299945026405,
+        "source_mean_mae": 107.93971602884366,
+        "domain_classifier_auc": 0.7809639214794206,
+        "ridge:raw": {
+          "mae": 115.0680879049738,
+          "r2": -1.7744830039675006,
+          "spearman": 0.24458386833254017,
+          "within_person_spearman_median": 0.21428571428571433
+        },
+        "ridge:log_target": {
+          "mae": 92.3375892642196,
+          "r2": -1.9538246335648162,
+          "spearman": 0.3393571713898193,
+          "within_person_spearman_median": 0.31617647058823534
+        },
+        "ridge:importance_weighted": {
+          "mae": 114.56038359711926,
+          "r2": -1.6077596015732074,
+          "spearman": 0.32100479767289214,
+          "within_person_spearman_median": 0.3614293094369423
+        },
+        "ridge:per_dataset_standardized_inputs": {
+          "mae": 111.31033703186962,
+          "r2": -1.6120945553492194,
+          "spearman": 0.19161797914871265,
+          "within_person_spearman_median": 0.1545663944458224
+        },
+        "ridge:raw+few_shot_affine_3_persons": {
+          "mae": 60.64232999073304,
+          "r2": -0.015785286985279486,
+          "spearman": 0.22691090668098912,
+          "within_person_spearman_median": 0.19743049993760983,
+          "mae_constant_from_calibration_persons": 62.5211623003895,
+          "calibration_persons": 3
+        },
+        "ridge:raw+few_shot_affine_5_persons": {
+          "mae": 61.05064651850734,
+          "r2": -0.004816900922777934,
+          "spearman": 0.22813286289762313,
+          "within_person_spearman_median": 0.1985467278414484,
+          "mae_constant_from_calibration_persons": 62.81933406654884,
+          "calibration_persons": 5
+        },
+        "ridge:raw+few_shot_affine_10_persons": {
+          "mae": 60.19410828210925,
+          "r2": 0.02378310651341459,
+          "spearman": 0.24386661531607715,
+          "within_person_spearman_median": 0.2150623040984933,
+          "mae_constant_from_calibration_persons": 62.01932055501952,
+          "calibration_persons": 10
+        },
+        "gbm:raw": {
+          "mae": 100.1098922486677,
+          "r2": -1.4120453645425557,
+          "spearman": 0.2465422164796172,
+          "within_person_spearman_median": 0.3155844155844156
+        },
+        "gbm:log_target": {
+          "mae": 81.16529443253539,
+          "r2": -0.771502420294935,
+          "spearman": 0.3214447657761476,
+          "within_person_spearman_median": 0.3684210526315789
+        },
+        "gbm:importance_weighted": {
+          "mae": 98.30262085175427,
+          "r2": -1.2689021994092529,
+          "spearman": 0.29008126006238305,
+          "within_person_spearman_median": 0.261904761904762
+        },
+        "gbm:per_dataset_standardized_inputs": {
+          "mae": 103.13807160882817,
+          "r2": -1.710446779008496,
+          "spearman": 0.3077030905416843,
+          "within_person_spearman_median": 0.3314511575381141
+        },
+        "gbm:raw+few_shot_affine_3_persons": {
+          "mae": 60.59923341847866,
+          "r2": -0.009846580039407844,
+          "spearman": 0.21003858780651508,
+          "within_person_spearman_median": 0.26999018904359756,
+          "mae_constant_from_calibration_persons": 62.5211623003895,
+          "calibration_persons": 3
+        },
+        "gbm:raw+few_shot_affine_5_persons": {
+          "mae": 60.81709629039439,
+          "r2": -0.004658233490098632,
+          "spearman": 0.2265721201588013,
+          "within_person_spearman_median": 0.2912065695066783,
+          "mae_constant_from_calibration_persons": 62.81933406654884,
+          "calibration_persons": 5
+        },
+        "gbm:raw+few_shot_affine_10_persons": {
+          "mae": 59.76321867210355,
+          "r2": 0.03434144880120813,
+          "spearman": 0.2511243292008592,
+          "within_person_spearman_median": 0.30979612465034834,
+          "mae_constant_from_calibration_persons": 62.01932055501952,
+          "calibration_persons": 10
+        }
+      },
+      "duke->cgmacros": {
+        "n_source": 268,
+        "n_target": 1229,
+        "target_mean_oracle_mae": 139.4414813627799,
+        "source_mean_mae": 133.7805653740472,
+        "domain_classifier_auc": 0.7810196373705112,
+        "ridge:raw": {
+          "mae": 137.6592974249778,
+          "r2": -0.36299564604509693,
+          "spearman": 0.22525549460154287,
+          "within_person_spearman_median": 0.4526475245020282
+        },
+        "ridge:log_target": {
+          "mae": 198.43659412327355,
+          "r2": -60.39289870221094,
+          "spearman": 0.18068260806892233,
+          "within_person_spearman_median": 0.44068376068376064
+        },
+        "ridge:importance_weighted": {
+          "mae": 139.9247664082086,
+          "r2": -0.4071215492976281,
+          "spearman": 0.2334774477288976,
+          "within_person_spearman_median": 0.4571603459989062
+        },
+        "ridge:per_dataset_standardized_inputs": {
+          "mae": 127.37298776304964,
+          "r2": -0.12690658161689528,
+          "spearman": 0.3132219171262171,
+          "within_person_spearman_median": 0.4942756888605112
+        },
+        "ridge:raw+few_shot_affine_3_persons": {
+          "mae": 145.40435977192422,
+          "r2": -0.16299419749276817,
+          "spearman": 0.1665326163726934,
+          "within_person_spearman_median": 0.3379091716782023,
+          "mae_constant_from_calibration_persons": 143.61835983904288,
+          "calibration_persons": 3
+        },
+        "ridge:raw+few_shot_affine_5_persons": {
+          "mae": 144.19641808755438,
+          "r2": -0.08413906811282797,
+          "spearman": 0.20452208213963982,
+          "within_person_spearman_median": 0.4088941804345144,
+          "mae_constant_from_calibration_persons": 144.6550460299082,
+          "calibration_persons": 5
+        },
+        "ridge:raw+few_shot_affine_10_persons": {
+          "mae": 139.19179509528524,
+          "r2": -0.02179004511100117,
+          "spearman": 0.2262851207987558,
+          "within_person_spearman_median": 0.47333528071672404,
+          "mae_constant_from_calibration_persons": 141.33615435361665,
+          "calibration_persons": 10
+        },
+        "gbm:raw": {
+          "mae": 140.01973469561332,
+          "r2": -0.39586507450488595,
+          "spearman": 0.20989908057083195,
+          "within_person_spearman_median": 0.3288508557457213
+        },
+        "gbm:log_target": {
+          "mae": 154.9613720686608,
+          "r2": -0.6512192999750022,
+          "spearman": 0.16617165291599487,
+          "within_person_spearman_median": 0.3819264278965408
+        },
+        "gbm:importance_weighted": {
+          "mae": 139.54159801632244,
+          "r2": -0.3796959654560721,
+          "spearman": 0.241876223207382,
+          "within_person_spearman_median": 0.3627535760526403
+        },
+        "gbm:per_dataset_standardized_inputs": {
+          "mae": 138.53329288539163,
+          "r2": -0.3565400043111653,
+          "spearman": 0.15762820311515935,
+          "within_person_spearman_median": 0.20649350649350648
+        },
+        "gbm:raw+few_shot_affine_3_persons": {
+          "mae": 142.9650883714566,
+          "r2": -0.09788053894756882,
+          "spearman": 0.13833067136553176,
+          "within_person_spearman_median": 0.20946820181587328,
+          "mae_constant_from_calibration_persons": 143.61835983904288,
+          "calibration_persons": 3
+        },
+        "gbm:raw+few_shot_affine_5_persons": {
+          "mae": 143.64898296707125,
+          "r2": -0.07189269510123439,
+          "spearman": 0.13901241144304988,
+          "within_person_spearman_median": 0.21215448699635991,
+          "mae_constant_from_calibration_persons": 144.6550460299082,
+          "calibration_persons": 5
+        },
+        "gbm:raw+few_shot_affine_10_persons": {
+          "mae": 139.5505387998265,
+          "r2": -0.02204428695835609,
+          "spearman": 0.1763845888692896,
+          "within_person_spearman_median": 0.27408777807981494,
+          "mae_constant_from_calibration_persons": 141.33615435361665,
+          "calibration_persons": 10
+        }
+      },
+      "but->cgmacros": {
+        "n_source": 1116,
+        "n_target": 1229,
+        "target_mean_oracle_mae": 139.4414813627799,
+        "source_mean_mae": 137.21765486832555,
+        "domain_classifier_auc": 0.7806387452572392,
+        "ridge:raw": {
+          "mae": 143.85677333593972,
+          "r2": -0.4994064672771843,
+          "spearman": 0.1480747404299437,
+          "within_person_spearman_median": 0.4182266009852216
+        },
+        "ridge:log_target": {
+          "mae": 223.820357016829,
+          "r2": -172.6269615225258,
+          "spearman": 0.12519281019166223,
+          "within_person_spearman_median": 0.4097321020698797
+        },
+        "ridge:importance_weighted": {
+          "mae": 145.35074570058376,
+          "r2": -0.5146132796957978,
+          "spearman": 0.09875110207059844,
+          "within_person_spearman_median": 0.36157635467980287
+        },
+        "ridge:per_dataset_standardized_inputs": {
+          "mae": 132.4765530054404,
+          "r2": -0.2592121736153037,
+          "spearman": 0.20182081109277705,
+          "within_person_spearman_median": 0.4527553098086091
+        },
+        "ridge:raw+few_shot_affine_3_persons": {
+          "mae": 144.2317352820739,
+          "r2": -0.14272895115343998,
+          "spearman": 0.047169500178031815,
+          "within_person_spearman_median": 0.14260760941394884,
+          "mae_constant_from_calibration_persons": 143.61835983904288,
+          "calibration_persons": 3
+        },
+        "ridge:raw+few_shot_affine_5_persons": {
+          "mae": 144.58082329722095,
+          "r2": -0.09881891175097965,
+          "spearman": 0.04557724753552352,
+          "within_person_spearman_median": 0.13846081042602626,
+          "mae_constant_from_calibration_persons": 144.6550460299082,
+          "calibration_persons": 5
+        },
+        "ridge:raw+few_shot_affine_10_persons": {
+          "mae": 140.45254913123728,
+          "r2": -0.04661890996399006,
+          "spearman": 0.09005889332283759,
+          "within_person_spearman_median": 0.29039843174599544,
+          "mae_constant_from_calibration_persons": 141.33615435361665,
+          "calibration_persons": 10
+        },
+        "gbm:raw": {
+          "mae": 141.69898949753534,
+          "r2": -0.4390754663762506,
+          "spearman": 0.16687670079565667,
+          "within_person_spearman_median": 0.38345291242050783
+        },
+        "gbm:log_target": {
+          "mae": 152.37641268442135,
+          "r2": -0.6213531848697575,
+          "spearman": 0.14144621797756832,
+          "within_person_spearman_median": 0.39112105978761147
+        },
+        "gbm:importance_weighted": {
+          "mae": 139.3895044200391,
+          "r2": -0.40206195357686014,
+          "spearman": 0.19935162296692283,
+          "within_person_spearman_median": 0.43004926108374375
+        },
+        "gbm:per_dataset_standardized_inputs": {
+          "mae": 130.18584378848809,
+          "r2": -0.22815610975583311,
+          "spearman": 0.2869733913157053,
+          "within_person_spearman_median": 0.43019647523543564
+        },
+        "gbm:raw+few_shot_affine_3_persons": {
+          "mae": 143.63016808718345,
+          "r2": -0.11174762772070519,
+          "spearman": 0.08375560574244874,
+          "within_person_spearman_median": 0.19602671596868632,
+          "mae_constant_from_calibration_persons": 143.61835983904288,
+          "calibration_persons": 3
+        },
+        "gbm:raw+few_shot_affine_5_persons": {
+          "mae": 144.1351198648902,
+          "r2": -0.08124002952460328,
+          "spearman": 0.07341326279200094,
+          "within_person_spearman_median": 0.1668996494100333,
+          "mae_constant_from_calibration_persons": 144.6550460299082,
+          "calibration_persons": 5
+        },
+        "gbm:raw+few_shot_affine_10_persons": {
+          "mae": 139.54929606925123,
+          "r2": -0.02670593366870646,
+          "spearman": 0.1236383350787595,
+          "within_person_spearman_median": 0.2870356876596929,
+          "mae_constant_from_calibration_persons": 141.33615435361665,
+          "calibration_persons": 10
+        }
+      }
+    }
+  },
+  "transfer_harmonized_target": {
+    "convention": "iauc-h15-premeal30min-positive-linear-maxgap20",
+    "commercial_only": {
+      "duke->but": {
+        "n_source": 268,
+        "n_target": 1118,
+        "target_mean_oracle_mae": 63.36447434865939,
+        "source_mean_mae": 68.46505494450932,
+        "domain_classifier_auc": 0.513813980188503,
+        "ridge:raw": {
+          "mae": 66.04222617229439,
+          "r2": -0.05050000185631043,
+          "spearman": 0.4112675968157764,
+          "within_person_spearman_median": 0.40350877192982454
+        },
+        "ridge:log_target": {
+          "mae": 67.62274399794897,
+          "r2": -1.0258940194641775,
+          "spearman": 0.45769387485023344,
+          "within_person_spearman_median": 0.46153846153846156
+        },
+        "ridge:importance_weighted": {
+          "mae": 65.48081583818545,
+          "r2": -0.05039382289777938,
+          "spearman": 0.443990593746038,
+          "within_person_spearman_median": 0.44312583496765223
+        },
+        "ridge:per_dataset_standardized_inputs": {
+          "mae": 65.95172214564934,
+          "r2": -0.06573882769585726,
+          "spearman": 0.42259316856406276,
+          "within_person_spearman_median": 0.3857142857142856
+        },
+        "ridge:raw+few_shot_affine_3_persons": {
+          "mae": 59.154488606868675,
+          "r2": 0.0715772043403484,
+          "spearman": 0.41201490849161854,
+          "within_person_spearman_median": 0.4013567024127284,
+          "mae_constant_from_calibration_persons": 64.30829772156667,
+          "calibration_persons": 3
+        },
+        "ridge:raw+few_shot_affine_5_persons": {
+          "mae": 59.137760459232354,
+          "r2": 0.08294492217842625,
+          "spearman": 0.41221767443405605,
+          "within_person_spearman_median": 0.39779048215588214,
+          "mae_constant_from_calibration_persons": 64.83124193064167,
+          "calibration_persons": 5
+        },
+        "ridge:raw+few_shot_affine_10_persons": {
+          "mae": 58.257690626885136,
+          "r2": 0.09989236870820466,
+          "spearman": 0.4075594820935909,
+          "within_person_spearman_median": 0.39621586555391275,
+          "mae_constant_from_calibration_persons": 63.764782332037875,
+          "calibration_persons": 10
+        },
+        "gbm:raw": {
+          "mae": 67.21418726362529,
+          "r2": -0.17527603831873217,
+          "spearman": 0.32835330049174694,
+          "within_person_spearman_median": 0.3285714285714285
+        },
+        "gbm:log_target": {
+          "mae": 73.98794610841998,
+          "r2": -0.6783691895246131,
+          "spearman": 0.32521453563679875,
+          "within_person_spearman_median": 0.31388749665675775
+        },
+        "gbm:importance_weighted": {
+          "mae": 63.91333407950915,
+          "r2": -0.07088580384374432,
+          "spearman": 0.3034667118934384,
+          "within_person_spearman_median": 0.27941176470588236
+        },
+        "gbm:per_dataset_standardized_inputs": {
+          "mae": 62.42223886033914,
+          "r2": -0.041673263157293805,
+          "spearman": 0.3687850960129274,
+          "within_person_spearman_median": 0.3437269603077688
+        },
+        "gbm:raw+few_shot_affine_3_persons": {
+          "mae": 61.819361693813086,
+          "r2": 0.013021183497232724,
+          "spearman": 0.32986070178939886,
+          "within_person_spearman_median": 0.33064042488128764,
+          "mae_constant_from_calibration_persons": 64.30829772156667,
+          "calibration_persons": 3
+        },
+        "gbm:raw+few_shot_affine_5_persons": {
+          "mae": 61.991168889920026,
+          "r2": 0.017871517238349597,
+          "spearman": 0.3257890994454677,
+          "within_person_spearman_median": 0.32854038367662125,
+          "mae_constant_from_calibration_persons": 64.83124193064167,
+          "calibration_persons": 5
+        },
+        "gbm:raw+few_shot_affine_10_persons": {
+          "mae": 60.64242763319958,
+          "r2": 0.05773496954871361,
+          "spearman": 0.32998625247470553,
+          "within_person_spearman_median": 0.3316826777890316,
+          "mae_constant_from_calibration_persons": 63.764782332037875,
+          "calibration_persons": 10
+        }
+      },
+      "but->duke": {
+        "n_source": 1118,
+        "n_target": 268,
+        "target_mean_oracle_mae": 87.89249192152614,
+        "source_mean_mae": 85.08868975392505,
+        "domain_classifier_auc": 0.5305048994740075,
+        "ridge:raw": {
+          "mae": 75.50502325173787,
+          "r2": 0.10103415469709975,
+          "spearman": 0.41310229024501105,
+          "within_person_spearman_median": 0.5266057430169293
+        },
+        "ridge:log_target": {
+          "mae": 89.74958413861287,
+          "r2": -1.719518525182481,
+          "spearman": 0.4146917082139903,
+          "within_person_spearman_median": 0.4630124223602485
+        },
+        "ridge:importance_weighted": {
+          "mae": 75.12652944926353,
+          "r2": 0.1049720651956848,
+          "spearman": 0.42624565320594254,
+          "within_person_spearman_median": 0.5462285242405042
+        },
+        "ridge:per_dataset_standardized_inputs": {
+          "mae": 76.45372622101226,
+          "r2": 0.09003797853759521,
+          "spearman": 0.4030157336211143,
+          "within_person_spearman_median": 0.3815527950310559
+        },
+        "ridge:raw+few_shot_affine_3_persons": {
+          "mae": 87.06252252938393,
+          "r2": -0.07312641462696752,
+          "spearman": 0.4178640940210204,
+          "within_person_spearman_median": 0.48945653274465467,
+          "mae_constant_from_calibration_persons": 91.41900876963194,
+          "calibration_persons": 3
+        },
+        "ridge:raw+few_shot_affine_5_persons": {
+          "mae": 82.70836514644476,
+          "r2": 0.014281413044042771,
+          "spearman": 0.3999879589200067,
+          "within_person_spearman_median": 0.46562554673561984,
+          "mae_constant_from_calibration_persons": 91.51440199006723,
+          "calibration_persons": 5
+        },
+        "gbm:raw": {
+          "mae": 77.67896382081915,
+          "r2": 0.0437621350844537,
+          "spearman": 0.4157673165938369,
+          "within_person_spearman_median": 0.4024776053498741
+        },
+        "gbm:log_target": {
+          "mae": 76.8089823782183,
+          "r2": -0.00043728300005829723,
+          "spearman": 0.44560126855994947,
+          "within_person_spearman_median": 0.437484458194457
+        },
+        "gbm:importance_weighted": {
+          "mae": 76.82395361129078,
+          "r2": 0.0556796645587353,
+          "spearman": 0.4150176399029487,
+          "within_person_spearman_median": 0.4615784529877318
+        },
+        "gbm:per_dataset_standardized_inputs": {
+          "mae": 75.30221761768102,
+          "r2": 0.10127548294999877,
+          "spearman": 0.44681956263060757,
+          "within_person_spearman_median": 0.3596169945106049
+        },
+        "gbm:raw+few_shot_affine_3_persons": {
+          "mae": 86.40195616754293,
+          "r2": -0.07153159721620397,
+          "spearman": 0.41152751220788825,
+          "within_person_spearman_median": 0.39417123036119556,
+          "mae_constant_from_calibration_persons": 91.41900876963194,
+          "calibration_persons": 3
+        },
+        "gbm:raw+few_shot_affine_5_persons": {
+          "mae": 82.81755731789934,
+          "r2": 0.012419902989542864,
+          "spearman": 0.39460053865956723,
+          "within_person_spearman_median": 0.3789273550226221,
+          "mae_constant_from_calibration_persons": 91.51440199006723,
+          "calibration_persons": 5
+        }
+      }
+    },
+    "research_with_cgmacros": {
+      "cgmacros->duke": {
+        "n_source": 1231,
+        "n_target": 268,
+        "target_mean_oracle_mae": 87.89249192152614,
+        "source_mean_mae": 115.25740762177627,
+        "domain_classifier_auc": 0.7865617081125647,
+        "ridge:raw": {
+          "mae": 116.88470830989402,
+          "r2": -0.42270159044252575,
+          "spearman": 0.326729455634208,
+          "within_person_spearman_median": 0.215132693393563
+        },
+        "ridge:log_target": {
+          "mae": 136.91711180935206,
+          "r2": -44.558265913719254,
+          "spearman": 0.4556899322096556,
+          "within_person_spearman_median": 0.46563297890962463
+        },
+        "ridge:importance_weighted": {
+          "mae": 125.87144764601148,
+          "r2": -0.5191563065279365,
+          "spearman": 0.15279469535645962,
+          "within_person_spearman_median": 0.26009316770186336
+        },
+        "ridge:per_dataset_standardized_inputs": {
+          "mae": 111.92225178764235,
+          "r2": -0.3001445093106805,
+          "spearman": 0.2635159997602718,
+          "within_person_spearman_median": 0.18873517786561264
+        },
+        "ridge:raw+few_shot_affine_3_persons": {
+          "mae": 89.71528105668654,
+          "r2": -0.10517042772521099,
+          "spearman": 0.27820263123177197,
+          "within_person_spearman_median": 0.16584470516893685,
+          "mae_constant_from_calibration_persons": 91.41900876963194,
+          "calibration_persons": 3
+        },
+        "ridge:raw+few_shot_affine_5_persons": {
+          "mae": 88.43575195788263,
+          "r2": -0.10107691504956158,
+          "spearman": 0.31824903207354027,
+          "within_person_spearman_median": 0.21292276012387912,
+          "mae_constant_from_calibration_persons": 91.51440199006723,
+          "calibration_persons": 5
+        },
+        "gbm:raw": {
+          "mae": 108.77090620986583,
+          "r2": -0.33921733954455036,
+          "spearman": 0.3416998367432848,
+          "within_person_spearman_median": 0.31555407563602667
+        },
+        "gbm:log_target": {
+          "mae": 86.02910370909213,
+          "r2": -0.008767974021694158,
+          "spearman": 0.4348920052984489,
+          "within_person_spearman_median": 0.462104233629363
+        },
+        "gbm:importance_weighted": {
+          "mae": 116.71528717208662,
+          "r2": -0.5449261639287608,
+          "spearman": 0.3867598788933875,
+          "within_person_spearman_median": 0.3830752138050617
+        },
+        "gbm:per_dataset_standardized_inputs": {
+          "mae": 112.2357295252022,
+          "r2": -0.5358282774785572,
+          "spearman": 0.2323089096701827,
+          "within_person_spearman_median": 0.14380560608169154
+        },
+        "gbm:raw+few_shot_affine_3_persons": {
+          "mae": 87.45463367793495,
+          "r2": -0.032071378901363544,
+          "spearman": 0.2959840834485744,
+          "within_person_spearman_median": 0.2737506132761164,
+          "mae_constant_from_calibration_persons": 91.41900876963194,
+          "calibration_persons": 3
+        },
+        "gbm:raw+few_shot_affine_5_persons": {
+          "mae": 85.00676485980173,
+          "r2": -0.0008373066325755482,
+          "spearman": 0.33263045290601284,
+          "within_person_spearman_median": 0.31963958799744346,
+          "mae_constant_from_calibration_persons": 91.51440199006723,
+          "calibration_persons": 5
+        }
+      },
+      "cgmacros->but": {
+        "n_source": 1231,
+        "n_target": 1118,
+        "target_mean_oracle_mae": 63.36447434865939,
+        "source_mean_mae": 106.58251244249898,
+        "domain_classifier_auc": 0.7930351721842852,
+        "ridge:raw": {
+          "mae": 114.51487752491309,
+          "r2": -1.539905284426713,
+          "spearman": 0.291660444824272,
+          "within_person_spearman_median": 0.28529411764705886
+        },
+        "ridge:log_target": {
+          "mae": 95.94316645213155,
+          "r2": -2.1213070640636453,
+          "spearman": 0.35136603546886774,
+          "within_person_spearman_median": 0.2984615384615385
+        },
+        "ridge:importance_weighted": {
+          "mae": 114.13651500208793,
+          "r2": -1.4190138575797024,
+          "spearman": 0.3473069132352893,
+          "within_person_spearman_median": 0.3510393649877584
+        },
+        "ridge:per_dataset_standardized_inputs": {
+          "mae": 108.23925455754588,
+          "r2": -1.292132272685682,
+          "spearman": 0.2614980345822045,
+          "within_person_spearman_median": 0.26176470588235295
+        },
+        "ridge:raw+few_shot_affine_3_persons": {
+          "mae": 61.771991866839215,
+          "r2": -0.003910648185575808,
+          "spearman": 0.2910528894416957,
+          "within_person_spearman_median": 0.27677366967476175,
+          "mae_constant_from_calibration_persons": 64.30829772156667,
+          "calibration_persons": 3
+        },
+        "ridge:raw+few_shot_affine_5_persons": {
+          "mae": 62.230543042380766,
+          "r2": 0.009616854866202739,
+          "spearman": 0.29151162665191754,
+          "within_person_spearman_median": 0.2764928297241828,
+          "mae_constant_from_calibration_persons": 64.83124193064167,
+          "calibration_persons": 5
+        },
+        "ridge:raw+few_shot_affine_10_persons": {
+          "mae": 61.12257274675694,
+          "r2": 0.03913074368053462,
+          "spearman": 0.28838262216992877,
+          "within_person_spearman_median": 0.27802212137512416,
+          "mae_constant_from_calibration_persons": 63.764782332037875,
+          "calibration_persons": 10
+        },
+        "gbm:raw": {
+          "mae": 101.43815322563992,
+          "r2": -1.2438392335619537,
+          "spearman": 0.25751274575966815,
+          "within_person_spearman_median": 0.2324675324675325
+        },
+        "gbm:log_target": {
+          "mae": 79.7498972081205,
+          "r2": -0.692686744622609,
+          "spearman": 0.33338955262326336,
+          "within_person_spearman_median": 0.34365325077399383
+        },
+        "gbm:importance_weighted": {
+          "mae": 95.28233815322521,
+          "r2": -1.051711051519677,
+          "spearman": 0.2754339428604316,
+          "within_person_spearman_median": 0.2646616541353383
+        },
+        "gbm:per_dataset_standardized_inputs": {
+          "mae": 100.45273251567684,
+          "r2": -1.367624915691514,
+          "spearman": 0.313007614221296,
+          "within_person_spearman_median": 0.33333333333333337
+        },
+        "gbm:raw+few_shot_affine_3_persons": {
+          "mae": 62.80627107218343,
+          "r2": -0.013508745071312996,
+          "spearman": 0.23645849229407748,
+          "within_person_spearman_median": 0.2199700841436641,
+          "mae_constant_from_calibration_persons": 64.30829772156667,
+          "calibration_persons": 3
+        },
+        "gbm:raw+few_shot_affine_5_persons": {
+          "mae": 62.96352019033074,
+          "r2": -0.007290484997780437,
+          "spearman": 0.2571018391382138,
+          "within_person_spearman_median": 0.23704346736854479,
+          "mae_constant_from_calibration_persons": 64.83124193064167,
+          "calibration_persons": 5
+        },
+        "gbm:raw+few_shot_affine_10_persons": {
+          "mae": 61.655301353296956,
+          "r2": 0.03611888630253155,
+          "spearman": 0.2610015032142823,
+          "within_person_spearman_median": 0.2431051716433501,
+          "mae_constant_from_calibration_persons": 63.764782332037875,
+          "calibration_persons": 10
+        }
+      },
+      "duke->cgmacros": {
+        "n_source": 268,
+        "n_target": 1231,
+        "target_mean_oracle_mae": 140.85407774678515,
+        "source_mean_mae": 134.55031884218707,
+        "domain_classifier_auc": 0.790711349830862,
+        "ridge:raw": {
+          "mae": 138.84707294966128,
+          "r2": -0.37879838673924904,
+          "spearman": 0.2176803585218993,
+          "within_person_spearman_median": 0.4708184769360064
+        },
+        "ridge:log_target": {
+          "mae": 189.7469320289675,
+          "r2": -37.83436105351524,
+          "spearman": 0.1894569597115071,
+          "within_person_spearman_median": 0.46782608695652167
+        },
+        "ridge:importance_weighted": {
+          "mae": 140.7633694329857,
+          "r2": -0.4190179137845549,
+          "spearman": 0.21685658906472663,
+          "within_person_spearman_median": 0.4406999262643348
+        },
+        "ridge:per_dataset_standardized_inputs": {
+          "mae": 128.4894979134489,
+          "r2": -0.12514301242764136,
+          "spearman": 0.31244609745940133,
+          "within_person_spearman_median": 0.48244514133105265
+        },
+        "ridge:raw+few_shot_affine_3_persons": {
+          "mae": 146.18370937246212,
+          "r2": -0.15213409252972035,
+          "spearman": 0.1648318461130772,
+          "within_person_spearman_median": 0.3541041993837792,
+          "mae_constant_from_calibration_persons": 144.62624806276264,
+          "calibration_persons": 3
+        },
+        "ridge:raw+few_shot_affine_5_persons": {
+          "mae": 145.05150576473093,
+          "r2": -0.0798296580724094,
+          "spearman": 0.20168727667379197,
+          "within_person_spearman_median": 0.422785631906607,
+          "mae_constant_from_calibration_persons": 145.6544458657157,
+          "calibration_persons": 5
+        },
+        "ridge:raw+few_shot_affine_10_persons": {
+          "mae": 140.32378377000242,
+          "r2": -0.01985866773819018,
+          "spearman": 0.22426262671563596,
+          "within_person_spearman_median": 0.4883720591125961,
+          "mae_constant_from_calibration_persons": 142.67726607965298,
+          "calibration_persons": 10
+        },
+        "gbm:raw": {
+          "mae": 144.028135961694,
+          "r2": -0.46490203306830047,
+          "spearman": 0.16845543323891693,
+          "within_person_spearman_median": 0.31143032148458194
+        },
+        "gbm:log_target": {
+          "mae": 155.81773733080863,
+          "r2": -0.6617426411526237,
+          "spearman": 0.16760277231414644,
+          "within_person_spearman_median": 0.32807881773399006
+        },
+        "gbm:importance_weighted": {
+          "mae": 142.5529646609546,
+          "r2": -0.4631808264327031,
+          "spearman": 0.18727169111103695,
+          "within_person_spearman_median": 0.34549043131498786
+        },
+        "gbm:per_dataset_standardized_inputs": {
+          "mae": 142.7072681656048,
+          "r2": -0.4093478726470503,
+          "spearman": 0.060263557246611456,
+          "within_person_spearman_median": 0.1155314702691074
+        },
+        "gbm:raw+few_shot_affine_3_persons": {
+          "mae": 144.87712581363363,
+          "r2": -0.09897602141721833,
+          "spearman": 0.06266602767322932,
+          "within_person_spearman_median": 0.12454982032856868,
+          "mae_constant_from_calibration_persons": 144.62624806276264,
+          "calibration_persons": 3
+        },
+        "gbm:raw+few_shot_affine_5_persons": {
+          "mae": 145.56313043341936,
+          "r2": -0.07600470291857644,
+          "spearman": 0.06206579219850342,
+          "within_person_spearman_median": 0.12345283636941382,
+          "mae_constant_from_calibration_persons": 145.6544458657157,
+          "calibration_persons": 5
+        },
+        "gbm:raw+few_shot_affine_10_persons": {
+          "mae": 141.9534516104314,
+          "r2": -0.02840724603104043,
+          "spearman": 0.11646364196760774,
+          "within_person_spearman_median": 0.2286094293604926,
+          "mae_constant_from_calibration_persons": 142.67726607965298,
+          "calibration_persons": 10
+        }
+      },
+      "but->cgmacros": {
+        "n_source": 1118,
+        "n_target": 1231,
+        "target_mean_oracle_mae": 140.85407774678515,
+        "source_mean_mae": 137.243322514431,
+        "domain_classifier_auc": 0.7948516920519263,
+        "ridge:raw": {
+          "mae": 142.43255816324276,
+          "r2": -0.4725624017972021,
+          "spearman": 0.17536828401987462,
+          "within_person_spearman_median": 0.4582506540948903
+        },
+        "ridge:log_target": {
+          "mae": 250.55832732230547,
+          "r2": -340.7214226564999,
+          "spearman": 0.16228521375239421,
+          "within_person_spearman_median": 0.4684178263400155
+        },
+        "ridge:importance_weighted": {
+          "mae": 143.33369640108054,
+          "r2": -0.476947934007351,
+          "spearman": 0.13480003906987859,
+          "within_person_spearman_median": 0.4528212740685067
+        },
+        "ridge:per_dataset_standardized_inputs": {
+          "mae": 131.75170347929574,
+          "r2": -0.22248425777423098,
+          "spearman": 0.23098957992447638,
+          "within_person_spearman_median": 0.44926108374384227
+        },
+        "ridge:raw+few_shot_affine_3_persons": {
+          "mae": 144.81445084905602,
+          "r2": -0.13689409571961858,
+          "spearman": 0.10992129751367295,
+          "within_person_spearman_median": 0.27815038860960933,
+          "mae_constant_from_calibration_persons": 144.62624806276264,
+          "calibration_persons": 3
+        },
+        "ridge:raw+few_shot_affine_5_persons": {
+          "mae": 145.3294855898257,
+          "r2": -0.09424764801282004,
+          "spearman": 0.08109497253302035,
+          "within_person_spearman_median": 0.21513782323097022,
+          "mae_constant_from_calibration_persons": 145.6544458657157,
+          "calibration_persons": 5
+        },
+        "ridge:raw+few_shot_affine_10_persons": {
+          "mae": 141.24282356805597,
+          "r2": -0.04223278476412843,
+          "spearman": 0.11055912923633983,
+          "within_person_spearman_median": 0.3150612418706833,
+          "mae_constant_from_calibration_persons": 142.67726607965298,
+          "calibration_persons": 10
+        },
+        "gbm:raw": {
+          "mae": 140.427926951242,
+          "r2": -0.39346203023848814,
+          "spearman": 0.13918744226565244,
+          "within_person_spearman_median": 0.3248974008207934
+        },
+        "gbm:log_target": {
+          "mae": 151.01259335322055,
+          "r2": -0.5840911681266487,
+          "spearman": 0.11534095801750473,
+          "within_person_spearman_median": 0.30071093273869415
+        },
+        "gbm:importance_weighted": {
+          "mae": 139.30855251900476,
+          "r2": -0.3893406248958371,
+          "spearman": 0.21395238034854205,
+          "within_person_spearman_median": 0.3986722785736063
+        },
+        "gbm:per_dataset_standardized_inputs": {
+          "mae": 129.9621976018523,
+          "r2": -0.2060587810973009,
+          "spearman": 0.29254810324889335,
+          "within_person_spearman_median": 0.4618798278170636
+        },
+        "gbm:raw+few_shot_affine_3_persons": {
+          "mae": 144.9502073435052,
+          "r2": -0.11070324558412788,
+          "spearman": 0.0489711243254827,
+          "within_person_spearman_median": 0.12996378759994992,
+          "mae_constant_from_calibration_persons": 144.62624806276264,
+          "calibration_persons": 3
+        },
+        "gbm:raw+few_shot_affine_5_persons": {
+          "mae": 145.40213470931351,
+          "r2": -0.08187568740421232,
+          "spearman": 0.04677395115129952,
+          "within_person_spearman_median": 0.12193110652888264,
+          "mae_constant_from_calibration_persons": 145.6544458657157,
+          "calibration_persons": 5
+        },
+        "gbm:raw+few_shot_affine_10_persons": {
+          "mae": 141.0181772980878,
+          "r2": -0.0252611756298588,
+          "spearman": 0.0989732576509826,
+          "within_person_spearman_median": 0.2518841166852049,
+          "mae_constant_from_calibration_persons": 142.67726607965298,
+          "calibration_persons": 10
+        }
+      }
+    }
+  },
+  "sensor_calibration_cgmacros": {
+    "convention": "iauc-h15-premeal30min-positive-linear-maxgap20",
+    "n_meals_both": 1228,
+    "n_subjects": 45,
+    "spearman_across_meals": 0.8255496298933206,
+    "within_person_kendall_tau_median": 0.7044334975369457,
+    "median_ratio_libre_over_dexcom": 0.9755827355217976,
+    "mae_dexcom_vs_libre_uncalibrated": 62.56812567297267,
+    "mae_dexcom_vs_libre_after_log_linear_calibration": 72.01673057077551,
+    "design": "log-linear map fitted on half of persons, evaluated on the other half, 30 splits",
+    "note": "A monotone map cannot repair within-person ranking disagreement; it only removes scale bias."
+  },
+  "harmonized_scorable_fraction": {
+    "duke": 0.3801418439716312,
+    "but": 0.2650545282124229,
+    "cgmacros": 0.7215709261430246,
+    "cgmacros-libre": 0.738569753810082
+  },
+  "seconds": 73.0
+}

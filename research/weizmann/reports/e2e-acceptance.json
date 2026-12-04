@@ -1,0 +1,424 @@
+{
+ "generated_at": "2026-12-04T09:25:43.301104+00:00",
+ "target": "local docker-compose.backend.yml (PostgreSQL)",
+ "synthetic_only": true,
+ "profile": "SYN-00000",
+ "checks": [
+  {
+   "step": 1,
+   "check": "patient intake recorded",
+   "passed": true,
+   "detail": "{\"details\":{\"height_cm\":170.0,\"weight_kg\":53.5,\"waist_cm\":null,\"physiological_characteristics\":{},\"medical_history\":[],\"psychiatric_history\":[],\"medications\":[],\"supplements\":[],\"allergies\":[\"peanut\"],\"intolerances\":[],\"restrictions\":[],\"preferences\":[],\"sleep_hours\":7.0,\"activity\":\"walking\",\"symptoms\":[\"fatigue\"],\"goals\":[\"stable energy\"],\"diagnoses\":[],\"contraindications\":[],\"bmi\":18.512110726643602},\"verified_by\":null,\"version\":1,\"id\":\"968451d7-a631-4c38-bd97-c09158994876\",\"created_at\":\"2026-12-04T09:25:02.193545+00:00\",\"patient_id\":\"4b8dac5b-4ac8-40f2-9a4f-31e33975399a\"}"
+  },
+  {
+   "step": 1,
+   "check": "planning blocked before clinician verification of intake",
+   "passed": true,
+   "detail": 409
+  },
+  {
+   "step": 1,
+   "check": "clinician verified intake",
+   "passed": true,
+   "detail": "{\"details\":{\"height_cm\":170.0,\"weight_kg\":53.5,\"waist_cm\":null,\"physiological_characteristics\":{},\"medical_history\":[],\"psychiatric_history\":[],\"medications\":[],\"supplements\":[],\"allergies\":[\"peanut\"],\"intolerances\":[],\"restrictions\":[],\"preferences\":[],\"sleep_hours\":7.0,\"activity\":\"walking\",\"symptoms\":[\"fatigue\"],\"goals\":[\"stable energy\"],\"diagnoses\":[],\"contraindications\":[],\"bmi\":18.512110726643602},\"verified_by\":\"903ef82c-9645-43d6-b203-5ee8464360d2\",\"version\":1,\"id\":\"968451d7-a631-4c38-bd97-c09158994876\",\"created_at\":\"2026-12-04T09:25:02.193545+00:00\",\"patient_id\":\"4b8dac5b-4ac8-40f2-9a4f-31e33975399a\"}"
+  },
+  {
+   "step": 2,
+   "check": "incomplete data reported explicitly before bloodwork/CGM",
+   "passed": true,
+   "detail": [
+    "14 days CGM at >=70% coverage",
+    "at least 10 scored meal responses",
+    "bloodwork: hba1c, fasting_glucose, fasting_insulin, triglycerides, hdl"
+   ]
+  },
+  {
+   "step": 2,
+   "check": "baseline bloodwork recorded (5 analytes)",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 3,
+   "check": "medication list recorded by clinician",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 4,
+   "check": "optional microbiome summary recorded",
+   "passed": true,
+   "detail": "{\"sample\":{\"collected_at\":\"2026-01-08T00:00:00+00:00\",\"timezone\":\"UTC\",\"methodology\":\"synthetic summary\",\"database_version\":\"synthetic-v1\",\"batch\":\"syn\",\"provenance\":{\"synthetic\":true},\"quality\":\"unverified\",\"id\":\"e8c155d5-89f8-4c62-a923-dda8dd26bef9\",\"created_at\":\"2026-12-04T09:25:03.765410+00:00\",\"patient_id\":\"4b8dac5b-4ac8-40f2-9a4f-31e33975399a\"},\"feature_count\":1,\"interpretation\":\"Descriptive composition; gene presence does not establish activity\"}"
+  },
+  {
+   "step": 5,
+   "check": "14-day CGM imported",
+   "passed": true,
+   "detail": "{\"imported\":3973,\"existing\":0,\"rejected\":[],\"duplicates\":0}"
+  },
+  {
+   "step": 6,
+   "check": "habitual meals logged (omissions kept unlogged)",
+   "passed": true,
+   "detail": "38/38"
+  },
+  {
+   "step": 7,
+   "check": "challenge protocol configured by clinician",
+   "passed": true,
+   "detail": "{\"org_id\":\"f06aca15-fafa-4a51-985f-cfa57cd26a68\",\"key\":\"white-bread-a07931\",\"version\":1,\"name\":\"SYNTHETIC white bread 50 g available carbohydrate\",\"items\":[{\"food_id\":\"103d1f5b-be57-467a-83be-e9176cc1caab\",\"grams\":100.0}],\"available_carbohydrate_g\":50.0,\"instructions\":\"After an overnight fast of at least 8 hours; no food or strenuous activity for 2 hours.\",\"eligibility\":{\"required_confirmations\":[\"clinician_reviewed_diabetes_medication\"]},\"recording_requirements\":{\"fasting_hours_min\":8,\"no_food_minutes_after\":120,\"no_strenuous_activity_minutes_after\":120,\"cgm_required\":true},\"target_repeats\":3,\"repeatability_criteria\":{\"max_within_person_cv_percent\":40,\"min_scored_repeats\":2},\"created_by\":\"903ef82c-9645-43d6-b203-5ee8464360d2\",\"active\":true,\"id\":\"912c47eb-6204-41a8-82d6-3f004352e16a\",\"created_at\":\"2026-12-04T09:25:14.454095+00:00\",\"nutrients\":{\"sugar\":{\"value\":10.0,\"unit\":\"g\",\"complete\":true},\"energy\":{\"value\":270.0,\"unit\":\"kcal\",\"complete\":true},\"protein\":{\"value\":8.0,\"unit\":\"g\",\"complete\":true},\"fiber\":{\"value\":2.0,\"unit\":\"g\",\"complete\":true},\"carbohydrate\":{\"value\":50.0,\"unit\":\"g\",\"complete\":true},\"fat\":{\"value\":3.0,\"unit\":\"g\",\"complete\":true}}}"
+  },
+  {
+   "step": 7,
+   "check": "challenge repeats recorded with repeatability summary",
+   "passed": true,
+   "detail": {
+    "912c47eb-6204-41a8-82d6-3f004352e16a": {
+     "protocol": "SYNTHETIC white bread 50 g available carbohydrate",
+     "scored_repeats": 2,
+     "target_repeats": 3,
+     "statistics": {
+      "n": 2,
+      "mean": 242.1289469464905,
+      "sd": 29.67617477635236,
+      "cv_percent": 12.256351481556097
+     },
+     "repeatable": true
+    }
+   }
+  },
+  {
+   "step": 8,
+   "check": "measured responses scored with explicit exclusions",
+   "passed": true,
+   "detail": {
+    "scored": 38,
+    "excluded": {}
+   }
+  },
+  {
+   "step": 8,
+   "check": "alternative Zeevi convention available as separate target",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 9,
+   "check": "calibration progress computed",
+   "passed": true,
+   "detail": [
+    "challenge 'SYNTHETIC white bread 50 g available carbohydrate' repeats 2/3"
+   ]
+  },
+  {
+   "step": 9,
+   "check": "experimental calibration refused without research consent",
+   "passed": true,
+   "detail": 403
+  },
+  {
+   "step": 9,
+   "check": "calibration abstains without an installed trusted population prior",
+   "passed": true,
+   "detail": "{\"id\":\"aefb169b-8c54-4f64-b6ad-c5a5f95c4054\",\"method\":\"random-slopes-eb-v1\",\"status\":\"abstained\",\"n_meals\":38,\"created_at\":\"2026-12-04T09:25:18.066925+00:00\",\"research_only\":true,\"reason\":\"No trusted "
+  },
+  {
+   "step": 10,
+   "check": "prospective comparison returns evidence tiers, no ranking or score",
+   "passed": true,
+   "detail": [
+    [
+     "measured_evidence_available",
+     "comparable_observed_responses_available"
+    ],
+    [
+     "measured_evidence_available"
+    ],
+    [
+     "comparable_observed_responses_available"
+    ]
+   ]
+  },
+  {
+   "step": 10,
+   "check": "allergen conflict surfaced",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 10,
+   "check": "proposed meals not recorded as consumed",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 10,
+   "check": "patient account cannot request experimental estimates",
+   "passed": true,
+   "detail": 403
+  },
+  {
+   "step": 10,
+   "check": "experimental estimate abstains without fitted calibration",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 9,
+   "check": "response quality: timestamp confidence and contamination per meal",
+   "passed": true,
+   "detail": {
+    "n_meals": 38,
+    "n_usable_for_learning": 38,
+    "timestamp_confidence_counts": {
+     "high": 32,
+     "unverifiable": 2,
+     "low": 4
+    }
+   }
+  },
+  {
+   "step": 9,
+   "check": "patient cannot fit individual-only model",
+   "passed": true,
+   "detail": 403
+  },
+  {
+   "step": 9,
+   "check": "individual-only model fitted from own measured responses (no population prior)",
+   "passed": true,
+   "detail": {
+    "status": "experimental",
+    "n_meals": 38,
+    "reason": null
+   }
+  },
+  {
+   "step": 9,
+   "check": "individual-only uncertainty reports no population prior",
+   "passed": true,
+   "detail": "experimental"
+  },
+  {
+   "step": 10,
+   "check": "individual-only estimates carry intervals or abstain; never forced",
+   "passed": true,
+   "detail": {
+    "white bread": "experimental_prediction_available",
+    "lentil stew": "experimental_prediction_available",
+    "peanut snack": "experimental_prediction_available",
+    "huge bread": "prediction_abstained"
+   }
+  },
+  {
+   "step": 10,
+   "check": "unmeasured meal size abstains",
+   "passed": true,
+   "detail": {
+    "status": "prediction_abstained",
+    "reason": "proposed meal outside the person's measured carbohydrate range"
+   }
+  },
+  {
+   "step": 9,
+   "check": "patient cannot run prospective evaluation",
+   "passed": true,
+   "detail": 403
+  },
+  {
+   "step": 9,
+   "check": "pre-specified prospective evaluation (research-only, sequential)",
+   "passed": true,
+   "detail": {
+    "status": "evaluated",
+    "n_history": 19,
+    "n_test": 19,
+    "n_answered": 19
+   }
+  },
+  {
+   "step": 9,
+   "check": "14-day calibration protocol designed with expected information",
+   "passed": true,
+   "detail": 200
+  },
+  {
+   "step": 9,
+   "check": "recommended protocol: 6 independently timestamped structured meals",
+   "passed": true,
+   "detail": 200
+  },
+  {
+   "step": 9,
+   "check": "calibration progress: completeness, repeated meals, quality, remaining requirements",
+   "passed": true,
+   "detail": {
+    "status": "informative_for_experimental_estimates",
+    "current": {
+     "usable_responses": 38,
+     "calibration_days": 14,
+     "carbohydrate_range_g": 68.0,
+     "reliable_repeated_meals": 6,
+     "cgm_coverage": 0.985
+    }
+   }
+  },
+  {
+   "step": 9,
+   "check": "real-time start-of-meal confirmation is server-timestamped and verified",
+   "passed": true,
+   "detail": 201
+  },
+  {
+   "step": 9,
+   "check": "future self-reported start time rejected",
+   "passed": true,
+   "detail": 422
+  },
+  {
+   "step": 9,
+   "check": "meal timing provenance distinguishes verified from self-reported times",
+   "passed": true,
+   "detail": {
+    "self_reported_meal_log_only": 38
+   }
+  },
+  {
+   "step": 9,
+   "check": "study periods recorded (research consent)",
+   "passed": true,
+   "detail": "{\"study_key\":\"e2e-a07931\",\"phase\":\"evaluation\",\"starts_at\":\"2026-11-28T09:25:26.404436+00:00\",\"ends_at\":\"2026-12-05T09:25:26.404436+00:00\",\"arm\":\"B\",\"protocol_preset\":\"recommended\",\"recorded_by\":\"903e"
+  },
+  {
+   "step": 9,
+   "check": "clinician cannot run the research export",
+   "passed": true,
+   "detail": 403
+  },
+  {
+   "step": 9,
+   "check": "pseudonymised research export separates calibration and evaluation, no predictions",
+   "passed": true,
+   "detail": {
+    "n_calibration_meals": 0,
+    "n_evaluation_meals": 0
+   }
+  },
+  {
+   "step": 11,
+   "check": "conventional nutrient targets require clinician confirmation",
+   "passed": true,
+   "detail": "conventional_estimate_requires_clinician_confirmation"
+  },
+  {
+   "step": 11,
+   "check": "medication considerations require acknowledgement",
+   "passed": true,
+   "detail": 422
+  },
+  {
+   "step": 11,
+   "check": "patient cannot generate plans",
+   "passed": true,
+   "detail": 403
+  },
+  {
+   "step": 11,
+   "check": "7-day measured-response (mode B) plan generated under hard constraints",
+   "passed": true,
+   "detail": "{\"version\":1,\"supersedes_id\":null,\"strategy\":\"maintenance\",\"status\":\"draft\",\"content\":{\"status\":\"candidate\",\"version\":\"planner-v1\",\"mode\":\"measured_response\",\"days\":[{\"day\":1,\"meals\":[{\"slot\":\"breakfast\",\"recipe_id\":\"0fc9fbe3-e429-4768-9d02-e36fbb9155d2\",\"name\":\"SYNTHETIC white_bread_meal 7738bd\",\"s"
+  },
+  {
+   "step": 11,
+   "check": "mode B plan meals labelled with evidence class (reliable observed only)",
+   "passed": true,
+   "detail": {}
+  },
+  {
+   "step": 11,
+   "check": "mode C refused without research authorization",
+   "passed": true,
+   "detail": 403
+  },
+  {
+   "step": 11,
+   "check": "ketogenic plan refused without explicit authorization",
+   "passed": true,
+   "detail": 422
+  },
+  {
+   "step": 12,
+   "check": "draft plan hidden from patient",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 12,
+   "check": "clinician approved exact plan version",
+   "passed": true,
+   "detail": "{\"version\":1,\"supersedes_id\":null,\"strategy\":\"maintenance\",\"status\":\"approved\",\"content\":{\"status\":\"candidate\",\"version\":\"planner-v1\",\"mode\":\"measured_response\",\"days\":[{\"day\":1,\"meals\":[{\"slot\":\"brea"
+  },
+  {
+   "step": 12,
+   "check": "second approval of same version refused",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 13,
+   "check": "patient sees approved plan with rationale",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 13,
+   "check": "unassigned clinician cannot access patient",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 13,
+   "check": "patient cannot read research reports",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 14,
+   "check": "monitoring series available, no causal attribution",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 15,
+   "check": "reassessment: week-12 CGM and labs compared descriptively",
+   "passed": true,
+   "detail": [
+    "hba1c",
+    "fasting_insulin",
+    "hdl",
+    "fasting_glucose",
+    "triglycerides",
+    "sleep_hours"
+   ]
+  },
+  {
+   "step": 15,
+   "check": "metabolic-psychiatry view exploratory, no autonomous decisions",
+   "passed": true,
+   "detail": "{\"associations\":[{\"x\":\"sleep_hours\",\"y\":\"glucose_daily_mean\",\"status\":\"insufficient_data\",\"n\":0}],\"competing_formulations\":[],\"treatments\":[],\"assessments\":[],\"medications\":[{\"name\":\"Quetiapine\",\"cate"
+  },
+  {
+   "step": 16,
+   "check": "patient longitudinal report excludes experimental outputs",
+   "passed": true,
+   "detail": null
+  },
+  {
+   "step": 16,
+   "check": "clinical export withholds experimental calibration state",
+   "passed": true,
+   "detail": null
+  }
+ ],
+ "failures": 0
+}

@@ -1,0 +1,846 @@
+{
+ "generated_at": "2026-12-03T16:23:35.481708+00:00",
+ "target": "iauc-v1-premeal15min-positive-linear-maxgap15",
+ "research_only": true,
+ "licenses": {
+  "cgmacros": "CC-BY-NC-SA-4.0 (non-commercial research only)",
+  "duke": "PhysioNet ODC-By 1.0",
+  "but": "PhysioNet CC BY 4.0"
+ },
+ "hyperparameters": "fixed in advance; no tuning on evaluation splits",
+ "quick_mode": false,
+ "results": [
+  {
+   "dataset": "cgmacros",
+   "design": "unseen individuals: 5-fold GroupKFold by participant",
+   "features": [
+    "energy",
+    "carbohydrate",
+    "protein",
+    "fat",
+    "fiber",
+    "hour_sin",
+    "hour_cos",
+    "baseline_glucose",
+    "glucose_trend_30min",
+    "minutes_since_previous_meal",
+    "carb_prior_3h",
+    "carb_prior_6h",
+    "hr_pre30_mean",
+    "mets_pre2h_mean",
+    "age",
+    "sex_female",
+    "bmi",
+    "hba1c",
+    "fasting_glucose",
+    "fasting_insulin",
+    "triglycerides",
+    "hdl"
+   ],
+   "models": {
+    "population_mean": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 140.063691857964,
+     "rmse": 183.30047941265158,
+     "r2": -0.0073873235072725585,
+     "pearson_r": -0.11570040380694656,
+     "spearman": -0.0840398457211869,
+     "within_person_spearman": NaN,
+     "within_person_subjects": 31,
+     "calibration_slope": -4.069599910782166,
+     "mae_ci95_subject_bootstrap": [
+      126.99841869211245,
+      154.54036795653673
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      -0.20372152334798946,
+      0.004181992075649741
+     ]
+    },
+    "carbohydrate_only": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 135.81269422970146,
+     "rmse": 180.9045059917706,
+     "r2": 0.01877625609506428,
+     "pearson_r": 0.15561994050908406,
+     "spearman": 0.25916158988442123,
+     "within_person_spearman": 0.3512622194241655,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.678490511930347,
+     "mae_ci95_subject_bootstrap": [
+      120.8411258641793,
+      151.03549425562844
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.10827442301001818,
+      0.24558183642654038
+     ]
+    },
+    "energy_only": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 138.32828557903554,
+     "rmse": 182.14615308577143,
+     "r2": 0.005260676146268017,
+     "pearson_r": 0.07952546915391316,
+     "spearman": 0.15681359424166766,
+     "within_person_spearman": 0.2192875190083064,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.7091848173666833,
+     "mae_ci95_subject_bootstrap": [
+      124.72387959560254,
+      153.30068787927314
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.04214806168806029,
+      0.12247323692232015
+     ]
+    },
+    "hierarchical_fixed_effects": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 133.47366017564053,
+     "rmse": 176.82675083413423,
+     "r2": 0.06251308723785765,
+     "pearson_r": 0.26537862048459937,
+     "spearman": 0.30301140064290805,
+     "within_person_spearman": 0.36764240696644296,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.7490460706113705,
+     "mae_ci95_subject_bootstrap": [
+      118.79637921966581,
+      147.15586050059815
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.21702657610443804,
+      0.3362438739485255
+     ]
+    },
+    "linear": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 136.56135998097463,
+     "rmse": 186.63302935163588,
+     "r2": -0.04435052823854346,
+     "pearson_r": 0.32040647665972094,
+     "spearman": 0.36430605158119217,
+     "within_person_spearman": 0.5210430147247632,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.4558124879249553,
+     "mae_ci95_subject_bootstrap": [
+      119.1381311506117,
+      157.52406991536617
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.20706133907705956,
+      0.4200246735037516
+     ]
+    },
+    "ridge": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 135.2103987735001,
+     "rmse": 184.06906862641625,
+     "r2": -0.015853098457876413,
+     "pearson_r": 0.3288542663762423,
+     "spearman": 0.368441084144203,
+     "within_person_spearman": 0.5165826452188279,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.483465048259054,
+     "mae_ci95_subject_bootstrap": [
+      118.77405929189612,
+      155.35423858573543
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.2147386600573991,
+      0.4261237125713392
+     ]
+    },
+    "elastic_net": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 124.83201964849101,
+     "rmse": 166.35347059288313,
+     "r2": 0.17027722402157308,
+     "pearson_r": 0.4134699276252352,
+     "spearman": 0.409978778063559,
+     "within_person_spearman": 0.46690119001847674,
+     "within_person_subjects": 45,
+     "calibration_slope": 1.062438352552791,
+     "mae_ci95_subject_bootstrap": [
+      112.2062282597564,
+      137.33431388271237
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.3243305833373005,
+      0.48271934255453497
+     ]
+    },
+    "random_forest": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 110.42624570690317,
+     "rmse": 148.92588168929993,
+     "r2": 0.3350183827935975,
+     "pearson_r": 0.5790918379499659,
+     "spearman": 0.5544403885138263,
+     "within_person_spearman": 0.5752064028795445,
+     "within_person_subjects": 45,
+     "calibration_slope": 1.0053514887195065,
+     "mae_ci95_subject_bootstrap": [
+      96.8501515640808,
+      121.25150316686255
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.45951722785217547,
+      0.6694153015341907
+     ]
+    },
+    "gradient_boosting": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 109.3301487008042,
+     "rmse": 149.90607116302675,
+     "r2": 0.3262361216441618,
+     "pearson_r": 0.5786945411801455,
+     "spearman": 0.5687715073105989,
+     "within_person_spearman": 0.5680580853579393,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.8620101041641232,
+     "mae_ci95_subject_bootstrap": [
+      96.56393560948862,
+      121.17177289434791
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.467215290465999,
+      0.6791417527999557
+     ]
+    },
+    "catboost": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 107.44944725139926,
+     "rmse": 146.08376835590613,
+     "r2": 0.3601573189125893,
+     "pearson_r": 0.6009617320518609,
+     "spearman": 0.5731299284662768,
+     "within_person_spearman": 0.5975159035536715,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.9525239437091982,
+     "mae_ci95_subject_bootstrap": [
+      94.88470296396544,
+      118.20257542189808
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.49314743748581896,
+      0.6842846767268836
+     ]
+    },
+    "xgboost": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 108.004485566779,
+     "rmse": 147.61412800434383,
+     "r2": 0.3466812376322148,
+     "pearson_r": 0.5922229012603529,
+     "spearman": 0.5597289985280707,
+     "within_person_spearman": 0.5903542694976133,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.9031722358276856,
+     "mae_ci95_subject_bootstrap": [
+      95.3401899398124,
+      120.04999476813632
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.48951455035468744,
+      0.6797101741489284
+     ]
+    }
+   },
+   "fit_seconds": {
+    "linear": 0.0,
+    "ridge": 0.0,
+    "elastic_net": 0.0,
+    "random_forest": 3.0,
+    "gradient_boosting": 1.8,
+    "catboost": 1.1,
+    "xgboost": 0.9
+   },
+   "lowest_mae_model": "catboost",
+   "best_vs_population_mean": {
+    "n_meals": 1229,
+    "n_subjects": 45,
+    "mae_difference": -32.614244606564725,
+    "ci95": [
+     -42.507648841380856,
+     -21.876707477968015
+    ]
+   },
+   "best_vs_carbohydrate_only": {
+    "n_meals": 1229,
+    "n_subjects": 45,
+    "mae_difference": -28.363246978302207,
+    "ci95": [
+     -38.39212187433711,
+     -17.525619900315917
+    ]
+   },
+   "individual_mean": "not estimable for unseen individuals (no personal history)"
+  },
+  {
+   "dataset": "cgmacros (core features)",
+   "design": "unseen individuals: 5-fold GroupKFold by participant",
+   "features": [
+    "energy",
+    "carbohydrate",
+    "protein",
+    "fat",
+    "fiber",
+    "hour_sin",
+    "hour_cos",
+    "baseline_glucose"
+   ],
+   "models": {
+    "population_mean": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 140.063691857964,
+     "rmse": 183.30047941265158,
+     "r2": -0.0073873235072725585,
+     "pearson_r": -0.11570040380694656,
+     "spearman": -0.0840398457211869,
+     "within_person_spearman": NaN,
+     "within_person_subjects": 31,
+     "calibration_slope": -4.069599910782166,
+     "mae_ci95_subject_bootstrap": [
+      126.99841869211245,
+      154.54036795653673
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      -0.20372152334798946,
+      0.004181992075649741
+     ]
+    },
+    "carbohydrate_only": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 135.81269422970146,
+     "rmse": 180.9045059917706,
+     "r2": 0.01877625609506428,
+     "pearson_r": 0.15561994050908406,
+     "spearman": 0.25916158988442123,
+     "within_person_spearman": 0.3512622194241655,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.678490511930347,
+     "mae_ci95_subject_bootstrap": [
+      120.8411258641793,
+      151.03549425562844
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.10827442301001818,
+      0.24558183642654038
+     ]
+    },
+    "energy_only": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 138.32828557903554,
+     "rmse": 182.14615308577143,
+     "r2": 0.005260676146268017,
+     "pearson_r": 0.07952546915391316,
+     "spearman": 0.15681359424166766,
+     "within_person_spearman": 0.2192875190083064,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.7091848173666833,
+     "mae_ci95_subject_bootstrap": [
+      124.72387959560254,
+      153.30068787927314
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.04214806168806029,
+      0.12247323692232015
+     ]
+    },
+    "hierarchical_fixed_effects": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 133.47366017564053,
+     "rmse": 176.82675083413423,
+     "r2": 0.06251308723785765,
+     "pearson_r": 0.26537862048459937,
+     "spearman": 0.30301140064290805,
+     "within_person_spearman": 0.36764240696644296,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.7490460706113705,
+     "mae_ci95_subject_bootstrap": [
+      118.79637921966581,
+      147.15586050059815
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.21702657610443804,
+      0.3362438739485255
+     ]
+    },
+    "linear": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 132.6651380812483,
+     "rmse": 177.11990548870094,
+     "r2": 0.05940205946632915,
+     "pearson_r": 0.2733539273494177,
+     "spearman": 0.32079644081076425,
+     "within_person_spearman": 0.3963343212669729,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.6883256479900501,
+     "mae_ci95_subject_bootstrap": [
+      117.93652973463155,
+      147.08995610920434
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.23237136988928891,
+      0.3430948819055541
+     ]
+    },
+    "ridge": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 132.64208652064548,
+     "rmse": 176.65729636949882,
+     "r2": 0.06430902844154152,
+     "pearson_r": 0.2758595137483247,
+     "spearman": 0.31982071178935373,
+     "within_person_spearman": 0.3946228134653796,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.717564417723791,
+     "mae_ci95_subject_bootstrap": [
+      117.8767143979366,
+      147.00407723372265
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.23318678840833332,
+      0.3429661111498224
+     ]
+    },
+    "elastic_net": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 134.03938779740307,
+     "rmse": 176.00043933498415,
+     "r2": 0.07125436906563876,
+     "pearson_r": 0.2713367839047772,
+     "spearman": 0.30627804248851065,
+     "within_person_spearman": 0.3817753225257677,
+     "within_person_subjects": 45,
+     "calibration_slope": 1.2185931862537522,
+     "mae_ci95_subject_bootstrap": [
+      119.67728069728982,
+      148.97253175688772
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.22673854187380368,
+      0.33167520301856285
+     ]
+    },
+    "random_forest": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 119.10238470914337,
+     "rmse": 158.34330704963534,
+     "r2": 0.24825819557414897,
+     "pearson_r": 0.505656996131536,
+     "spearman": 0.46329358543745497,
+     "within_person_spearman": 0.4700957158541736,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.8550431280030135,
+     "mae_ci95_subject_bootstrap": [
+      107.9445512723351,
+      130.3055812783763
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.411783219424586,
+      0.5782960323338191
+     ]
+    },
+    "gradient_boosting": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 121.50662515048117,
+     "rmse": 162.24606794307297,
+     "r2": 0.21074445684638243,
+     "pearson_r": 0.49518218608073006,
+     "spearman": 0.4544921049777942,
+     "within_person_spearman": 0.43429075686610524,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.7274945993826175,
+     "mae_ci95_subject_bootstrap": [
+      109.14017430344701,
+      133.29559285453658
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.40301223328413344,
+      0.5710065224440469
+     ]
+    },
+    "catboost": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 118.49048901727603,
+     "rmse": 157.79932180921935,
+     "r2": 0.2534145107649559,
+     "pearson_r": 0.5145937207858928,
+     "spearman": 0.4792537639138145,
+     "within_person_spearman": 0.4873370572871589,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.8299879798207814,
+     "mae_ci95_subject_bootstrap": [
+      106.19548733612876,
+      130.18286784403276
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.4267334904309444,
+      0.5869584221552879
+     ]
+    },
+    "xgboost": {
+     "n_meals": 1229,
+     "n_subjects": 45,
+     "mae": 119.32269438728434,
+     "rmse": 160.08981971567684,
+     "r2": 0.23158344828434707,
+     "pearson_r": 0.4998053133803798,
+     "spearman": 0.4725544164654966,
+     "within_person_spearman": 0.4745354159788394,
+     "within_person_subjects": 45,
+     "calibration_slope": 0.7878844419185441,
+     "mae_ci95_subject_bootstrap": [
+      106.55514772095805,
+      130.90555264047933
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.41535435515416985,
+      0.570134805511708
+     ]
+    }
+   },
+   "fit_seconds": {
+    "linear": 0.0,
+    "ridge": 0.0,
+    "elastic_net": 0.0,
+    "random_forest": 2.4,
+    "gradient_boosting": 1.4,
+    "catboost": 0.7,
+    "xgboost": 0.4
+   },
+   "lowest_mae_model": "catboost",
+   "best_vs_population_mean": {
+    "n_meals": 1229,
+    "n_subjects": 45,
+    "mae_difference": -21.57320284068794,
+    "ci95": [
+     -30.480851515697534,
+     -12.271589097183064
+    ]
+   },
+   "best_vs_carbohydrate_only": {
+    "n_meals": 1229,
+    "n_subjects": 45,
+    "mae_difference": -17.322205212425423,
+    "ci95": [
+     -26.744919946269082,
+     -7.832726410739309
+    ]
+   },
+   "individual_mean": "not estimable for unseen individuals (no personal history)"
+  },
+  {
+   "dataset": "duke",
+   "design": "unseen individuals: 5-fold GroupKFold by participant",
+   "features": [
+    "energy",
+    "carbohydrate",
+    "protein",
+    "fat",
+    "fiber",
+    "hour_sin",
+    "hour_cos",
+    "baseline_glucose"
+   ],
+   "models": {
+    "population_mean": {
+     "n_meals": 268,
+     "n_subjects": 14,
+     "mae": 86.01391641789921,
+     "rmse": 113.5522937585966,
+     "r2": -0.0065081851380695,
+     "pearson_r": -0.1034711956767576,
+     "spearman": -0.09046489615648115,
+     "within_person_spearman": NaN,
+     "within_person_subjects": 9,
+     "calibration_slope": -3.7317543978162284,
+     "mae_ci95_subject_bootstrap": [
+      75.11921937681039,
+      97.52972532795384
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      -0.2560733467831237,
+      0.08920708079267527
+     ]
+    },
+    "carbohydrate_only": {
+     "n_meals": 268,
+     "n_subjects": 14,
+     "mae": 83.32882958399819,
+     "rmse": 114.44830900238671,
+     "r2": -0.02245510756653757,
+     "pearson_r": 0.1613057304514392,
+     "spearman": 0.3421991957904092,
+     "within_person_spearman": 0.34902460377798317,
+     "within_person_subjects": 14,
+     "calibration_slope": 0.42349730133066915,
+     "mae_ci95_subject_bootstrap": [
+      70.80573981116734,
+      93.43857746907948
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.03439790807615086,
+      0.384910242465289
+     ]
+    },
+    "energy_only": {
+     "n_meals": 268,
+     "n_subjects": 14,
+     "mae": 86.62402824025682,
+     "rmse": 114.64480858118074,
+     "r2": -0.02596908650613905,
+     "pearson_r": 0.05571726219896662,
+     "spearman": 0.12817029103211883,
+     "within_person_spearman": 0.16491965207776982,
+     "within_person_subjects": 14,
+     "calibration_slope": 0.2466383358897458,
+     "mae_ci95_subject_bootstrap": [
+      75.00858068836847,
+      97.07697146645796
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      -0.07782281193820181,
+      0.20336615749330664
+     ]
+    },
+    "hierarchical_fixed_effects": {
+     "n_meals": 268,
+     "n_subjects": 14,
+     "mae": 80.05203021717224,
+     "rmse": 111.61044182436277,
+     "r2": 0.02762195854573779,
+     "pearson_r": 0.2805574678748245,
+     "spearman": 0.44004494561442237,
+     "within_person_spearman": 0.44484702310935337,
+     "within_person_subjects": 14,
+     "calibration_slope": 0.5549479435684386,
+     "mae_ci95_subject_bootstrap": [
+      69.66921896962528,
+      91.8500286666572
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.18118137122851477,
+      0.4602665643453133
+     ]
+    },
+    "linear": {
+     "n_meals": 268,
+     "n_subjects": 14,
+     "mae": 79.14649332592418,
+     "rmse": 109.18171582871008,
+     "r2": 0.06948084328030857,
+     "pearson_r": 0.33407868968881144,
+     "spearman": 0.45237782368291457,
+     "within_person_spearman": 0.40987889571158126,
+     "within_person_subjects": 14,
+     "calibration_slope": 0.624005636757397,
+     "mae_ci95_subject_bootstrap": [
+      69.28988667978551,
+      89.7403413284495
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.213329204363475,
+      0.5263240894251883
+     ]
+    },
+    "ridge": {
+     "n_meals": 268,
+     "n_subjects": 14,
+     "mae": 79.84158074920117,
+     "rmse": 110.42459420620156,
+     "r2": 0.048174989826186065,
+     "pearson_r": 0.3008989874188157,
+     "spearman": 0.4616835974529978,
+     "within_person_spearman": 0.4234576877370554,
+     "within_person_subjects": 14,
+     "calibration_slope": 0.5976390341638504,
+     "mae_ci95_subject_bootstrap": [
+      69.46382789614444,
+      91.83578944898271
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.1969026246557284,
+      0.48838079081916386
+     ]
+    },
+    "elastic_net": {
+     "n_meals": 268,
+     "n_subjects": 14,
+     "mae": 80.76590121851363,
+     "rmse": 109.4884014093281,
+     "r2": 0.06424594456572008,
+     "pearson_r": 0.262466449441103,
+     "spearman": 0.45486684538409866,
+     "within_person_spearman": 0.4268025248333762,
+     "within_person_subjects": 14,
+     "calibration_slope": 0.8053223489546252,
+     "mae_ci95_subject_bootstrap": [
+      69.39297170626811,
+      91.89064689567505
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.163069856631763,
+      0.44473349059366324
+     ]
+    },
+    "random_forest": {
+     "n_meals": 268,
+     "n_subjects": 14,
+     "mae": 77.29312673563987,
+     "rmse": 105.55953534679162,
+     "r2": 0.13019794789888917,
+     "pearson_r": 0.39801281121438625,
+     "spearman": 0.4750539835652702,
+     "within_person_spearman": 0.43741271530298836,
+     "within_person_subjects": 14,
+     "calibration_slope": 0.7149710274225524,
+     "mae_ci95_subject_bootstrap": [
+      63.25311816583142,
+      90.94142932446309
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.2562396500192548,
+      0.5703437060747367
+     ]
+    },
+    "gradient_boosting": {
+     "n_meals": 268,
+     "n_subjects": 14,
+     "mae": 81.2716076965421,
+     "rmse": 112.56898164235899,
+     "r2": 0.010848161095795117,
+     "pearson_r": 0.3373383991465852,
+     "spearman": 0.3943001925238976,
+     "within_person_spearman": 0.3456640745001359,
+     "within_person_subjects": 14,
+     "calibration_slope": 0.5130966744328296,
+     "mae_ci95_subject_bootstrap": [
+      65.98146209385739,
+      95.85562730581734
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.21020693517205885,
+      0.48558594611635775
+     ]
+    },
+    "catboost": {
+     "n_meals": 268,
+     "n_subjects": 14,
+     "mae": 76.9868352007435,
+     "rmse": 109.66646492605594,
+     "r2": 0.06119979268645914,
+     "pearson_r": 0.33605815880452855,
+     "spearman": 0.4222702041487839,
+     "within_person_spearman": 0.3981455192904207,
+     "within_person_subjects": 14,
+     "calibration_slope": 0.5972253644092776,
+     "mae_ci95_subject_bootstrap": [
+      63.092579284079854,
+      92.35138704319009
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.1546303344073268,
+      0.5483740473484027
+     ]
+    },
+    "xgboost": {
+     "n_meals": 268,
+     "n_subjects": 14,
+     "mae": 81.91292381495744,
+     "rmse": 111.91209130433197,
+     "r2": 0.022358764528557562,
+     "pearson_r": 0.333565605123672,
+     "spearman": 0.3874690988344393,
+     "within_person_spearman": 0.36735251045728123,
+     "within_person_subjects": 14,
+     "calibration_slope": 0.5287113388189105,
+     "mae_ci95_subject_bootstrap": [
+      67.08565544500239,
+      96.93487457089974
+     ],
+     "pearson_ci95_subject_bootstrap": [
+      0.20877851192974156,
+      0.49418854079677227
+     ]
+    }
+   },
+   "fit_seconds": {
+    "linear": 0.0,
+    "ridge": 0.0,
+    "elastic_net": 0.0,
+    "random_forest": 2.1,
+    "gradient_boosting": 0.8,
+    "catboost": 0.5,
+    "xgboost": 0.4
+   },
+   "lowest_mae_model": "catboost",
+   "best_vs_population_mean": {
+    "n_meals": 268,
+    "n_subjects": 14,
+    "mae_difference": -9.0270812171557,
+    "ci95": [
+     -17.94094617643191,
+     -0.7747678675914811
+    ]
+   },
+   "best_vs_carbohydrate_only": {
+    "n_meals": 268,
+    "n_subjects": 14,
+    "mae_difference": -6.34199438325469,
+    "ci95": [
+     -12.710655385054768,
+     -0.006507110300902182
+    ]
+   },
+   "individual_mean": "not estimable for unseen individuals (no personal history)"
+  }
+ ],
+ "cohort_quality": {
+  "duke": {
+   "unconfirmed_timezones": "Source timestamps interpreted on an arbitrary UTC analysis axis, not confirmed UTC",
+   "excluded_windows": {
+    "contaminated_window": 258,
+    "preceding_meal_under2h": 128,
+    "insufficient_coverage": 10,
+    "insufficient_data": 41
+   },
+   "files": 15,
+   "rejected_files": [
+    {
+     "subject": "003",
+     "reason": "Food log lacks documented header; no guessed column mapping"
+    }
+   ]
+  },
+  "but": {
+   "excluded_windows": 3102,
+   "fiber": "unavailable; training-only imputer used",
+   "time_basis": "Source deidentified shifted local wall time on arbitrary UTC analysis axis"
+  }
+ }
+}

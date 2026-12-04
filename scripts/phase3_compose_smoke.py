@@ -20,7 +20,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     if args.url not in {"http://localhost:3000", "http://127.0.0.1:3000"}:
         raise SystemExit("Synthetic smoke script is restricted to local development")
-    manifest = json.loads(Path("documentation/phase3-demo-accounts.json").read_text())
+    manifest = json.loads(Path(".local/phase3-demo-accounts.json").read_text())
     if not manifest["synthetic"]:
         raise SystemExit("Fictional account manifest required")
     with httpx.Client(base_url=args.url, timeout=30, trust_env=False) as client:

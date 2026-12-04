@@ -2,6 +2,9 @@ import { useState } from "react";
 import { api } from "./api";
 import { Brand, ArrowIcon, Button, Field, Form, Tag } from "./components";
 import { AccountSecurity } from "./Care";
+const demoPassword =
+  (import.meta as unknown as { env?: Record<string, string | undefined> }).env
+    ?.VITE_DEV_DEMO_PASSWORD ?? "";
 export default function Auth({
   onLogin,
   sandbox,
@@ -22,6 +25,12 @@ export default function Auth({
     [message, setMessage] = useState(""),
     [demoBusy, setDemoBusy] = useState(false);
   const demo = async (clinical: boolean, followup = false) => {
+    if (!demoPassword) {
+      setMessage(
+        "Synthetic demonstration sign-in is unavailable in this build. Use your account invitation to sign in.",
+      );
+      return;
+    }
     setDemoBusy(true);
     setMessage("");
     try {
@@ -34,7 +43,7 @@ export default function Auth({
             : followup
               ? "synthetic-patient-02@example.com"
               : "synthetic-patient-01@example.com",
-          password: "SyntheticLocalOnly123!",
+          password: demoPassword,
         },
       );
       if (result.mfa_setup_required) setMode("mfa");
