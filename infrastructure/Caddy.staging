@@ -1,0 +1,26 @@
+{
+    admin off
+    log {
+        exclude http.log.error
+    }
+    auto_https off
+}
+:3000 {
+    request_body {
+        max_size 12MB
+    }
+    reverse_proxy api:3000
+}
+https://proxy:9443, https://localhost:3443 {
+    tls /run/secrets/proxy.crt /run/secrets/proxy.key
+    request_body {
+        max_size 16MB
+    }
+    @storage host proxy
+    handle @storage {
+        reverse_proxy storage:9000
+    }
+    handle {
+        reverse_proxy api:3000
+    }
+}

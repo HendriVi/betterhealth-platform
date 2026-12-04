@@ -16,13 +16,17 @@ export default function Billing({
     Record<string, number | null>
   > | null>(null);
   const [offers, setOffers] = useState<Offer[]>([]),
+    [provider, setProvider] = useState("local_sandbox"),
     [offer, setOffer] = useState<Offer | null>(null),
     [checkout, setCheckout] = useState(""),
     [order, setOrder] = useState<Order | null>(null),
     [message, setMessage] = useState("");
   useEffect(() => {
-    api<{ items: Offer[] }>("/commerce/catalog")
-      .then((r) => setOffers(r.items))
+    api<{ items: Offer[]; provider?: string }>("/commerce/catalog")
+      .then((r) => {
+        setOffers(r.items);
+        setProvider(r.provider || "local_sandbox");
+      })
       .catch((e) => setMessage(e.message));
   }, []);
   return (
@@ -142,7 +146,12 @@ export default function Billing({
             Load logged nutrient totals
           </Button>
           {weekly && (
-            <div className="table-scroll">
+            <div
+              className="table-scroll"
+              tabIndex={0}
+              role="region"
+              aria-label="Nutrition totals scroll area"
+            >
               <table>
                 <caption className="sr-only">Logged nutrition totals</caption>
                 <thead>
@@ -206,7 +215,7 @@ export default function Billing({
           <p className="notice">
             Sandbox only. No charge or real medical order occurs.
           </p>
-          {offer.kind === "diagnostic" && !order ? (
+          {offer.kind !== "subscription" && !order ? (
             <Form
               label="Request clinician suitability review"
               onSave={async (f) => {
@@ -230,6 +239,18 @@ export default function Billing({
               </p>
               <Button
                 onClick={async () => {
+                  if (provider === "stripe_test") {
+                    try {
+                      const r = await api<{ url: string }>(
+                        "/payments/checkouts/" + checkout + "/session",
+                        "POST",
+                      );
+                      location.assign(r.url);
+                    } catch (e) {
+                      setMessage((e as Error).message);
+                    }
+                    return;
+                  }
                   await api(
                     "/commerce/checkouts/" + checkout + "/sandbox-confirm",
                     "POST",
@@ -238,7 +259,9 @@ export default function Billing({
                   saved();
                 }}
               >
-                Confirm sandbox payment
+                {provider === "stripe_test"
+                  ? "Continue to Stripe test checkout"
+                  : "Confirm sandbox payment"}
               </Button>
             </>
           ) : (

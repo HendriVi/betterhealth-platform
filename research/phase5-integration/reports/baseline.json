@@ -1,0 +1,44 @@
+{
+  "baseline_head": "04e31db3fc41a9062928cbefc40ffd31f5b727d8",
+  "sqlite": {
+    "passed": 105,
+    "skipped": 1,
+    "warnings": 15,
+    "seconds": 84.21
+  },
+  "postgresql17": {
+    "passed": 106,
+    "warnings": 20,
+    "seconds": 122.05
+  },
+  "frontend_unit": {
+    "passed": 4
+  },
+  "browser": {
+    "passed": 5,
+    "duration": "1.4m",
+    "actual_backend": true,
+    "tls_loopback": true
+  },
+  "clinical_activation": false,
+  "private_preview_at_audit": "not running; synthetic review restarted for baseline",
+  "exact_production_compose_startup": "not verified",
+  "backup": {
+    "created_utc": "2026-12-04",
+    "archive": "/workspace/betterhealth-private-backups/before-rc2-integration-20261204/phase5-before-rc2.tar.gz.fernet",
+    "archive_bytes": 73118520,
+    "sha256": "2bf0e4bdec144d2d38595d966fe70e28ac60e53492e432921b8426b8e9f7de74",
+    "authenticated_decryption": "passed",
+    "all_file_hashes_match": true,
+    "files_verified": 1358,
+    "sqlite_integrity": {
+      "betterhealth-phase5-synthetic-review.db": "ok",
+      "betterhealth.db": "ok"
+    },
+    "source_head": "04e31db3fc41a9062928cbefc40ffd31f5b727d8",
+    "uncommitted_status_entries": 84,
+    "source_and_scientific_artifacts_preserved": true,
+    "key_printed": false,
+    "publicly_exposed": false
+  }
+}

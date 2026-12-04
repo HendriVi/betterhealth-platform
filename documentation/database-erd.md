@@ -68,6 +68,13 @@ erDiagram
         VARCHAR_30 role PK
         VARCHAR_60 permission PK
     }
+    care_sites {
+        CHAR_32 org_id
+        VARCHAR_120 name
+        BOOLEAN active
+        CHAR_32 id PK
+        DATETIME created_at
+    }
     evidence_estimates {
         CHAR_32 study_id
         VARCHAR_160 outcome
@@ -121,6 +128,17 @@ erDiagram
         CHAR_32 id PK
         DATETIME created_at
     }
+    audit_checkpoints {
+        CHAR_32 org_id
+        CHAR_32 actor_id
+        JSON event_hashes
+        VARCHAR_64 previous_digest
+        VARCHAR_64 digest
+        VARCHAR_64 signature
+        VARCHAR_32 key_id
+        CHAR_32 id PK
+        DATETIME created_at
+    }
     learning_snapshots {
         CHAR_32 org_id
         CHAR_32 actor_id
@@ -149,6 +167,17 @@ erDiagram
         BOOLEAN synthetic
         INTEGER age
         VARCHAR_50 sex
+        CHAR_32 id PK
+        DATETIME created_at
+    }
+    pilot_protocols {
+        CHAR_32 org_id
+        CHAR_32 owner_id
+        VARCHAR_120 name
+        INTEGER target_size
+        VARCHAR_25 status
+        JSON config
+        JSON review
         CHAR_32 id PK
         DATETIME created_at
     }
@@ -245,6 +274,16 @@ erDiagram
         JSON challenges
         DATETIME review_at
         CHAR_32 owner_id
+        CHAR_32 id PK
+        DATETIME created_at
+        CHAR_32 patient_id
+    }
+    care_referrals {
+        CHAR_32 site_id
+        CHAR_32 source_org_id
+        VARCHAR_25 status
+        TEXT consent_reference
+        CHAR_32 accepted_by
         CHAR_32 id PK
         DATETIME created_at
         CHAR_32 patient_id
@@ -395,6 +434,16 @@ erDiagram
         DATETIME created_at
         CHAR_32 patient_id
     }
+    pilot_enrollments {
+        CHAR_32 protocol_id
+        DATETIME starts_at
+        VARCHAR_40 arm
+        BOOLEAN research
+        VARCHAR_25 status
+        CHAR_32 id PK
+        DATETIME created_at
+        CHAR_32 patient_id
+    }
     research_hypotheses {
         CHAR_32 author_id
         VARCHAR_60 family
@@ -492,6 +541,18 @@ erDiagram
         JSON coverage
         TEXT reference
         CHAR_32 checkout_id
+        CHAR_32 id PK
+        DATETIME created_at
+        CHAR_32 patient_id
+    }
+    commerce_invoices {
+        CHAR_32 checkout_id
+        VARCHAR_180 provider_reference
+        VARCHAR_50 number
+        INTEGER amount_centimes
+        VARCHAR_3 currency
+        VARCHAR_20 status
+        JSON details
         CHAR_32 id PK
         DATETIME created_at
         CHAR_32 patient_id
@@ -599,6 +660,29 @@ erDiagram
         DATETIME created_at
         CHAR_32 patient_id
     }
+    payment_attempts {
+        CHAR_32 checkout_id
+        VARCHAR_30 provider
+        VARCHAR_150 session_id
+        VARCHAR_150 subscription_id
+        VARCHAR_150 payment_intent_id
+        TEXT url
+        CHAR_32 id PK
+        DATETIME created_at
+        CHAR_32 patient_id
+    }
+    pilot_visits {
+        CHAR_32 enrollment_id
+        INTEGER week
+        INTEGER revision
+        DATETIME measured_at
+        VARCHAR_60 timezone
+        JSON details
+        CHAR_32 actor_id
+        CHAR_32 id PK
+        DATETIME created_at
+        CHAR_32 patient_id
+    }
     predictions {
         CHAR_32 model_id
         CHAR_32 meal_id
@@ -618,6 +702,20 @@ erDiagram
         DATETIME created_at
         CHAR_32 patient_id
     }
+    appointment_requests {
+        VARCHAR_40 kind
+        DATETIME preferred_at
+        VARCHAR_60 timezone
+        VARCHAR_30 status
+        DATETIME confirmed_at
+        CHAR_32 clinician_id
+        CHAR_32 order_id
+        TEXT note
+        INTEGER version
+        CHAR_32 id PK
+        DATETIME created_at
+        CHAR_32 patient_id
+    }
     diagnostic_order_events {
         CHAR_32 order_id
         CHAR_32 actor_id
@@ -627,18 +725,23 @@ erDiagram
         DATETIME created_at
         CHAR_32 patient_id
     }
+    organizations ||--o{ care_sites : org_id
     evidence_studies ||--o{ evidence_estimates : study_id
     foods ||--o{ nutrients : food_id
     organizations ||--o{ recipes : org_id
-    organizations ||--o{ research_cohorts : org_id
     research_datasets ||--o{ research_cohorts : dataset_id
+    organizations ||--o{ research_cohorts : org_id
     organizations ||--o{ users : org_id
     users ||--o{ action_tokens : user_id
+    organizations ||--o{ audit_checkpoints : org_id
+    users ||--o{ audit_checkpoints : actor_id
     organizations ||--o{ learning_snapshots : org_id
     users ||--o{ learning_snapshots : actor_id
     users ||--o{ model_versions : approved_by
-    users ||--o{ patients : user_id
     organizations ||--o{ patients : org_id
+    users ||--o{ patients : user_id
+    users ||--o{ pilot_protocols : owner_id
+    organizations ||--o{ pilot_protocols : org_id
     foods ||--o{ recipe_ingredients : food_id
     recipes ||--o{ recipe_ingredients : recipe_id
     users ||--o{ sessions : user_id
@@ -647,23 +750,27 @@ erDiagram
     patients ||--o{ assessments : patient_id
     users ||--o{ assignments : clinician_id
     patients ||--o{ assignments : patient_id
-    organizations ||--o{ audit_logs : org_id
     patients ||--o{ audit_logs : patient_id
     users ||--o{ audit_logs : actor_id
-    patients ||--o{ brain_formulations : patient_id
+    organizations ||--o{ audit_logs : org_id
     users ||--o{ brain_formulations : author_id
     brain_formulations ||--o{ brain_formulations : supersedes_id
+    patients ||--o{ brain_formulations : patient_id
     care_diary ||--o{ care_diary : supersedes_id
     users ||--o{ care_diary : reviewed_by
     patients ||--o{ care_diary : patient_id
     users ||--o{ care_episodes : owner_id
     patients ||--o{ care_episodes : patient_id
+    users ||--o{ care_referrals : accepted_by
+    patients ||--o{ care_referrals : patient_id
+    care_sites ||--o{ care_referrals : site_id
+    organizations ||--o{ care_referrals : source_org_id
     commerce_offers ||--o{ commerce_checkouts : offer_id
     patients ||--o{ commerce_checkouts : patient_id
-    users ||--o{ consents : actor_id
     patients ||--o{ consents : patient_id
-    patients ||--o{ individual_bayesian_beliefs : patient_id
+    users ||--o{ consents : actor_id
     users ||--o{ individual_bayesian_beliefs : clinician_id
+    patients ||--o{ individual_bayesian_beliefs : patient_id
     patients ||--o{ jobs : patient_id
     users ||--o{ learning_candidates : approved_by
     organizations ||--o{ learning_candidates : org_id
@@ -672,79 +779,91 @@ erDiagram
     patients ||--o{ meals : patient_id
     patients ||--o{ medical_history : patient_id
     users ||--o{ medical_history : verified_by
-    patients ||--o{ medications : patient_id
     users ||--o{ medications : verified_by
+    patients ||--o{ medications : patient_id
     patients ||--o{ microbiome_samples : patient_id
     users ||--o{ n_of_1_experiments : clinician_id
     patients ||--o{ n_of_1_experiments : patient_id
     patients ||--o{ nutrition_plans : patient_id
-    users ||--o{ nutrition_plans : created_by
     nutrition_plans ||--o{ nutrition_plans : supersedes_id
-    observations ||--o{ observations : supersedes_id
+    users ||--o{ nutrition_plans : created_by
     patients ||--o{ observations : patient_id
-    patients ||--o{ onboarding : patient_id
+    observations ||--o{ observations : supersedes_id
     users ||--o{ onboarding : verified_by
+    patients ||--o{ onboarding : patient_id
+    patients ||--o{ pilot_enrollments : patient_id
+    pilot_protocols ||--o{ pilot_enrollments : protocol_id
+    research_hypotheses ||--o{ research_hypotheses : supersedes_id
     patients ||--o{ research_hypotheses : patient_id
     users ||--o{ research_hypotheses : author_id
-    research_hypotheses ||--o{ research_hypotheses : supersedes_id
-    patients ||--o{ research_runs : patient_id
-    research_cohorts ||--o{ research_runs : cohort_id
     organizations ||--o{ research_runs : org_id
+    research_cohorts ||--o{ research_runs : cohort_id
     users ||--o{ research_runs : actor_id
+    patients ||--o{ research_runs : patient_id
     patients ||--o{ sensors : patient_id
     patients ||--o{ treatments : patient_id
     users ||--o{ treatments : clinician_id
     patients ||--o{ uploads : patient_id
     meals ||--o{ adaptive_meal_updates : meal_id
     adaptive_meal_states ||--o{ adaptive_meal_updates : state_id
+    care_episodes ||--o{ care_episode_events : episode_id
     users ||--o{ care_episode_events : actor_id
     patients ||--o{ care_episode_events : patient_id
-    care_episodes ||--o{ care_episode_events : episode_id
     patients ||--o{ care_lab_reviews : patient_id
     users ||--o{ care_lab_reviews : reviewer_id
     observations ||--o{ care_lab_reviews : observation_id
     users ||--o{ clinical_approvals : clinician_id
     nutrition_plans ||--o{ clinical_approvals : plan_id
-    commerce_checkouts ||--o{ commerce_entitlements : checkout_id
     patients ||--o{ commerce_entitlements : patient_id
-    users ||--o{ diagnostic_orders : authorized_by
+    commerce_checkouts ||--o{ commerce_entitlements : checkout_id
+    patients ||--o{ commerce_invoices : patient_id
+    commerce_checkouts ||--o{ commerce_invoices : checkout_id
     patients ||--o{ diagnostic_orders : patient_id
+    users ||--o{ diagnostic_orders : authorized_by
     commerce_offers ||--o{ diagnostic_orders : offer_id
     commerce_checkouts ||--o{ diagnostic_orders : checkout_id
-    patients ||--o{ escalations : patient_id
     users ||--o{ escalations : acknowledged_by
     assessments ||--o{ escalations : assessment_id
-    sensors ||--o{ glucose_readings : sensor_id
+    patients ||--o{ escalations : patient_id
     observations ||--o{ glucose_readings : observation_id
-    individual_bayesian_beliefs ||--o{ individual_belief_updates : belief_id
+    sensors ||--o{ glucose_readings : sensor_id
     observations ||--o{ individual_belief_updates : observation_id
+    individual_bayesian_beliefs ||--o{ individual_belief_updates : belief_id
     observations ||--o{ lab_results : observation_id
-    learning_snapshots ||--o{ learning_members : snapshot_id
     consents ||--o{ learning_members : research_consent_id
     patients ||--o{ learning_members : patient_id
+    learning_snapshots ||--o{ learning_members : snapshot_id
     foods ||--o{ meal_items : food_id
     meals ||--o{ meal_items : meal_id
     microbiome_samples ||--o{ microbiome_features : sample_id
-    users ||--o{ model_deployments : actor_id
+    learning_candidates ||--o{ model_deployments : previous_id
     organizations ||--o{ model_deployments : org_id
     learning_candidates ||--o{ model_deployments : candidate_id
-    learning_candidates ||--o{ model_deployments : previous_id
+    users ||--o{ model_deployments : actor_id
     organizations ||--o{ model_drift_events : org_id
     learning_candidates ||--o{ model_drift_events : candidate_id
-    uploads ||--o{ neuro_recordings : raw_upload_id
-    users ||--o{ neuro_recordings : reviewed_by
     patients ||--o{ neuro_recordings : patient_id
+    users ||--o{ neuro_recordings : reviewed_by
+    uploads ||--o{ neuro_recordings : raw_upload_id
+    observations ||--o{ outcomes : observation_id
     treatments ||--o{ outcomes : treatment_id
     patients ||--o{ outcomes : patient_id
-    observations ||--o{ outcomes : observation_id
+    patients ||--o{ payment_attempts : patient_id
+    commerce_checkouts ||--o{ payment_attempts : checkout_id
+    pilot_enrollments ||--o{ pilot_visits : enrollment_id
+    patients ||--o{ pilot_visits : patient_id
+    users ||--o{ pilot_visits : actor_id
     model_versions ||--o{ predictions : model_id
     meals ||--o{ predictions : meal_id
     patients ||--o{ predictions : patient_id
-    patients ||--o{ research_recommendations : patient_id
     users ||--o{ research_recommendations : author_id
-    users ||--o{ research_recommendations : reviewed_by
     research_runs ||--o{ research_recommendations : run_id
-    users ||--o{ diagnostic_order_events : actor_id
+    patients ||--o{ research_recommendations : patient_id
+    users ||--o{ research_recommendations : reviewed_by
+    users ||--o{ appointment_requests : clinician_id
+    patients ||--o{ appointment_requests : patient_id
+    diagnostic_orders ||--o{ appointment_requests : order_id
     diagnostic_orders ||--o{ diagnostic_order_events : order_id
     patients ||--o{ diagnostic_order_events : patient_id
+    users ||--o{ diagnostic_order_events : actor_id
 ```

@@ -19,7 +19,9 @@ DB = Depends(get_db)
 
 def cookies(response, result):
     settings = get_settings()
-    secure = settings.environment in {"staging", "production"}
+    secure = settings.environment in {"staging", "production"} or (
+        settings.synthetic_preview and settings.public_url.startswith("https://")
+    )
     response.set_cookie(
         "bh_access",
         result["access_token"],
@@ -47,14 +49,15 @@ def config(response: Response):
     response.set_cookie(
         "bh_csrf",
         nonce,
-        secure=settings.environment in {"staging", "production"},
+        secure=settings.environment in {"staging", "production"}
+        or (settings.synthetic_preview and settings.public_url.startswith("https://")),
         samesite="strict",
         max_age=86400,
         path="/",
     )
     return {
         "csrf": nonce,
-        "sandbox": settings.environment in {"development", "test"},
+        "sandbox": settings.environment in {"development", "test"} or settings.synthetic_preview,
         "clinical_activation": False,
         "country": "CH",
         "monitoring": "Not continuously monitored",
@@ -64,7 +67,16 @@ def config(response: Response):
 @router.post("/login")
 def browser_login(body: Login, response: Response, db: Session = DB):
     cookies(response, login(body, db))
-    return {"authenticated": True}
+    user = db.scalar(select(User).where(User.email == str(body.email).lower()))
+    return {
+        "authenticated": True,
+        "mfa_setup_required": bool(
+            get_settings().enforce_staff_mfa
+            and user
+            and user.role in {"admin", "clinician", "dietitian", "researcher"}
+            and not user.mfa_enabled
+        ),
+    }
 
 
 @router.post("/refresh")
@@ -85,7 +97,10 @@ def browser_logout(response: Response, user=Depends(current_user), db: Session =
 
 
 def development():
-    if get_settings().environment not in {"development", "test"}:
+    if (
+        get_settings().environment not in {"development", "test"}
+        and not get_settings().synthetic_preview
+    ):
         raise HTTPException(
             503,
             "Public enrollment and recovery require reviewed mail and clinical release configuration",
@@ -94,10 +109,17 @@ def development():
 
 @router.post("/register", status_code=201)
 def register(body: Register, db: Session = DB):
-    development()
+    cfg = get_settings()
+    synthetic = cfg.environment in {"development", "test"} or cfg.synthetic_preview
+    if not synthetic and not cfg.public_enrollment_enabled:
+        raise HTTPException(
+            503, "Public enrollment awaits configured mail delivery and independent release review"
+        )
     if db.scalar(select(User).where(User.email == str(body.email).lower())):
         raise HTTPException(409, "Account unavailable; sign in or request recovery")
-    org = Organization(name="SYNTHETIC external demo account")
+    org = Organization(
+        name="SYNTHETIC external demo account" if synthetic else "External personal account"
+    )
     db.add(org)
     db.flush()
     user = User(
@@ -110,7 +132,7 @@ def register(body: Register, db: Session = DB):
     db.add(user)
     db.flush()
     patient = Patient(
-        org_id=org.id, user_id=user.id, label=body.label, age=body.age, synthetic=True
+        org_id=org.id, user_id=user.id, label=body.label, age=body.age, synthetic=synthetic
     )
     db.add(patient)
     db.flush()
@@ -132,9 +154,28 @@ def register(body: Register, db: Session = DB):
             expires_at=utcnow() + timedelta(hours=24),
         )
     )
-    audit(db, user, "auth.self_register.synthetic", patient.id, patient.id)
+    audit(
+        db,
+        user,
+        "auth.self_register.synthetic" if synthetic else "auth.self_register",
+        patient.id,
+        patient.id,
+    )
+    if not synthetic:
+        from app.integrations.email import send_action
+
+        try:
+            send_action(user.email, "verify", raw)
+        except Exception:
+            raise HTTPException(
+                503, "Verification delivery unavailable; please retry later"
+            ) from None
     db.commit()
-    return {"status": "verification_required", "development_token": raw, "synthetic": True}
+    return {
+        "status": "verification_required",
+        "synthetic": synthetic,
+        **({"development_token": raw} if synthetic else {"delivery": "smtp"}),
+    }
 
 
 @router.post("/verify")
@@ -156,7 +197,12 @@ def verify(body: TokenInput, db: Session = DB):
 
 @router.post("/recovery")
 def recovery(body: EmailInput, db: Session = DB):
-    development()
+    cfg = get_settings()
+    synthetic = cfg.environment in {"development", "test"} or cfg.synthetic_preview
+    if not synthetic and not cfg.public_enrollment_enabled:
+        raise HTTPException(
+            503, "Recovery awaits configured mail delivery and independent release review"
+        )
     result = {
         "status": "If eligible, recovery instructions are available through the configured service"
     }
@@ -171,8 +217,17 @@ def recovery(body: EmailInput, db: Session = DB):
                 expires_at=utcnow() + timedelta(minutes=30),
             )
         )
+        if synthetic:
+            result["development_token"] = raw
+        else:
+            from app.integrations.email import send_action
+
+            try:
+                send_action(user.email, "reset", raw)
+            except Exception:
+                db.rollback()
+                return result
         db.commit()
-        result["development_token"] = raw
     return result
 
 

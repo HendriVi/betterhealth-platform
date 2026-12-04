@@ -245,7 +245,16 @@ def lab_csv(patient_id: UUID, body: LabCSV, user=AUTH, db: Session = DB):
     from app.api.routes import labs_import
 
     items = []
-    for r in csv.DictReader(io.StringIO(body.content)):
+    reader = csv.DictReader(io.StringIO(body.content))
+    if not {"code", "value", "unit", "timestamp", "fasting", "specimen_id"} <= set(
+        reader.fieldnames or []
+    ):
+        raise HTTPException(
+            422, "Laboratory CSV requires code,value,unit,timestamp,fasting,specimen_id columns"
+        )
+    for r in reader:
+        if r["fasting"].strip().lower() not in {"true", "false"}:
+            raise HTTPException(422, "Fasting status must be explicitly true or false")
         items.append(
             LabInput(
                 code=r["code"],
@@ -256,7 +265,7 @@ def lab_csv(patient_id: UUID, body: LabCSV, user=AUTH, db: Session = DB):
                 source=body.source,
                 quality="measured",
                 provenance={"format": "lab-csv-v1"},
-                fasting=r["fasting"].lower() == "true",
+                fasting=r["fasting"].strip().lower() == "true",
                 specimen_id=r["specimen_id"],
                 methodology=body.methodology,
             )
@@ -332,6 +341,11 @@ def download_document(upload_id: UUID, user=AUTH, db: Session = DB):
     if not row:
         raise HTTPException(404, "Document not found")
     access_patient(db, user, row.patient_id)
+    if row.status != "clean":
+        raise HTTPException(
+            409,
+            "Document is quarantined until an available malware scanner confirms a clean result",
+        )
     try:
         data = object_store().get(row.object_key)
     except Exception:

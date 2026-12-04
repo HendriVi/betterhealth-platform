@@ -50,6 +50,8 @@ export default function Timeline({ pid }: { pid: string }) {
               "treatment",
               "plan",
               "diary",
+              "appointment",
+              "pilot",
             ].map((k) => (
               <option key={k} value={k}>
                 {k}

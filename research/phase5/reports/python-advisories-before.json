@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-12-03T14:10:09.174337+00:00",
+  "packages_checked": 211,
+  "findings": [
+    {
+      "name": "cryptography",
+      "version": "47.0.0",
+      "advisory_ids": [
+        "GHSA-537c-gmf6-5ccf",
+        "GHSA-g6cj-pr64-35w5",
+        "GHSA-jwv3-5hgf-82ww",
+        "GHSA-m2h6-j472-rp4c",
+        "PYSEC-2026-3552",
+        "PYSEC-2026-3553",
+        "PYSEC-2026-3554"
+      ]
+    },
+    {
+      "name": "pytest",
+      "version": "8.4.2",
+      "advisory_ids": [
+        "GHSA-6w46-j5rx-g56g",
+        "PYSEC-2026-1845"
+      ]
+    },
+    {
+      "name": "setuptools",
+      "version": "81.0.0",
+      "advisory_ids": [
+        "GHSA-h35f-9h28-mq5c",
+        "GHSA-xmj3-9gf7-h52w",
+        "PYSEC-2026-3447"
+      ]
+    }
+  ],
+  "scope": "Python uv.lock public advisory query; excludes OS/container packages and is not a penetration test",
+  "patient_data_transmitted": false
+}

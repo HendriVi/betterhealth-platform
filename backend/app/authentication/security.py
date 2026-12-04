@@ -104,6 +104,15 @@ def current_user(
             or session.expires_at <= utcnow()
         ):
             raise ValueError()
+        if (
+            settings.enforce_staff_mfa
+            and user.role in {"admin", "clinician", "dietitian", "researcher"}
+            and not user.mfa_enabled
+            and not request.url.path.startswith("/api/v1/auth/mfa/")
+        ):
+            raise HTTPException(
+                403, "Set up two-factor authentication before accessing clinical records"
+            )
         return user
     except (jwt.PyJWTError, ValueError, KeyError):
         raise HTTPException(401, "Invalid or revoked session") from None
@@ -117,6 +126,8 @@ def clinician(user):
 def access_patient(db, user, patient_id, require_consent=True):
     patient = db.get(Patient, patient_id)
     if not patient or patient.deleted_at is not None or patient.org_id != user.org_id:
+        raise HTTPException(404, "Patient not found")
+    if settings.synthetic_preview and not patient.synthetic:
         raise HTTPException(404, "Patient not found")
     allowed = (
         user.role == "admin"

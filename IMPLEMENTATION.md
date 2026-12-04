@@ -126,3 +126,18 @@ Baseline commit: fae7d8a. Complete 262-line supplied specification and all 67 ap
 No clinical release, external deployment, real payment or supplier order is authorized by implementation alone. Research outputs remain separate; no prediction accuracy improvement is presumed.
 
 Completed boxes describe the bounded end-to-end development slice in documentation/phase4-results.md. They do not signify the full specification or clinical production release. Final PostgreSQL: 86 passed; SQLite: 85 passed + 1 PostgreSQL-only skip; frontend: 4 unit + 3 browser journeys passed. Five research notebooks reproduced the prior mixed/negative findings. Ordinary image build passed; startup exhausted VFS disk before the process could run. Full exact Compose, real providers, tamper-evident audit storage, scanning operations, staffed escalation, full evidence review and prospective clinical validation remain open.
+
+# Phase 5 implementation checklist
+
+Baseline: 04e31db. Existing scientific outputs and negative findings are preserved in a SHA256 inventory. Approved mockup files are absent; originals requested while preserving existing design.
+
+- [ ] Audit/reproduce baseline and diagnose VFS storage; optimize/build runtime and clean startup.
+- [ ] Isolated synthetic staging, secure configuration, health/metrics/error reporting and deployment rollback.
+- [ ] Encrypted database/object backups with authenticated restore verification.
+- [ ] Commercial catalog, appointments, invoices and credential-gated real payment test adapter.
+- [ ] Complete missing clinical/neurotechnology/cognition/assessment/upload/account workflows.
+- [ ] Tamper-evident audit verification, retention controls and security/authorization regression tests.
+- [ ] Configurable 12-week pilot, consent-separated research comparisons and outcome/cost/workload collection.
+- [ ] Execute backend/frontend/browser/integration checks; document independent-review gaps and operations.
+
+No real-patient release, live payment, external supplier order or autonomous treatment selection is enabled by this task.

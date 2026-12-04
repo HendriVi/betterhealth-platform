@@ -237,7 +237,12 @@ export function SignalChart({
         </button>
       </div>
       {table && (
-        <div className="table-scroll">
+        <div
+          className="table-scroll"
+          tabIndex={0}
+          role="region"
+          aria-label="Chart data scroll area"
+        >
           <table>
             <caption className="sr-only">{label}</caption>
             <thead>

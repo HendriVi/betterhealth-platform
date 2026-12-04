@@ -1,0 +1,34 @@
+name: Synthetic runtime verification
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  isolated-compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '24', cache: npm, cache-dependency-path: frontend/package-lock.json}
+      - uses: astral-sh/setup-uv@v6
+        with: {version: '0.9.9'}
+      - run: uv sync --frozen
+      - run: npm ci && npm run build
+        working-directory: frontend
+      - run: docker build -t betterhealth:runtime-ci .
+      - name: Prepare independent synthetic secrets
+        run: uv run python scripts/prepare_synthetic_stage.py --directory /tmp/betterhealth-synthetic-ci --public-url https://localhost:3443 --app-image betterhealth:runtime-ci
+      - name: Migrate, initialize, seed and start actual services
+        env:
+          RUNTIME_ENV_FILE: /tmp/betterhealth-synthetic-ci/compose.env
+          SEED_SYNTHETIC: 'true'
+        run: scripts/deploy_runtime.sh
+      - name: Exercise HTTPS, real queue, encrypted upload and audit
+        run: uv run python scripts/phase5_runtime_smoke.py --url https://localhost:3443 --ca /tmp/betterhealth-synthetic-ci/ca.crt --output /tmp/runtime-verification.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: synthetic-runtime-result
+          path: /tmp/runtime-verification.json
+      - name: Remove this job's disposable synthetic stack
+        if: always()
+        run: docker compose --env-file /tmp/betterhealth-synthetic-ci/compose.env -f infrastructure/compose.runtime.yml down --volumes --remove-orphans

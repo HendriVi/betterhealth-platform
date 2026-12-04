@@ -1,0 +1,20 @@
+# Resource profile for a small single-host pilot/review environment.
+# Both children are supervised; no mounted host Python packages are used.
+services:
+  api:
+    command: [python, scripts/supervise_runtime.py]
+    mem_limit: 1536m
+    pids_limit: 256
+    cpus: 2.0
+    volumes:
+      - ${SECRETS_DIR}/ca.crt:/run/secrets/ca.crt:ro
+      - ${SECRETS_DIR}/backup.key:/run/secrets/backup.key:ro
+      - backups:/backup
+    healthcheck:
+      test: [CMD, python, scripts/health_runtime.py]
+      interval: 10s
+      timeout: 10s
+      start_period: 30s
+      retries: 30
+  worker:
+    profiles: [split-workers]

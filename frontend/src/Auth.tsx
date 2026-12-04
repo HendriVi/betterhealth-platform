@@ -1,9 +1,23 @@
 import { useState } from "react";
 import { api } from "./api";
 import { Brand, ArrowIcon, Button, Field, Form, Tag } from "./components";
-export default function Auth({ onLogin }: { onLogin: () => void }) {
-  const [mode, setMode] = useState("login"),
-    [token, setToken] = useState(""),
+import { AccountSecurity } from "./Care";
+export default function Auth({
+  onLogin,
+  sandbox,
+}: {
+  onLogin: () => void;
+  sandbox: boolean;
+}) {
+  const fragment = new URLSearchParams(location.hash.slice(1));
+  const [mode, setMode] = useState(
+      fragment.get("purpose") === "verify"
+        ? "verify"
+        : fragment.get("purpose") === "reset"
+          ? "recovery"
+          : "login",
+    ),
+    [token, setToken] = useState(fragment.get("token") || ""),
     [email, setEmail] = useState(""),
     [message, setMessage] = useState(""),
     [demoBusy, setDemoBusy] = useState(false);
@@ -11,15 +25,20 @@ export default function Auth({ onLogin }: { onLogin: () => void }) {
     setDemoBusy(true);
     setMessage("");
     try {
-      await api("/auth/browser/login", "POST", {
-        email: clinical
-          ? "synthetic-clinician@example.com"
-          : followup
-            ? "synthetic-patient-02@example.com"
-            : "synthetic-patient-01@example.com",
-        password: "SyntheticLocalOnly123!",
-      });
-      onLogin();
+      const result = await api<{ mfa_setup_required: boolean }>(
+        "/auth/browser/login",
+        "POST",
+        {
+          email: clinical
+            ? "synthetic-clinician@example.com"
+            : followup
+              ? "synthetic-patient-02@example.com"
+              : "synthetic-patient-01@example.com",
+          password: "SyntheticLocalOnly123!",
+        },
+      );
+      if (result.mfa_setup_required) setMode("mfa");
+      else onLogin();
     } catch (e) {
       setMessage((e as Error).message);
     } finally {
@@ -30,7 +49,9 @@ export default function Auth({ onLogin }: { onLogin: () => void }) {
     <div className="auth-page">
       <header>
         <Brand />
-        <Tag>Synthetic development demo</Tag>
+        <Tag>
+          {sandbox ? "Synthetic development demo" : "Private care workspace"}
+        </Tag>
       </header>
       <main className="auth-grid">
         <section className="auth-story">
@@ -56,8 +77,8 @@ export default function Auth({ onLogin }: { onLogin: () => void }) {
             </span>
           </div>
           <p className="fine">
-            Demonstration with fictional accounts. Research predictions are not
-            part of your care plan.
+            {sandbox ? "Demonstration with fictional accounts. " : ""}Research
+            predictions are not part of your care plan.
           </p>
         </section>
         <section className="auth-form">
@@ -78,17 +99,24 @@ export default function Auth({ onLogin }: { onLogin: () => void }) {
               ? "Sign in to your personal care workspace."
               : "Development sandbox · no real patient enrollment."}
           </p>
-          {mode === "login" ? (
+          {mode === "mfa" ? (
+            <AccountSecurity completed={onLogin} />
+          ) : mode === "login" ? (
             <>
               <Form
                 label="Sign in"
                 onSave={async (f) => {
-                  await api("/auth/browser/login", "POST", {
-                    email: f.get("email"),
-                    password: f.get("password"),
-                    otp: f.get("otp") || null,
-                  });
-                  onLogin();
+                  const result = await api<{ mfa_setup_required: boolean }>(
+                    "/auth/browser/login",
+                    "POST",
+                    {
+                      email: f.get("email"),
+                      password: f.get("password"),
+                      otp: f.get("otp") || null,
+                    },
+                  );
+                  if (result.mfa_setup_required) setMode("mfa");
+                  else onLogin();
                 }}
               >
                 <Field label="Email address">
@@ -139,36 +167,38 @@ export default function Auth({ onLogin }: { onLogin: () => void }) {
                   Accept invitation
                 </button>
               </div>
-              <div className="demo-login">
-                <span className="eyebrow">EXPLORE THE WORKING DEMO</span>
-                <Button
-                  disabled={demoBusy}
-                  secondary
-                  onClick={() => void demo(false)}
-                >
-                  Open client demo <ArrowIcon />
-                </Button>
-                <Button
-                  disabled={demoBusy}
-                  secondary
-                  onClick={() => void demo(false, true)}
-                >
-                  Open follow-up demo <ArrowIcon />
-                </Button>
-                <Button
-                  disabled={demoBusy}
-                  secondary
-                  onClick={() => void demo(true)}
-                >
-                  Open clinician demo <ArrowIcon />
-                </Button>
-              </div>
+              {sandbox && (
+                <div className="demo-login">
+                  <span className="eyebrow">EXPLORE THE WORKING DEMO</span>
+                  <Button
+                    disabled={demoBusy}
+                    secondary
+                    onClick={() => void demo(false)}
+                  >
+                    Open client demo <ArrowIcon />
+                  </Button>
+                  <Button
+                    disabled={demoBusy}
+                    secondary
+                    onClick={() => void demo(false, true)}
+                  >
+                    Open follow-up demo <ArrowIcon />
+                  </Button>
+                  <Button
+                    disabled={demoBusy}
+                    secondary
+                    onClick={() => void demo(true)}
+                  >
+                    Open clinician demo <ArrowIcon />
+                  </Button>
+                </div>
+              )}
             </>
           ) : mode === "register" ? (
             <Form
-              label="Create demo account"
+              label={sandbox ? "Create demo account" : "Create account"}
               onSave={async (f) => {
-                const r = await api<{ development_token: string }>(
+                const r = await api<{ development_token?: string }>(
                   "/auth/browser/register",
                   "POST",
                   {
@@ -179,7 +209,7 @@ export default function Auth({ onLogin }: { onLogin: () => void }) {
                     consent: f.get("consent") === "on",
                   },
                 );
-                setToken(r.development_token);
+                setToken(r.development_token || "");
                 setEmail(String(f.get("email")));
                 setMode("verify");
               }}
@@ -215,18 +245,20 @@ export default function Auth({ onLogin }: { onLogin: () => void }) {
             </Form>
           ) : mode === "verify" ? (
             <Form
-              label="Verify demo email"
+              label={sandbox ? "Verify demo email" : "Verify email"}
               onSave={async (f) => {
                 await api("/auth/browser/verify", "POST", {
                   token: f.get("token"),
                 });
                 setMessage("Email verified. You can now sign in.");
+                history.replaceState({}, "", location.pathname);
                 setMode("login");
               }}
             >
               <p className="notice">
-                Local adapter: this token stands in for email delivery. No email
-                was sent.
+                {sandbox
+                  ? "Local adapter: this token stands in for email delivery. No email was sent."
+                  : "Use the verification token from your requested account email. Never share verification or recovery tokens."}
               </p>
               <Field label="Verification token">
                 <input

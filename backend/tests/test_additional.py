@@ -144,6 +144,7 @@ def test_mfa(setup):
         ).status_code
         == 401
     )
+    assert c.get("/api/v1/users/me", headers=h["c"]).status_code == 401
     assert (
         c.post(
             "/api/v1/auth/login",

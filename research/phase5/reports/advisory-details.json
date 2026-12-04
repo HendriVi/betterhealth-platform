@@ -1,0 +1,184 @@
+[
+  {
+    "package": "cryptography",
+    "id": "GHSA-537c-gmf6-5ccf",
+    "summary": "Vulnerable OpenSSL included in cryptography wheels",
+    "ranges": [
+      [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.5.0"
+            },
+            {
+              "fixed": "48.0.1"
+            }
+          ]
+        }
+      ]
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      }
+    ]
+  },
+  {
+    "package": "cryptography",
+    "id": "GHSA-g6cj-pr64-35w5",
+    "summary": "cryptography: PKCS#7 EnvelopedData decryption exposes a Bleichenbacher oracle through distinguishable errors and timing",
+    "ranges": [
+      [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "44.0.0"
+            },
+            {
+              "fixed": "50.0.0"
+            }
+          ]
+        }
+      ]
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V4",
+        "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+      }
+    ]
+  },
+  {
+    "package": "cryptography",
+    "id": "GHSA-jwv3-5hgf-82ww",
+    "summary": "python-cryptography: Duplicate self-signed intermediates can cause exponential path-building",
+    "ranges": [
+      [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "42.0.0"
+            },
+            {
+              "fixed": "49.0.0"
+            }
+          ]
+        }
+      ]
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V4",
+        "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+      }
+    ]
+  },
+  {
+    "package": "cryptography",
+    "id": "GHSA-m2h6-j472-rp4c",
+    "summary": "python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees",
+    "ranges": [
+      [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "45.0.0"
+            },
+            {
+              "fixed": "49.0.0"
+            }
+          ]
+        }
+      ]
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V4",
+        "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:P"
+      }
+    ]
+  },
+  {
+    "package": "pytest",
+    "id": "GHSA-6w46-j5rx-g56g",
+    "summary": "pytest has vulnerable tmpdir handling",
+    "ranges": [
+      [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.0.3"
+            }
+          ]
+        }
+      ]
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:L"
+      }
+    ]
+  },
+  {
+    "package": "setuptools",
+    "id": "GHSA-h35f-9h28-mq5c",
+    "summary": "setuptools: MANIFEST.in exclusion bypass in sdist via Unicode normalization collision (NFC/NFD) on macOS APFS/HFS+",
+    "ranges": [
+      [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "83.0.0"
+            }
+          ]
+        }
+      ]
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N"
+      }
+    ]
+  },
+  {
+    "package": "setuptools",
+    "id": "GHSA-xmj3-9gf7-h52w",
+    "summary": "setuptools: Windows path escape via namespace_packages.txt during legacy wheel installation  Description",
+    "ranges": [
+      [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "38.2.2"
+            },
+            {
+              "fixed": "84.1.0"
+            }
+          ]
+        }
+      ]
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V4",
+        "score": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:A/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N"
+      }
+    ]
+  }
+]

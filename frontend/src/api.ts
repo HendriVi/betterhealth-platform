@@ -77,3 +77,30 @@ export const date = (v: string) =>
     month: "short",
     year: "numeric",
   });
+
+export async function upload(path: string, file: File) {
+  const body = new FormData();
+  body.append("file", file);
+  const response = await fetch("/api/v1" + path, {
+    method: "POST",
+    credentials: "same-origin",
+    headers: { "X-BH-CSRF": csrf },
+    body,
+  });
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.error?.message || "Upload failed");
+  return data;
+}
+export async function attachment(path: string, name: string) {
+  const response = await fetch("/api/v1" + path, {
+    credentials: "same-origin",
+  });
+  if (!response.ok)
+    throw new Error("This document is unavailable or remains quarantined.");
+  const url = URL.createObjectURL(await response.blob());
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = name;
+  a.click();
+  URL.revokeObjectURL(url);
+}

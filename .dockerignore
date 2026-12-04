@@ -20,3 +20,12 @@ frontend/test-results
 frontend/playwright-report
 *.tsbuildinfo
 research/phase4
+research/phase5
+frontend/tests
+frontend/playwright.config.ts
+frontend/vitest.config.ts
+
+*.bh5
+*.partial
+.secrets
+.runtime-tools

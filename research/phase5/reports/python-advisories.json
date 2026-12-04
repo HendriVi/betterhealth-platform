@@ -1,0 +1,7 @@
+{
+  "checked_at": "2026-12-03T14:31:55.471754+00:00",
+  "packages_checked": 211,
+  "findings": [],
+  "scope": "Python uv.lock public advisory query; excludes OS/container packages and is not a penetration test",
+  "patient_data_transmitted": false
+}

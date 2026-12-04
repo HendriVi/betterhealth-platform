@@ -20,3 +20,9 @@ frontend/dist/
 frontend/test-results/
 frontend/playwright-report/
 *.tsbuildinfo
+
+*.bh5
+*.partial
+.runtime-tools/
+.secrets/
+*.private.env

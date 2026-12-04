@@ -1,0 +1,11 @@
+# Phase 5 engineering checkpoint before backend rc2 integration
+
+The Phase 5 source was uncommitted on top of Phase 4 `04e31db` at the December 4 audit. It was privately backed up, authenticated and fully hash-verified before integration; both persistent SQLite databases passed integrity checks. The new Git checkpoint preserves that exact functional work plus this audit record.
+
+Fresh baseline: **106 PostgreSQL tests**, **105 SQLite tests plus one PostgreSQL-only skip**, **4 frontend unit tests**, and **5 real-API browser journeys** passed. The browser run used the existing synthetic SQLite review server with verified loopback TLS. This is engineering evidence, not independent security review or clinical validation. Details: `research/phase5-integration/reports/baseline.json`.
+
+Implemented Phase 5 scope includes clinical/pilot operations, appointments, sandbox statements, credential-gated Stripe test adapter, SMTP and ClamAV interfaces, quarantined files, MFA hardening, minimized application/worker logging, signed audit checkpoints, retention controls, encrypted backup/restore code and deployment templates. The 12-week pilot and frontend care workflows use synthetic cases. The earlier real PostgreSQL encrypted archive/restore check covered 73 tables and zero uploaded objects; it does not establish object disaster recovery.
+
+Not complete: ordinary full production Compose startup on this 7.9GB VFS host, independent penetration/privacy/regulatory/clinical review, authoritative visual mockup matching, live payment/mail/scanner/provider credentials and operational staffing, off-host encrypted recovery and production RPO/RTO. The previous temporary RAM test stack stopped; its RAM databases were fixtures, not retained client records. Persistent source, scientific artifacts, SQLite data and archived legacy volumes remain preserved. A private synthetic review was restarted for the new baseline. No real-patient deployment, purchase or external order occurred.
+
+The metabolic-intelligence source will be integrated into this application, not deployed as another product. Clinical activation remains disabled. The forthcoming integration results report supersedes this checkpoint for integrated test/startup status; original research numbers remain unchanged.

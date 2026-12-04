@@ -14,6 +14,7 @@ from app.database.session import get_db
 from app.glucose.processing import meal_response
 from app.models.entities import Food, MealItem, NutritionPlan, Observation, Onboarding
 from app.nutrition.composition import composition
+from app.operations.models import Appointment, PilotVisit
 from app.product.models import DiaryEntry, Episode, EpisodeEvent, LabReview
 from app.product.schemas import DiaryInput, EpisodeInput, Review, Transition
 from app.repositories.observations import add_observation
@@ -540,6 +541,8 @@ def product_timeline(
         (NutritionPlan, "created_at", "plan"),
         (MicrobiomeSample, "collected_at", "microbiome"),
         (DiaryEntry, "measured_at", "diary"),
+        (Appointment, "preferred_at", "appointment"),
+        (PilotVisit, "measured_at", "pilot"),
     ]
     allowed = {"all", "glucose", "biomarkers", "sleep", "activity", "psychometrics"} | {
         name for _, _, name in models

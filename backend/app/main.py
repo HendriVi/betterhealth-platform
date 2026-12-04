@@ -1,5 +1,6 @@
 from pathlib import Path
 
+from alembic.script import ScriptDirectory
 from fastapi import FastAPI, HTTPException
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import FileResponse, JSONResponse
@@ -15,6 +16,11 @@ from app.brain_health.routes import router as brain_router
 from app.core.config import get_settings
 from app.core.middleware import SecurityMiddleware
 from app.database.session import engine
+from app.operations.payments import router as payments_router
+from app.operations.routes import router as operations_router
+from app.operations.telemetry import OperationalTelemetry
+from app.operations.telemetry import router as telemetry_router
+from app.pilot.routes import router as pilot_router
 from app.product.browser_auth import router as browser_router
 from app.product.commerce import router as commerce_router
 from app.product.routes import router as product_router
@@ -35,6 +41,7 @@ app = FastAPI(
     docs_url="/docs",
 )
 app.add_middleware(SecurityMiddleware)
+app.add_middleware(OperationalTelemetry)
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=get_settings().trusted_hosts)
 app.include_router(auth_router, prefix="/api/v1")
 app.include_router(router, prefix="/api/v1")
@@ -44,6 +51,10 @@ app.include_router(brain_router, prefix="/api/v1")
 app.include_router(product_router, prefix="/api/v1")
 app.include_router(browser_router, prefix="/api/v1")
 app.include_router(commerce_router, prefix="/api/v1")
+app.include_router(operations_router, prefix="/api/v1")
+app.include_router(payments_router, prefix="/api/v1")
+app.include_router(pilot_router, prefix="/api/v1")
+app.include_router(telemetry_router)
 
 
 @app.exception_handler(HTTPException)
@@ -72,7 +83,15 @@ async def validation_error(request, exc):
 
 @app.exception_handler(ValueError)
 async def value_error(request, exc):
-    return JSONResponse({"error": {"code": "invalid_data", "message": str(exc)}}, status_code=422)
+    return JSONResponse(
+        {
+            "error": {
+                "code": "invalid_data",
+                "message": "Invalid or incompatible data; check the documented format and units",
+            }
+        },
+        status_code=422,
+    )
 
 
 @app.exception_handler(IntegrityError)
@@ -97,10 +116,36 @@ def live():
 def ready():
     try:
         with engine.connect() as conn:
-            conn.execute(text("SELECT 1 FROM alembic_version"))
+            revisions = set(conn.execute(text("SELECT version_num FROM alembic_version")).scalars())
+            expected = set(
+                ScriptDirectory(str(Path(__file__).resolve().parents[1] / "migrations")).get_heads()
+            )
+            if revisions != expected:
+                raise ValueError("Database schema migration required")
+        if get_settings().environment in {"staging", "production"}:
+            from redis import Redis
+
+            from app.integrations.providers import object_store
+
+            Redis.from_url(
+                get_settings().redis_url, socket_connect_timeout=1, socket_timeout=1
+            ).ping()
+            store = object_store()
+            store.client.head_bucket(Bucket=get_settings().s3_bucket)
     except Exception:
-        raise HTTPException(503, "Database or migrations unavailable") from None
-    return {"status": "ready", "clinical_activation": get_settings().clinical_activation}
+        raise HTTPException(
+            503, "A required database, cache or storage dependency is unavailable"
+        ) from None
+    return {
+        "status": "ready",
+        "clinical_activation": get_settings().clinical_activation,
+        "profile": "synthetic_review"
+        if get_settings().synthetic_preview
+        else get_settings().environment,
+        "dependencies_checked": ["database", "redis", "object_storage"]
+        if get_settings().environment in {"staging", "production"}
+        else ["database"],
+    }
 
 
 # One origin for browser UI and API. No research files or patient records are static assets.

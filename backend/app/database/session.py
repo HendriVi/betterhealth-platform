@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
 
 from sqlalchemy import DateTime, create_engine, event
-from sqlalchemy.orm import DeclarativeBase, sessionmaker
+from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 from sqlalchemy.types import TypeDecorator
 
 from app.core.config import get_settings
@@ -30,6 +30,12 @@ class Base(DeclarativeBase):
 
 def utcnow():
     return datetime.now(timezone.utc)
+
+
+@event.listens_for(Session, "after_begin")
+def coordinate_backups(session, transaction, connection):
+    if connection.dialect.name == "postgresql":
+        connection.exec_driver_sql("SELECT pg_advisory_xact_lock_shared(6142026)")
 
 
 def make_engine(url):

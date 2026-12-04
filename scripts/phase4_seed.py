@@ -1,6 +1,7 @@
 """Idempotent fictional journeys for frontend development; never a clinical deployment."""
 
 import json
+import os
 from datetime import timedelta
 from pathlib import Path
 
@@ -13,7 +14,10 @@ from app.schemas.inputs import ApprovalInput, PlanInput
 from sqlalchemy import select
 
 if __name__ == "__main__":
-    if get_settings().environment not in {"development", "test"}:
+    if (
+        get_settings().environment not in {"development", "test"}
+        and not get_settings().synthetic_preview
+    ):
         raise SystemExit("Synthetic seed is development-only")
     with SessionLocal() as db:
         org = db.scalar(select(Organization).where(Organization.name == "SYNTHETIC BetterHealth"))
@@ -148,5 +152,7 @@ if __name__ == "__main__":
             "supplier_integration": False,
             "real_payment": False,
         }
-        Path("documentation/phase4-demo-accounts.json").write_text(json.dumps(manifest, indent=2))
+        Path(
+            os.environ.get("DEMO_MANIFEST_PATH", "documentation/phase4-demo-accounts.json")
+        ).write_text(json.dumps(manifest, indent=2))
     print("Two fictional client journeys, clinical package and sandbox offers prepared")

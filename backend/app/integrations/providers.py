@@ -82,6 +82,7 @@ class ObjectStore:
             aws_access_key_id=self.settings.s3_access_key,
             aws_secret_access_key=self.settings.s3_secret_key,
             region_name=self.settings.s3_region,
+            verify=self.settings.s3_ca_bundle or True,
             config=Config(connect_timeout=3, read_timeout=10, retries={"max_attempts": 2}),
         )
 

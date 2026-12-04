@@ -1,0 +1,148 @@
+name: ${STACK_NAME:-betterhealth-staging}
+x-app: &app
+  image: ${APP_IMAGE:?Set built and reviewed image}
+  env_file: ${APP_ENV_FILE:?Set protected app environment file}
+  user: '10001:10001'
+  read_only: true
+  tmpfs: [/tmp]
+  security_opt: [no-new-privileges:true]
+  cap_drop: [ALL]
+  init: true
+  pids_limit: 128
+  mem_limit: 768m
+  cpus: 1.0
+  restart: unless-stopped
+  volumes: ['${SECRETS_DIR:?Set protected secrets directory}/ca.crt:/run/secrets/ca.crt:ro']
+  networks: [private]
+services:
+  db:
+    image: ${DB_IMAGE:-postgres:17.6-alpine}
+    entrypoint: [sh, /bootstrap/start-postgres.sh]
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: ${DB_NAME:-betterhealth_synthetic_stage}
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_admin_password
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./start-postgres.sh:/bootstrap/start-postgres.sh:ro
+      - ${SECRETS_DIR}/db_admin_password:/run/secrets/db_admin_password:ro
+      - ${SECRETS_DIR}/db.crt:/run/secrets/db.crt:ro
+      - ${SECRETS_DIR}/db.key:/run/secrets/db.key:ro
+      - ${SECRETS_DIR}/init.sql:/docker-entrypoint-initdb.d/01-roles.sql:ro
+    tmpfs: [/tmp]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U postgres -d "$$POSTGRES_DB"']
+      interval: 3s
+      timeout: 3s
+      retries: 40
+    mem_limit: 512m
+    pids_limit: 128
+    restart: unless-stopped
+    networks: [private]
+  redis:
+    image: ${REDIS_IMAGE:-redis:8.2.2-alpine}
+    command: [redis-server, /run/secrets/redis.conf]
+    volumes:
+      - ${SECRETS_DIR}/redis.conf:/run/secrets/redis.conf:ro
+      - ${SECRETS_DIR}/redis.crt:/run/secrets/redis.crt:ro
+      - ${SECRETS_DIR}/redis.key:/run/secrets/redis.key:ro
+      - ${SECRETS_DIR}/ca.crt:/run/secrets/ca.crt:ro
+      - ${SECRETS_DIR}/redis_password:/run/secrets/redis_password:ro
+    healthcheck:
+      test: [CMD-SHELL, 'REDISCLI_AUTH=$$(cat /run/secrets/redis_password) redis-cli --tls --cacert /run/secrets/ca.crt --user app ping | grep -q PONG']
+      interval: 3s
+      retries: 30
+    mem_limit: 128m
+    pids_limit: 64
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+    networks: [private]
+  storage:
+    image: ${STORAGE_IMAGE:-chrislusf/seaweedfs:3.97}
+    command: server -dir=/data -s3 -s3.config=/run/secrets/s3.json -ip=127.0.0.1 -ip.bind=0.0.0.0 -s3.port=9000 -volume.max=${STORAGE_VOLUME_MAX:-32} -master.volumeSizeLimitMB=${STORAGE_VOLUME_SIZE_MB:-32} -volume.minFreeSpacePercent=1
+    volumes: [objects:/data, '${SECRETS_DIR}/s3.json:/run/secrets/s3.json:ro']
+    mem_limit: 384m
+    pids_limit: 128
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+    networks: [private]
+  proxy:
+    image: ${PROXY_IMAGE:-caddy:2.10.2-alpine}
+    ports: ['${PREVIEW_BIND:-127.0.0.1}:3000:3000', '127.0.0.1:3443:3443']
+    volumes:
+      - ${CADDY_CONFIG:-./Caddy.staging}:/etc/caddy/Caddyfile:ro
+      - ${SECRETS_DIR}/proxy.crt:/run/secrets/proxy.crt:ro
+      - ${SECRETS_DIR}/proxy.key:/run/secrets/proxy.key:ro
+      - caddydata:/data
+      - caddyconfig:/config
+    environment: {DOMAIN: '${DOMAIN:-localhost}', TLS_CONTACT: '${TLS_CONTACT:-noreply@example.invalid}'}
+    mem_limit: 128m
+    pids_limit: 64
+    security_opt: [no-new-privileges:true]
+    depends_on: [storage]
+    restart: unless-stopped
+    networks: [private, egress]
+  migrate:
+    <<: *app
+    profiles: [tools]
+    env_file: ${MIGRATION_ENV_FILE:?Set protected migration environment file}
+    command: [sh, -c, 'alembic upgrade head && python scripts/runtime_grants.py']
+    restart: 'no'
+    depends_on:
+      db: {condition: service_healthy}
+  storage-init:
+    <<: *app
+    env_file: ${MIGRATION_ENV_FILE}
+    profiles: [tools]
+    command: [python, scripts/init_storage.py]
+    restart: 'no'
+  seed:
+    <<: *app
+    profiles: [tools]
+    env_file: ${MIGRATION_ENV_FILE}
+    command: [python, scripts/phase5_seed.py]
+    restart: 'no'
+  backup-init:
+    <<: *app
+    profiles: [tools]
+    user: "0:0"
+    cap_add: [CHOWN]
+    volumes: [backups:/backup]
+    command: [python, -c, "import os; os.chown('/backup',10001,10001); os.chmod('/backup',0o700)"]
+    restart: "no"
+  api:
+    <<: *app
+    expose: ['3000']
+    networks: [private, egress]
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://localhost:3000/health/ready')"]
+      interval: 5s
+      timeout: 10s
+      start_period: 30s
+      retries: 40
+  worker:
+    <<: *app
+    command: [celery, --quiet, -A, app.workers.tasks.celery, worker, --loglevel=WARNING, --concurrency=1, --hostname=worker@betterhealth, -B]
+    volumes:
+      - ${SECRETS_DIR}/ca.crt:/run/secrets/ca.crt:ro
+      - ${SECRETS_DIR}/backup.key:/run/secrets/backup.key:ro
+      - backups:/backup
+    healthcheck:
+      test: [CMD-SHELL, 'celery -A app.workers.tasks.celery inspect ping --destination worker@betterhealth --timeout 3 | grep -q pong']
+      interval: 30s
+      timeout: 10s
+      start_period: 30s
+      retries: 5
+volumes:
+  pgdata:
+  objects:
+  caddydata:
+  caddyconfig:
+  backups:
+networks:
+  private:
+    internal: true
+  egress: {}

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import Auth from "./Auth";
 import Client from "./Client";
 import Clinical from "./Clinical";
+import Care, { AccountSecurity } from "./Care";
 import { api, init } from "./api";
 import { Brand, NavIcon, Button, Empty, Form, Panel, Tag } from "./components";
 import {
@@ -33,6 +34,7 @@ const clinicalNav = [
   "hypotheses",
   "plan",
   "treatments",
+  "care",
 ];
 const en: Record<string, string> = {
   today: "Today",
@@ -48,6 +50,7 @@ const en: Record<string, string> = {
   records: "Clinical records",
   hypotheses: "Hypotheses",
   treatments: "Treatments",
+  care: "Care operations",
 };
 const de: Record<string, string> = {
   today: "Heute",
@@ -63,6 +66,7 @@ const de: Record<string, string> = {
   records: "Befunde",
   hypotheses: "Hypothesen",
   treatments: "Behandlungen",
+  care: "Betreuung",
 };
 function route() {
   return location.pathname.split("/")[2] || "";
@@ -119,6 +123,7 @@ async function load(pid: string): Promise<Data> {
 }
 export default function App() {
   const [session, setSession] = useState<Session | null>(null),
+    [sandbox, setSandbox] = useState(false),
     [initializing, setInitializing] = useState(true),
     [pid, setPid] = useState(""),
     [page, setPage] = useState(route()),
@@ -138,7 +143,8 @@ export default function App() {
     setInitializing(true);
     setError("");
     try {
-      await init();
+      const config = await init();
+      setSandbox(config.sandbox);
       const result = await api<Session>("/product/session");
       setSession(result);
       setPid((previous) =>
@@ -218,7 +224,7 @@ export default function App() {
             {error}
           </p>
         )}
-        <Auth onLogin={() => void bootstrap()} />
+        <Auth sandbox={sandbox} onLogin={() => void bootstrap()} />
       </>
     );
   return (
@@ -417,6 +423,8 @@ export default function App() {
                     My records and consent settings
                   </button>
                 </Panel>
+              ) : clinical && page === "care" ? (
+                <Care pid={pid} clinical saved={saved} />
               ) : clinical && page !== "settings" ? (
                 <Clinical
                   page={clinicalNav.includes(page) ? page : "patients"}
@@ -446,6 +454,10 @@ export default function App() {
                   saved={saved}
                 />
               )}
+              {!clinical && ["plan", "progress", "settings"].includes(page) && (
+                <Care pid={pid} pilotOnly={page === "progress"} />
+              )}
+              {page === "settings" && <AccountSecurity />}
             </>
           )}
         </main>

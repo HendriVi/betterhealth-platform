@@ -1,0 +1,8 @@
+{
+  "upstream_commit": "6ee5388263d7233a8778f58ea015868c69737a7f",
+  "repository": "HendriVi/betterhealth-website",
+  "archive_sha256": "9f8c2f204aca21d5d7456fddaca7b63fc6a0e34e70a9f73ef0a5e27971b20fff",
+  "archive_file_count": 411,
+  "matches_frozen_git_tree": true,
+  "tag_on_remote": "not_required_for_commit_verification"
+}

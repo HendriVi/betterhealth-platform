@@ -42,9 +42,8 @@ class SecurityMiddleware(BaseHTTPMiddleware):
         if (
             settings.environment in {"staging", "production"}
             and not settings.product_activation
-            and request.url.path.startswith(
-                ("/api/v1/product", "/api/v1/auth/browser", "/api/v1/commerce")
-            )
+            and not settings.synthetic_preview
+            and request.url.path.startswith("/api/v1")
         ):
             return JSONResponse(
                 {
@@ -101,7 +100,7 @@ class SecurityMiddleware(BaseHTTPMiddleware):
                 "X-Frame-Options": "DENY",
             }
         )
-        if settings.environment in {"staging", "production"}:
+        if settings.environment in {"staging", "production"} or settings.synthetic_preview:
             response.headers["Strict-Transport-Security"] = "max-age=31536000"
             response.headers["Content-Security-Policy"] = (
                 "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"

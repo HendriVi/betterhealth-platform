@@ -1,5 +1,14 @@
 import { existsSync } from "node:fs";
 import { defineConfig } from "@playwright/test";
+if (
+  process.env.BH_TEST_LOCAL_CA === "true" &&
+  !["localhost", "127.0.0.1"].includes(
+    new URL(process.env.BH_E2E_URL || "http://localhost:3000").hostname,
+  )
+)
+  throw new Error(
+    "Certificate exception is restricted to loopback test servers",
+  );
 export default defineConfig({
   testDir: "./tests/e2e",
   timeout: 45000,
@@ -9,6 +18,7 @@ export default defineConfig({
   use: {
     baseURL: process.env.BH_E2E_URL || "http://localhost:3000",
     headless: true,
+    ignoreHTTPSErrors: process.env.BH_TEST_LOCAL_CA === "true",
     launchOptions: {
       executablePath:
         process.env.BH_CHROMIUM ||

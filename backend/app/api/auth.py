@@ -1,10 +1,12 @@
 import secrets
 import smtplib
+import ssl
 from datetime import timedelta
 from email.message import EmailMessage
 
 import pyotp
 from fastapi import APIRouter, Depends, HTTPException
+from pydantic import Field
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
@@ -20,7 +22,7 @@ from app.authentication.security import (
 from app.core.config import get_settings
 from app.database.session import get_db, utcnow
 from app.models.entities import ActionToken, SessionToken, User
-from app.schemas.inputs import AcceptInvitation, Invitation, Login, TokenInput
+from app.schemas.inputs import AcceptInvitation, Invitation, Login, Strict, TokenInput
 from app.schemas.outputs import TokenOutput
 
 router = APIRouter(prefix="/auth", tags=["authentication"])
@@ -28,8 +30,8 @@ settings = get_settings()
 
 
 def send_invitation(email, token):
-    if not settings.smtp_host:
-        if settings.environment in {"staging", "production"}:
+    if not settings.smtp_host or settings.mail_mode == "local_outbox":
+        if settings.environment in {"staging", "production"} and not settings.synthetic_preview:
             raise HTTPException(503, "Mail provider unavailable")
         return {"delivery": "development_only", "invitation_token": token}
     msg = EmailMessage()
@@ -40,7 +42,7 @@ def send_invitation(email, token):
         f"Accept your invitation at {settings.public_url}/invitation using token: {token}"
     )
     with smtplib.SMTP(settings.smtp_host, settings.smtp_port, timeout=10) as smtp:
-        smtp.starttls()
+        smtp.starttls(context=ssl.create_default_context())
         if settings.smtp_user:
             smtp.login(settings.smtp_user, settings.smtp_password)
         smtp.send_message(msg)
@@ -149,8 +151,18 @@ def accept(body: AcceptInvitation, db: Session = Depends(get_db)):
     return {"status": "verified"}
 
 
+class MFASetupInput(Strict):
+    password: str | None = Field(default=None, min_length=12, max_length=128)
+
+
 @router.post("/mfa/setup")
-def mfa_setup(user=Depends(current_user), db: Session = Depends(get_db)):
+def mfa_setup(
+    body: MFASetupInput | None = None, user=Depends(current_user), db: Session = Depends(get_db)
+):
+    if get_settings().environment in {"staging", "production"} and (
+        not body or not body.password or not hasher.verify(body.password, user.password_hash)
+    ):
+        raise HTTPException(403, "Confirm your current password before enrolling an authenticator")
     if user.mfa_enabled:
         raise HTTPException(409, "MFA already enabled")
     secret = pyotp.random_base32()
@@ -170,6 +182,8 @@ def mfa_enable(body: TokenInput, user=Depends(current_user), db: Session = Depen
     ).verify(body.token, valid_window=1):
         raise HTTPException(400, "Invalid MFA challenge")
     user.mfa_enabled = True
+    for session in db.scalars(select(SessionToken).where(SessionToken.user_id == user.id)):
+        session.revoked = True
     audit(db, user, "auth.mfa_enable", user.id)
     db.commit()
-    return {"enabled": True}
+    return {"enabled": True, "reauthentication_required": True}

@@ -34,7 +34,10 @@ AUTH = Depends(current_user)
 
 
 def sandbox():
-    if get_settings().environment not in {"development", "test"}:
+    if (
+        get_settings().environment not in {"development", "test"}
+        and not get_settings().synthetic_preview
+    ):
         raise HTTPException(503, "Production commerce is not activated")
 
 
@@ -62,6 +65,7 @@ def catalog(user=AUTH, db: Session = DB):
             )
         ],
         "mode": "sandbox",
+        "provider": get_settings().payment_provider,
         "notice": "Illustrative CHF prices; no real charge, medical order or partner integration",
     }
 
@@ -112,7 +116,12 @@ def order(patient_id: UUID, body: OrderInput, user=AUTH, db: Session = DB):
     sandbox()
     access_patient(db, user, patient_id)
     offer = db.get(Offer, body.offer_id)
-    if not offer or not offer.approved or offer.kind != "diagnostic" or not offer.sandbox_only:
+    if (
+        not offer
+        or not offer.approved
+        or offer.kind not in {"diagnostic", "consultation"}
+        or not offer.sandbox_only
+    ):
         raise HTTPException(404, "Approved sandbox offer not found")
     row = DiagnosticOrder(
         patient_id=patient_id,
@@ -159,13 +168,24 @@ def fulfill(order_id: UUID, body: Fulfill, user=AUTH, db: Session = DB):
         "verified": "reviewed",
         "reviewed": "released",
     }
+    offer = db.get(Offer, row.offer_id)
+    if not offer:
+        raise HTTPException(409, "Offer no longer available")
+    if offer.kind == "consultation":
+        chain = {
+            "screening": "authorized",
+            "paid": "scheduled",
+            "covered": "scheduled",
+            "scheduled": "reviewed",
+            "reviewed": "released",
+        }
     if body.state not in {"cancelled", "failed"} and chain.get(row.state) != body.state:
         raise HTTPException(409, "Invalid fulfillment transition")
     if row.state in {"cancelled", "failed", "refunded", "released"}:
         raise HTTPException(409, "Order is closed")
     if body.state == "authorized":
         row.authorized_by = user.id
-    if body.state in {"verified", "reviewed", "released"}:
+    if body.state in {"verified", "reviewed", "released"} and offer.kind == "diagnostic":
         refs = body.result_observation_ids or [
             UUID(v) for v in row.details.get("result_observation_ids", [])
         ]
@@ -214,7 +234,7 @@ def checkout(patient_id: UUID, body: CheckoutInput, user=AUTH, db: Session = DB)
     if offer.kind == "subscription" and any("premium" in e.features for e in active):
         raise HTTPException(409, "Already covered; no duplicate premium subscription")
     diagnostic = owned(db, user, DiagnosticOrder, body.order_id) if body.order_id else None
-    if offer.kind == "diagnostic" and (
+    if offer.kind in {"diagnostic", "consultation"} and (
         not diagnostic
         or diagnostic.patient_id != patient_id
         or diagnostic.offer_id != offer.id
@@ -312,6 +332,13 @@ def process_event(db, body, header):
     ):
         diagnostic.state = row.status
     db.add(WebhookReceipt(event_id=event_id, payload_hash=digest))
+    from app.operations.models import PaymentAttempt
+    from app.operations.payments import invoice_for
+
+    if row.status in {"paid", "refunded"} and not db.scalar(
+        select(PaymentAttempt).where(PaymentAttempt.checkout_id == row.id)
+    ):
+        invoice_for(db, row)
     db.commit()
     return {"duplicate": False, "status": row.status, "sandbox": True}
 
@@ -327,7 +354,16 @@ async def webhook(request: Request, x_bh_signature: str = Header(default=""), db
 @router.post("/checkouts/{checkout_id}/sandbox-confirm")
 def confirm(checkout_id: UUID, user=AUTH, db: Session = DB):
     sandbox()
+    if get_settings().payment_provider != "local_sandbox":
+        raise HTTPException(409, "Local confirmation is disabled for provider checkouts")
     row = owned(db, user, Checkout, checkout_id)
+    from app.operations.models import PaymentAttempt
+
+    if db.scalar(select(PaymentAttempt).where(PaymentAttempt.checkout_id == row.id)):
+        raise HTTPException(
+            409,
+            "Provider checkout requires its signed provider webhook; local confirmation refused",
+        )
     body = json.dumps(
         {"event_id": "confirm-" + str(row.id), "checkout_id": str(row.id), "status": "paid"},
         sort_keys=True,
@@ -343,6 +379,25 @@ def confirm(checkout_id: UUID, user=AUTH, db: Session = DB):
 def refund(checkout_id: UUID, body: Review, user=AUTH, db: Session = DB):
     sandbox()
     row = owned(db, user, Checkout, checkout_id, False)
+    from app.operations.models import PaymentAttempt
+
+    attempt = db.scalar(select(PaymentAttempt).where(PaymentAttempt.checkout_id == row.id))
+    if attempt:
+        from app.integrations.providers import ProviderUnavailable
+        from app.operations.payments import provider
+
+        if not attempt.payment_intent_id:
+            raise HTTPException(409, "A confirmed provider payment is required")
+        try:
+            provider().refund(attempt.payment_intent_id, body.reference)
+        except ProviderUnavailable as exc:
+            raise HTTPException(503, str(exc)) from None
+        audit(db, user, "payment.stripe_test.refund_requested", row.id, row.patient_id)
+        db.commit()
+        return {
+            "status": "refund_requested",
+            "notice": "Access changes only after a verified provider refund event",
+        }
     payload = json.dumps(
         {"event_id": "refund-" + str(row.id), "checkout_id": str(row.id), "status": "refunded"},
         sort_keys=True,
@@ -359,6 +414,19 @@ def cancel(entitlement_id: UUID, user=AUTH, db: Session = DB):
     row = owned(db, user, Entitlement, entitlement_id, False)
     if row.source != "subscription":
         raise HTTPException(409, "Contact your clinical service about package coverage")
+    from app.operations.models import PaymentAttempt
+
+    attempt = db.scalar(select(PaymentAttempt).where(PaymentAttempt.checkout_id == row.checkout_id))
+    if attempt:
+        from app.integrations.providers import ProviderUnavailable
+        from app.operations.payments import provider
+
+        if not attempt.subscription_id:
+            raise HTTPException(409, "Provider subscription identity unavailable")
+        try:
+            provider().cancel(attempt.subscription_id)
+        except ProviderUnavailable as exc:
+            raise HTTPException(503, str(exc)) from None
     row.status = "cancelling"
     audit(db, user, "subscription.cancel_at_period_end", row.id, row.patient_id)
     db.commit()

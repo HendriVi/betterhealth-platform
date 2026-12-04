@@ -1,6 +1,7 @@
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 const screenshots = "../documentation/screenshots/";
+const prefix = process.env.BH_SCREENSHOT_PREFIX || "phase4";
 async function demo(page: Page, clinical = false) {
   await page.goto("/");
   await page
@@ -96,7 +97,7 @@ test("client saves check-in, meal, sleep and medication through the API; records
   await expect(page.locator(".overview-metrics")).toContainText("7.5");
   await accessible(page);
   await page.screenshot({
-    path: screenshots + "phase4-client-desktop.png",
+    path: screenshots + prefix + "-client-desktop.png",
     fullPage: true,
   });
   await page.setViewportSize({ width: 390, height: 844 });
@@ -108,7 +109,7 @@ test("client saves check-in, meal, sleep and medication through the API; records
   ).toBeLessThanOrEqual(390);
   await accessible(page);
   await page.screenshot({
-    path: screenshots + "phase4-client-mobile.png",
+    path: screenshots + prefix + "-client-mobile.png",
     fullPage: true,
   });
 });
@@ -146,7 +147,9 @@ test("clinician drafts and approves an adequate plan; client sees only the appro
   await expect(
     page.getByRole("button", { name: "Approve exact plan version" }).first(),
   ).toBeVisible();
-  const context = await browser.newContext();
+  const context = await browser.newContext({
+    ignoreHTTPSErrors: process.env.BH_TEST_LOCAL_CA === "true",
+  });
   const client = await context.newPage();
   await demo(client);
   await nav(client, "Plan");
@@ -174,7 +177,7 @@ test("clinician drafts and approves an adequate plan; client sees only the appro
   await nav(page, "Overview", true);
   await accessible(page);
   await page.screenshot({
-    path: screenshots + "phase4-clinician-desktop.png",
+    path: screenshots + prefix + "-clinician-desktop.png",
     fullPage: true,
   });
   await context.close();

@@ -33,7 +33,7 @@ from app.psychometrics.scoring import EMA_FIELDS
 from sqlalchemy import insert, select
 
 
-def seed(db, count=20, days=14):
+def seed(db, count=20, days=14, cgm_patient_limit=None):
     if db.scalar(select(Organization).where(Organization.name == "SYNTHETIC BetterHealth")):
         raise ValueError("Synthetic organization already seeded; use a fresh development database")
     org = Organization(name="SYNTHETIC BetterHealth")
@@ -184,7 +184,9 @@ def seed(db, count=20, days=14):
             )
         glucose_records = []
         reading_records = []
-        for minute in range(0, days * 1440 + 1, 5):
+        for minute in range(
+            0, days * 1440 + 1 if cgm_patient_limit is None or pidx < cgm_patient_limit else 0, 5
+        ):
             at = start + timedelta(minutes=minute)
             clock = minute % 1440
             excursion = sum(
@@ -214,8 +216,9 @@ def seed(db, count=20, days=14):
                 }
             )
             reading_records.append({"observation_id": oid})
-        db.execute(insert(Observation), glucose_records)
-        db.execute(insert(GlucoseReading), reading_records)
+        if glucose_records:
+            db.execute(insert(Observation), glucose_records)
+            db.execute(insert(GlucoseReading), reading_records)
         for day in range(days):
             at = start + timedelta(days=day, hours=21)
             fatigue = float(

@@ -130,6 +130,8 @@ def users(
 @router.post("/patients", status_code=201, tags=["patients"], response_model=PatientOutput)
 def create_patient(body: PatientInput, user=AUTH, db: Session = DB):
     clinician(user)
+    if get_settings().synthetic_preview and not body.synthetic:
+        raise HTTPException(422, "This isolated preview accepts explicitly fictional patients only")
     row = Patient(org_id=user.org_id, **body.model_dump())
     db.add(row)
     db.flush()
