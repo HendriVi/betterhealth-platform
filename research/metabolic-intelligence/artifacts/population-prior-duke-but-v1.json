@@ -1,0 +1,256 @@
+{
+  "beta": [
+    0.9023575056847115,
+    34.56276080923514,
+    -2.6340006607864814,
+    -5.9597461653022,
+    -8.246615746094102,
+    -3.243214966584143,
+    -1.9659209546301855,
+    -26.137325960215023
+  ],
+  "center": {
+    "baseline_glucose": 5.7,
+    "carbohydrate": 47.8,
+    "fat": 14.2,
+    "fiber": 3.0,
+    "hour_cos": -0.4999999999999998,
+    "hour_sin": -0.2588190451025208,
+    "protein": 16.8
+  },
+  "covariance_inv": [
+    [
+      1.464846330178649,
+      -0.2546039847524237,
+      -0.4339552249951651,
+      -0.4045341017139513,
+      -0.15495295815555632,
+      -0.028687970754614312,
+      -0.03828261790218767
+    ],
+    [
+      -0.25460398475242285,
+      1.0843952318001961,
+      -0.022992596667289845,
+      -0.01915654620514924,
+      0.10760180367227049,
+      0.0017689046584507377,
+      0.08394851843595132
+    ],
+    [
+      -0.4339552249951647,
+      -0.022992596667289773,
+      1.6781869415213704,
+      -0.7830730889390954,
+      0.058052978506558384,
+      0.05158418569499553,
+      -0.003025841706335561
+    ],
+    [
+      -0.4045341017139506,
+      -0.01915654620514945,
+      -0.7830730889390957,
+      1.6735823849974774,
+      0.1323055451535169,
+      -0.010233384718791984,
+      0.09413503812499323
+    ],
+    [
+      -0.1549529581555558,
+      0.10760180367227007,
+      0.05805297850655843,
+      0.13230554515351664,
+      1.177817121030751,
+      0.37165545794549254,
+      0.14453318819077374
+    ],
+    [
+      -0.028687970754613913,
+      0.0017689046584499493,
+      0.051584185694995774,
+      -0.010233384718792253,
+      0.3716554579454924,
+      1.1425985179133111,
+      -0.11327554281071586
+    ],
+    [
+      -0.03828261790218767,
+      0.08394851843595143,
+      -0.0030258417063360834,
+      0.09413503812499363,
+      0.14453318819077363,
+      -0.1132755428107157,
+      1.0504421518125782
+    ]
+  ],
+  "features": [
+    "carbohydrate",
+    "fiber",
+    "fat",
+    "protein",
+    "hour_sin",
+    "hour_cos",
+    "baseline_glucose"
+  ],
+  "manifest": {
+    "allowed_uses": [
+      "research"
+    ],
+    "artifact": "population-prior-duke-but-v1",
+    "clinical_use": false,
+    "commercial_use_conditions": "Attribution notices for both sources must accompany any product or report using this artifact; indicate that responses were derived.",
+    "commercial_use_permitted": true,
+    "created_at": "2026-12-03T17:44:51.926200+00:00",
+    "dataset_license": "ODC-By-1.0 AND CC-BY-4.0",
+    "excluded_datasets": [
+      {
+        "key": "cgmacros",
+        "reason": "CC BY-NC-SA 4.0: non-commercial; never used here"
+      },
+      {
+        "key": "shanghai",
+        "reason": "No licence stated in the current figshare record"
+      }
+    ],
+    "feature_version": "precision-row-v1",
+    "limitations": [
+      "Healthy, mostly young adults; no diabetes, no medication data.",
+      "Free-living app logs with substantial timestamp uncertainty.",
+      "BUT has no fiber; median-imputed.",
+      "Not a DayTwo or Weizmann algorithm and not validated for clinical use."
+    ],
+    "model": "random-slopes-eb-v1",
+    "source_datasets": [
+      {
+        "attribution": "Bent B, Dunn J et al. BIG IDEAs Lab Glycemic Variability and Wearable Device Data (version 1.1.3), PhysioNet. Database licensed under ODC-By 1.0.",
+        "checksums_file_sha256": "d2cd60ae6dd68e2848b06e9e50dc1f17699881121de5a7d6bd35f69210cfc3eb",
+        "commercial_use": true,
+        "dataset": "BIG IDEAs Lab Glycemic Variability and Wearable Device Data 1.1.3 (PhysioNet)",
+        "key": "duke",
+        "license": "ODC-By-1.0"
+      },
+      {
+        "attribution": "Brno University of Technology Continuous Glycaemia, ECG, Activity and Food Intake Database (BUT CGM) 1.0.0, PhysioNet. CC BY 4.0. Changes: meal-level responses derived; no raw data redistributed.",
+        "checksums_file_sha256": "e340391f80a2aa336e4d3b242eae14a997aed7b914ff35e104b16283a79a86c1",
+        "commercial_use": true,
+        "dataset": "BUT CGM 1.0.0 (PhysioNet)",
+        "key": "but",
+        "license": "CC-BY-4.0"
+      }
+    ],
+    "target_convention": "iauc-v1-premeal15min-positive-linear-maxgap15",
+    "training": {
+      "datasets_pooled_not_linked": true,
+      "n_meals": 1384,
+      "n_patients": 72
+    },
+    "validation": {
+      "leave_one_dataset_out": {
+        "but->duke": {
+          "fraction_out_of_distribution": 0.7686567164179104,
+          "mae": 74.38940283558748,
+          "mae_target_mean_oracle": 85.71744183746445,
+          "n_meals": 268,
+          "n_subjects": 14,
+          "r2": 0.09235439261029066,
+          "within_person_spearman_median": 0.4758034878258803
+        },
+        "duke->but": {
+          "fraction_out_of_distribution": 0.016129032258064516,
+          "mae": 64.30240593018642,
+          "mae_target_mean_oracle": 61.668299945026405,
+          "n_meals": 1116,
+          "n_subjects": 58,
+          "r2": -0.05816245880774673,
+          "within_person_spearman_median": 0.39860139860139865
+        }
+      },
+      "personalization": {
+        "but_with_duke_only_prior": {
+          "10": {
+            "answered_fraction": 0.973421926910299,
+            "coverage90": 0.8907849829351536,
+            "mae": 61.03055018574075,
+            "median_interval_width": 212.94104574959408,
+            "n_answered": 293,
+            "n_subjects_answered": 46,
+            "vs_individual_mean": {
+              "ci95_subject_bootstrap": [
+                -8.440503511996727,
+                4.009703075077675
+              ],
+              "mae_difference": -2.0307054440440413,
+              "n_meals": 293,
+              "n_subjects": 46
+            },
+            "vs_within_dataset_population_model": {
+              "ci95_subject_bootstrap": [
+                -0.9202334203277978,
+                12.091055146894833
+              ],
+              "mae_difference": 5.517290933128146
+            }
+          },
+          "5": {
+            "answered_fraction": 0.975609756097561,
+            "coverage90": 0.8875,
+            "mae": 61.0805032717113,
+            "median_interval_width": 217.4623465382078,
+            "n_answered": 320,
+            "n_subjects_answered": 54,
+            "vs_individual_mean": {
+              "ci95_subject_bootstrap": [
+                -18.584039975391104,
+                -1.1813997742092885
+              ],
+              "mae_difference": -8.01053361426437,
+              "n_meals": 320,
+              "n_subjects": 54
+            },
+            "vs_within_dataset_population_model": {
+              "ci95_subject_bootstrap": [
+                0.3626100181248528,
+                11.137817308396453
+              ],
+              "mae_difference": 5.549683839978963
+            }
+          }
+        },
+        "note": "Personalised random-slopes posterior with a prior from the OTHER commercial dataset, compared against individual-only learners (individual-learning.json)."
+      },
+      "verdict": "Weak: population predictions transfer between the two datasets only at about the level of a constant target mean; use as an experimental prior only."
+    }
+  },
+  "mean": [
+    47.8,
+    3.0,
+    14.2,
+    16.8,
+    -0.2588190451025208,
+    -0.4999999999999998,
+    5.7
+  ],
+  "n_tau_patients": 66,
+  "n_training_meals": 1384,
+  "outcome_mean": 97.82900038111822,
+  "scale": {
+    "baseline_glucose": 1.0196287434828313,
+    "carbohydrate": 43.98679737991444,
+    "fat": 17.906768101294325,
+    "fiber": 1.8117204519066468,
+    "hour_cos": 0.6329351536763937,
+    "hour_sin": 0.7042097887424297,
+    "protein": 20.41487872098162
+  },
+  "sigma2": 4835.996921133117,
+  "tau": {
+    "baseline_glucose": 60.4351731701272,
+    "carbohydrate": 169.31975395862025,
+    "fat": 1.0,
+    "fiber": 1.0,
+    "hour_sin": 1.0,
+    "intercept": 455.16843574858547,
+    "protein": 1.0
+  },
+  "version": "random-slopes-eb-v1"
+}
