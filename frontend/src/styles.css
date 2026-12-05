@@ -1435,3 +1435,33 @@ dialog header {
 .weekly-plan details {
   margin-block: 1rem;
 }
+.auth-app-tools {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.install-instructions h3 {
+  margin-top: 20px;
+}
+.install-local-note,
+.network-status {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 14px 18px;
+}
+.network-status {
+  margin: 0;
+}
+@media (max-width: 760px) {
+  .auth-page > header {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .auth-app-tools {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .topbar-tools {
+    flex-wrap: wrap;
+  }
+}

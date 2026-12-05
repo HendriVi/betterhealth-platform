@@ -99,10 +99,14 @@ export function Dialog({
   title,
   children,
   close,
+  language,
+  closeLabel = "Close dialog",
 }: {
   title: string;
   children: ReactNode;
   close: () => void;
+  language?: string;
+  closeLabel?: string;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   useEffect(() => {
@@ -111,14 +115,15 @@ export function Dialog({
     return () => d?.close();
   }, []);
   return (
-    <dialog ref={ref} aria-labelledby="dialog-title" onCancel={close}>
+    <dialog
+      ref={ref}
+      lang={language}
+      aria-labelledby="dialog-title"
+      onCancel={close}
+    >
       <header>
         <h2 id="dialog-title">{title}</h2>
-        <button
-          className="icon-button"
-          onClick={close}
-          aria-label="Close dialog"
-        >
+        <button className="icon-button" onClick={close} aria-label={closeLabel}>
           ×
         </button>
       </header>

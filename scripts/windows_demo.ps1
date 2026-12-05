@@ -1,7 +1,7 @@
 # Local-only synthetic demo launcher. Does not install software, alter the app or buy services.
 [CmdletBinding()]
 param(
-    [ValidateSet('Start', 'Stop', 'Configure', 'Diagnose', 'Repair')]
+    [ValidateSet('Start', 'Stop', 'Configure', 'Diagnose', 'Repair', 'Update')]
     [string]$Action = 'Start',
     [switch]$NoBrowser
 )
@@ -222,13 +222,23 @@ try {
         exit 0
     }
     $demoStage = 'checking local configuration'
-    if ($Action -eq 'Repair' -and -not (Test-Path (Join-Path $stateDirectory 'app.env'))) {
-        throw 'Use Repair in the ORIGINAL BetterHealth folder containing .local/windows-demo. No new credentials or keys were generated.'
+    if ($Action -in @('Repair', 'Update') -and -not (Test-Path (Join-Path $stateDirectory 'app.env'))) {
+        throw 'Use Repair or Update in the ORIGINAL BetterHealth folder containing .local/windows-demo. No new credentials or keys were generated.'
     }
     Initialize-DemoConfiguration
-    if ($Action -eq 'Repair') {
-        Write-Host 'Repairing only the local API connection, using your existing image and settings.'
-        Write-Host 'The database, stored files, worker and encryption keys are kept. No downloads or builds are requested.'
+    if ($Action -in @('Repair', 'Update')) {
+        if ($Action -eq 'Update') {
+            $demoStage = 'checking the existing backend image'
+            $existingImage = Read-DemoInspection -Arguments @('image', 'inspect', '--format', '{{.Id}}', 'betterhealth:windows-local-core')
+            if ($existingImage.ExitCode -ne 0) { throw 'The existing backend image is missing. Keep your saved configuration and use Start-BetterHealth.cmd.' }
+            Write-Host 'Updating the client interface using your existing backend and synthetic credentials.'
+            $demoStage = 'building the updated app interface'
+            $passwordFile = Join-Path $stateDirectory 'demo-password'
+            Invoke-DemoDocker -Arguments @('build', '-f', 'Dockerfile.local-demo', '--secret', "id=demo_password,src=$passwordFile", '-t', 'betterhealth:windows-local-demo', '.')
+        }
+        Write-Host 'Restarting only the local API, using your existing settings.'
+        Write-Host 'The database, stored files, worker and encryption keys are kept.'
+        if ($Action -eq 'Repair') { Write-Host 'No downloads or builds are requested.' }
         $demoStage = 'validating the repaired local network configuration'
         Invoke-DemoCompose -Arguments @('config', '--quiet')
         $demoStage = 'reconnecting the API to localhost'

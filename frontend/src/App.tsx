@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import Auth from "./Auth";
+import InstallApp, { NetworkStatus } from "./InstallApp";
 import Client from "./Client";
 import Clinical from "./Clinical";
 import Care, { AccountSecurity } from "./Care";
@@ -138,6 +139,11 @@ export default function App() {
     session?.user.role === "clinician" || session?.user.role === "dietitian";
   const nav = clinical ? clinicalNav : clientNav;
   const labels = locale === "de" ? de : en;
+  const changeLocale = () => {
+    const next = locale === "en" ? "de" : "en";
+    setLocale(next);
+    localStorage.setItem("bh_locale", next);
+  };
   const patient = session?.patients.find((p) => p.id === pid);
   const bootstrap = useCallback(async () => {
     setInitializing(true);
@@ -224,7 +230,13 @@ export default function App() {
             {error}
           </p>
         )}
-        <Auth sandbox={sandbox} onLogin={() => void bootstrap()} />
+        <NetworkStatus locale={locale} />
+        <Auth
+          sandbox={sandbox}
+          onLogin={() => void bootstrap()}
+          locale={locale}
+          changeLocale={changeLocale}
+        />
       </>
     );
   return (
@@ -270,6 +282,7 @@ export default function App() {
         </div>
       </aside>
       <div className="app-body">
+        <NetworkStatus locale={locale} />
         <header className="topbar">
           <div className="mobile-brand">
             <Brand />
@@ -280,6 +293,7 @@ export default function App() {
               : "Your care, connected"}
           </span>
           <div className="topbar-tools">
+            <InstallApp locale={locale} />
             <Tag>
               {patient?.synthetic
                 ? "Synthetic demo"
@@ -294,11 +308,7 @@ export default function App() {
             <button
               className="text-button"
               aria-label="Change interface language"
-              onClick={() => {
-                const lang = locale === "en" ? "de" : "en";
-                setLocale(lang);
-                localStorage.setItem("bh_locale", lang);
-              }}
+              onClick={changeLocale}
             >
               {locale === "en" ? "EN / DE" : "DE / EN"}
             </button>

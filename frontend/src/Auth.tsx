@@ -2,15 +2,20 @@ import { useState } from "react";
 import { api } from "./api";
 import { Brand, ArrowIcon, Button, Field, Form, Tag } from "./components";
 import { AccountSecurity } from "./Care";
+import InstallApp from "./InstallApp";
 const demoPassword =
   (import.meta as unknown as { env?: Record<string, string | undefined> }).env
     ?.VITE_DEV_DEMO_PASSWORD ?? "";
 export default function Auth({
   onLogin,
   sandbox,
+  locale,
+  changeLocale,
 }: {
   onLogin: () => void;
   sandbox: boolean;
+  locale: string;
+  changeLocale: () => void;
 }) {
   const fragment = new URLSearchParams(location.hash.slice(1));
   const [mode, setMode] = useState(
@@ -61,6 +66,16 @@ export default function Auth({
         <Tag>
           {sandbox ? "Synthetic development demo" : "Private care workspace"}
         </Tag>
+        <div className="auth-app-tools">
+          <InstallApp locale={locale} />
+          <button
+            className="text-button"
+            aria-label="Change interface language"
+            onClick={changeLocale}
+          >
+            {locale === "de" ? "DE / EN" : "EN / DE"}
+          </button>
+        </div>
       </header>
       <main className="auth-grid">
         <section className="auth-story">

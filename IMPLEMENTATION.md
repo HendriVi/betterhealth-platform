@@ -194,3 +194,15 @@ Controlled PowerShell 7.7.0 Linux tests passed, including unavailable-container 
 - [ ] Confirm actual Windows browser access after the user applies the repair.
 
 Docker Engine 29.9.2 reproduced the missing mapping and HTTP failure, then mapped only `127.0.0.1:3000` after the corrected Compose networks. Test fixtures are not a full app startup or clinical validation. Disk-limited full app startup remains unverified here. Backend, frontend, models and records are unchanged. See `research/phase5-integration/reports/windows-port-repair-verification.json`.
+
+# Installable local trial — 5 December 2026
+
+- [x] Add complete app manifest, branded icons, Apple metadata and a role-neutral start URL.
+- [x] Add German/English installation guidance, user-initiated browser prompt and a connection warning without offline health caching.
+- [x] Add a local interface updater that preserves backend, database, keys and saved credentials.
+- [x] Complete final build, browser, security/workflow and updater checks and record exact results.
+- [ ] Configure and verify private phone access after the user's device/connection choice.
+- [ ] Confirm native Windows and phone installation on the user's devices.
+- [ ] Complete German localization beyond existing navigation and new installation guidance.
+
+The local connection repair was confirmed by the user's successful Windows readiness output. Phone access, complete German localization and clinical release are not implied. No public network binding, hosted deployment or paid provider has been activated. See `documentation/installable-trial.md`.

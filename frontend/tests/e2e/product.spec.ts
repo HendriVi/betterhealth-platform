@@ -3,6 +3,11 @@ import AxeBuilder from "@axe-core/playwright";
 import { devPassword } from "./credentials";
 const screenshots = "../documentation/screenshots/";
 const prefix = process.env.BH_SCREENSHOT_PREFIX || "phase4";
+// These real-API journeys follow the clinical/precision suites. Pace the batch
+// to respect the unchanged 30/minute authentication limit on the shared test IP.
+test.beforeAll(async () => {
+  await new Promise((resolve) => setTimeout(resolve, 15_000));
+});
 async function demo(page: Page, clinical = false) {
   await page.goto("/");
   await page
@@ -17,6 +22,13 @@ async function demo(page: Page, clinical = false) {
       exact: true,
     }),
   ).toBeVisible();
+  await page.getByRole("button", { name: "Use as app", exact: true }).click();
+  await expect(page.getByRole("dialog")).toContainText(
+    "Keep your laptop and Docker Desktop running",
+  );
+  await page
+    .getByRole("button", { name: "Close installation instructions" })
+    .click();
 }
 async function nav(page: Page, name: string, clinical = false) {
   await page

@@ -1,0 +1,84 @@
+{
+  "scope": "Installable synthetic local trial; no new model, research, commercial-provider or clinical functionality",
+  "frontend_build": "passed; TypeScript and Vite",
+  "frontend_unit_tests": {
+    "passed": 10,
+    "failed": 0
+  },
+  "phase5_backend_regression": {
+    "passed": 20,
+    "failed": 0,
+    "database": "isolated SQLite test database",
+    "warning": "Existing Starlette/httpx TestClient deprecation"
+  },
+  "browser_final": {
+    "startTime": "2026-12-05T21:16:28.370Z",
+    "duration": 89209.40699999999,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "browser_initial": {
+    "startTime": "2026-12-05T21:06:25.346Z",
+    "duration": 182322.036,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  },
+  "failures_preserved": [
+    "Initial combined run: 8 passed, 2 failed; exhausted Cloud disk and HTTP 429 after duplicate test logins.",
+    "Second unpaced combined run: 8 passed, 1 failed; signup was rate-limited.",
+    "Original affected three-product-test rerun passed.",
+    "Host-sandbox backend regression stalled and was terminated; the same isolated tests passed outside the restrictive command sandbox."
+  ],
+  "test_adjustments": [
+    "Remove duplicated login journeys and check install guidance within existing authenticated tests.",
+    "Pace the product-test batch by 15 seconds to respect unchanged 30/minute auth limit.",
+    "Disable browser trace recording for final run because of limited Cloud test disk; retain explicit screenshots and numeric reports."
+  ],
+  "browser_installability": {
+    "browser": "156.0.8078.79",
+    "secureContext": true,
+    "manifestParseErrors": [],
+    "installabilityErrors": [],
+    "scope": "Persistent headless Chromium profile; installability checks only, not a native phone/Windows installation"
+  },
+  "private_browser_context_note": "Playwright incognito contexts report in-incognito; persistent-profile installability check has zero errors.",
+  "windows_updater": {
+    "scope": "PowerShell 7.7.0 Linux, bounded Docker CLI fixture, test copy uses loopback HTTP port 13032; not actual Docker build or Windows execution",
+    "original_configuration_required": "passed",
+    "only_frontend_image_build_requested": "passed",
+    "password_sent_as_buildkit_secret": "passed",
+    "only_api_recreated": "passed",
+    "configuration_passwords_and_keys_unchanged": "passed",
+    "missing_core_image_fails_before_recreation": "passed",
+    "build_failure_leaves_existing_api_running": "passed",
+    "clinical_gate_tampering_refused": "passed",
+    "no_migration_seed_or_volume_deletion": "passed"
+  },
+  "private_phone_connectivity": {
+    "status": "not configured",
+    "requires": "User device and private-connection choice, account/app setup if chosen, exact hostname/cookie configuration and two-device verification"
+  },
+  "german_scope": "Existing navigation plus new installation instructions and connection notice; most other screens remain English.",
+  "no_service_worker_or_offline_health_cache": true,
+  "clinical_activation": false,
+  "native_windows_installation_verified": false,
+  "native_ios_android_installation_verified": false,
+  "full_docker_update_executed": false,
+  "real_patient_use_approved": false,
+  "scientific_artifacts_or_models_modified": false,
+  "files_sha256": {
+    "scripts/windows_demo.ps1": "8b13abf2f322673d7742f367a6018b7811dc844c146ad39c4d9e4ffb2e549f70",
+    "frontend/public/manifest.webmanifest": "2239a6233259def8c4e8655873db69650565e25147e76e26670b4a8bba427295",
+    "frontend/src/InstallApp.tsx": "db802e1da85c158e075f44c54e9fae3f15389b930d29be682617230bb118ef2d"
+  },
+  "source_references": [
+    "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable",
+    "https://support.apple.com/guide/iphone/bookmark-a-website-iph42ab2f3a7/ios",
+    "https://tailscale.com/docs/features/tailscale-serve",
+    "https://tailscale.com/pricing?plan=business"
+  ]
+}

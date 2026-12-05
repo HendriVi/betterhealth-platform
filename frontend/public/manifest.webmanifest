@@ -1,1 +1,31 @@
-{"name":"BetterHealth","short_name":"BetterHealth","start_url":"/client/today","display":"standalone","background_color":"#F1ECE6","theme_color":"#3F411C","description":"Your care, connected. No health records are cached offline."}
+{
+  "id": "/",
+  "name": "BetterHealth",
+  "short_name": "BetterHealth",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F1ECE6",
+  "theme_color": "#3F411C",
+  "description": "Your care, connected. Server connection required; no health records cached offline.",
+  "icons": [
+    {
+      "src": "/assets/betterhealth-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/betterhealth-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/betterhealth-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
