@@ -1,0 +1,14 @@
+# syntax=docker/dockerfile:1
+# Local synthetic demo only. The existing Dockerfile supplies the unchanged backend.
+FROM node:24-bookworm-slim AS frontend
+WORKDIR /build/frontend
+COPY frontend/package.json frontend/package-lock.json ./
+RUN npm ci
+COPY frontend/ ./
+# This fictional demo password is deliberately embedded in LOCAL demo buttons only.
+# BuildKit avoids recording it as a build argument or literal in the Dockerfile.
+RUN --mount=type=secret,id=demo_password,required=true \
+    VITE_DEV_DEMO_PASSWORD="$(cat /run/secrets/demo_password)" npm run build
+
+FROM betterhealth:windows-local-core
+COPY --from=frontend --chown=10001:10001 /build/frontend/dist /app/frontend/dist

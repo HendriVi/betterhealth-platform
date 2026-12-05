@@ -162,3 +162,13 @@ Phase 5 checkpoint: `4bef89a5563fccb8171b5f55afa60e0100d433b5`.
 Clinical activation stays disabled. Frozen research results are historical evidence, not new validation.
 
 Completed integration boxes refer to the bounded software verification in `documentation/backend-integration-rc2-readiness.md`. They do not signify clinical activation, complete production orchestration, real-provider credential verification or reconciliation of the three pre-existing research-artifact manifest discrepancies. The ordinary Compose startup and independent review gates remain open.
+
+# Windows local trial — 5 December 2026
+
+- [x] Reuse the unchanged app with Docker Desktop Linux containers and local-only port binding.
+- [x] Add Start/Stop CMD launchers, PowerShell configuration/bootstrap and frontend build configuration.
+- [x] Generate separate local synthetic credentials/keys; preserve existing volumes and refuse implicit replacement keys.
+- [x] Execute configuration, syntax and available service verification; report actual Windows execution separately.
+- [x] Package the source-only Windows ZIP and deliver user-run instructions without remote control or paid hosting.
+
+Windows native startup and complete exact local-Compose startup were not executed here. PowerShell syntax/configuration, stable keys, tamper rejection, bounded Stop/volume guards, Dockerfile checks and complete Compose isolation were verified. The ZIP is source/configuration only and generates credentials on the user's laptop. This does not authorize or claim clinical use.

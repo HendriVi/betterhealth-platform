@@ -1,0 +1,91 @@
+# Runs locally on Docker Desktop using Linux containers. No external ports except loopback UI.
+name: betterhealth-windows-demo
+x-app: &app
+  image: betterhealth:windows-local-demo
+  env_file: ['${DEMO_CONFIG_DIR:?Generated local-demo configuration required}/app.env']
+  user: '10001:10001'
+  read_only: true
+  tmpfs: [/tmp]
+  security_opt: [no-new-privileges:true]
+  cap_drop: [ALL]
+  pids_limit: 192
+  mem_limit: 1g
+  networks: [local]
+services:
+  db:
+    image: postgres:17.6-alpine
+    env_file: ['${DEMO_CONFIG_DIR}/database.env']
+    volumes: [database:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U betterhealth_demo -d betterhealth_synthetic_windows']
+      interval: 3s
+      retries: 40
+    mem_limit: 512m
+    restart: unless-stopped
+    networks: [local]
+  redis:
+    image: redis:8.2.2-alpine
+    command: [redis-server, --save, '', --appendonly, 'no']
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 3s
+      retries: 30
+    mem_limit: 128m
+    restart: unless-stopped
+    networks: [local]
+  storage:
+    image: chrislusf/seaweedfs:3.97
+    command: server -dir=/data -s3 -s3.config=/run/demo/s3.json -ip=127.0.0.1 -ip.bind=0.0.0.0 -s3.port=9000 -volume.max=32 -master.volumeSizeLimitMB=32 -volume.minFreeSpacePercent=1
+    volumes: [objects:/data, '${DEMO_CONFIG_DIR}/s3.json:/run/demo/s3.json:ro']
+    mem_limit: 512m
+    restart: unless-stopped
+    networks: [local]
+  migrate:
+    <<: *app
+    profiles: [tools]
+    command: [alembic, upgrade, head]
+    depends_on:
+      db: {condition: service_healthy}
+  storage-init:
+    <<: *app
+    profiles: [tools]
+    command: [python, scripts/init_storage.py]
+    depends_on: [storage]
+  seed:
+    <<: *app
+    profiles: [tools]
+    command: [python, scripts/phase5_seed.py]
+    depends_on:
+      db: {condition: service_healthy}
+  api:
+    <<: *app
+    ports: ['127.0.0.1:3000:3000']
+    restart: unless-stopped
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:3000/health/ready')"]
+      interval: 5s
+      timeout: 10s
+      start_period: 30s
+      retries: 40
+  worker:
+    <<: *app
+    command: [celery, --quiet, -A, app.workers.tasks.celery, worker, --loglevel=WARNING, --concurrency=1, --hostname=worker@betterhealth, --without-gossip, --without-mingle]
+    restart: unless-stopped
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: [CMD-SHELL, 'celery -A app.workers.tasks.celery inspect ping --destination worker@betterhealth --timeout 5 | grep -q pong']
+      interval: 15s
+      timeout: 10s
+      start_period: 40s
+      retries: 12
+volumes:
+  database:
+  objects:
+networks:
+  local:
+    internal: true

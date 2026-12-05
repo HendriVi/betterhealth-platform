@@ -9,7 +9,7 @@ jobs:
         image: postgres:17.6-alpine
         env: {POSTGRES_USER: test, POSTGRES_PASSWORD: test-only, POSTGRES_DB: betterhealth_test}
         ports: ['5432:5432']
-        options: --health-cmd 'pg_isready -U test' --health-interval 5s --health-retries 10
+        options: --health-cmd "pg_isready -U test" --health-interval 5s --health-retries 10
     env:
       TEST_DATABASE_URL: postgresql+psycopg://test:test-only@localhost:5432/betterhealth_test
       ENVIRONMENT: test
