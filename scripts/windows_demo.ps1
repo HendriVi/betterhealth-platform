@@ -1,7 +1,7 @@
 # Local-only synthetic demo launcher. Does not install software, alter the app or buy services.
 [CmdletBinding()]
 param(
-    [ValidateSet('Start', 'Stop', 'Configure')]
+    [ValidateSet('Start', 'Stop', 'Configure', 'Diagnose')]
     [string]$Action = 'Start',
     [switch]$NoBrowser
 )
@@ -111,6 +111,95 @@ function Initialize-DemoConfiguration {
     Write-DemoFile 'sign-in.txt' "BetterHealth LOCAL SYNTHETIC DEMO ONLY`r`n`r`nOpen: http://127.0.0.1:3000/`r`nClient: synthetic-patient-01@example.com`r`nClinician: synthetic-clinician@example.com`r`nPassword for both: $password`r`n`r`nThe page also has Open client demo / Open clinician demo buttons.`r`nKeep this .local folder with your saved Docker volumes. Never use real patient information.`r`n"
 }
 
+function Get-DemoHealth([ValidateRange(1, 65535)][int]$Port = 3000) {
+    # Windows PowerShell 5 can apply a system proxy even to a loopback request.
+    # Bypass it only for this fixed local HTTP endpoint; never change system settings.
+    $request = [Net.HttpWebRequest]::Create(('http://127.0.0.1:{0}/health/ready' -f $Port))
+    $request.Proxy = $null
+    $request.Timeout = 5000
+    $request.ReadWriteTimeout = 5000
+    $response = $null
+    $reader = $null
+    try {
+        $response = $request.GetResponse()
+        $reader = New-Object IO.StreamReader($response.GetResponseStream())
+        return ($reader.ReadToEnd() | ConvertFrom-Json)
+    } finally {
+        if ($reader) { $reader.Dispose() }
+        if ($response) { $response.Dispose() }
+    }
+}
+function Read-DemoInspection([string[]]$Arguments) {
+    $previous = $ErrorActionPreference
+    try {
+        # A stopped container is diagnostic information, not a reason to abort this report.
+        $ErrorActionPreference = 'Continue'
+        $lines = @(& docker @Arguments 2>$null)
+        return [pscustomobject]@{ ExitCode = $LASTEXITCODE; Lines = $lines }
+    } finally { $ErrorActionPreference = $previous }
+}
+function Show-DemoConnectionCheck {
+    $report = New-Object 'System.Collections.Generic.List[string]'
+    $report.Add('BetterHealth local connection check - read-only')
+    $report.Add('This check does not rebuild, restart, delete or reconfigure services.')
+    $report.Add('')
+    $result = Read-DemoInspection -Arguments @('context', 'show')
+    if ($result.ExitCode -eq 0) { $report.Add('Docker context: ' + ($result.Lines -join ' ')) }
+    if ($env:DOCKER_HOST) { $report.Add('DOCKER_HOST override is set. Its value is withheld.') }
+    $result = Read-DemoInspection -Arguments @('context', 'inspect', '--format', '{{.Endpoints.docker.Host}}')
+    $endpoint = $result.Lines -join ''
+    if ($endpoint.StartsWith('npipe:')) { $report.Add('Engine connection: Windows named pipe') }
+    elseif ($endpoint.StartsWith('unix:')) { $report.Add('Engine connection: Unix socket') }
+    elseif ($endpoint) { $report.Add('Engine connection: network/remote endpoint (address withheld)') }
+    if (-not (Test-Path $composeEnvironment)) {
+        $report.Add('No local-demo configuration was found in this extracted folder.')
+    } else {
+        $base = @('compose', '--project-name', 'betterhealth-windows-demo', '--env-file', $composeEnvironment, '-f', $composeFile)
+        $report.Add('')
+        $report.Add('Local-demo containers:')
+        $result = Read-DemoInspection -Arguments ($base + @('ps', '-a', '--format', 'json'))
+        $rows = $result.Lines
+        if ($result.ExitCode -ne 0) {
+            $report.Add('Could not inspect containers. Check that Docker Desktop is running.')
+        } elseif (-not $rows.Count) {
+            $report.Add('No containers found for this local-demo project.')
+        } else {
+            try {
+                try { $containers = @(($rows -join "`n") | ConvertFrom-Json) }
+                catch { $containers = @($rows | ForEach-Object { $_ | ConvertFrom-Json }) }
+                foreach ($container in $containers) {
+                    $ports = @($container.Publishers | Where-Object { $_ } | ForEach-Object { '{0}:{1}->{2}' -f $_.URL, $_.PublishedPort, $_.TargetPort }) -join ', '
+                    $report.Add(('{0}: state={1}; health={2}; ports={3}' -f $container.Service, $container.State, $container.Health, $ports))
+                }
+            } catch { $report.Add('Docker returned an unexpected container-status format.') }
+        }
+        $code = "import urllib.request; print(urllib.request.urlopen('http://127.0.0.1:3000/health/ready',timeout=5).read().decode())"
+        $result = Read-DemoInspection -Arguments ($base + @('exec', '-T', 'api', 'python', '-c', $code))
+        if ($result.ExitCode -eq 0) {
+            try {
+                $insideHealth = ($result.Lines -join '') | ConvertFrom-Json
+                $report.Add('API check INSIDE Docker: ' + $insideHealth.status)
+            } catch { $report.Add('API check INSIDE Docker: response was not valid readiness JSON') }
+        } else { $report.Add('API check INSIDE Docker: unavailable') }
+    }
+    try {
+        $health = Get-DemoHealth
+        $report.Add('Windows connection to 127.0.0.1:3000 (direct, without proxy): ' + $health.status)
+        if ($health.status -eq 'ready' -and $health.clinical_activation -eq $false -and $health.profile -eq 'synthetic_review') {
+            $report.Add('READY: open http://127.0.0.1:3000/ in Edge or Chrome.')
+        } else { $report.Add('The local response did not match the expected synthetic demo.') }
+    } catch { $report.Add('Windows connection to 127.0.0.1:3000 (direct, without proxy): FAILED') }
+    $report.Add('')
+    $report.Add('This report excludes passwords, keys, environment file contents and patient records.')
+    $report | ForEach-Object { Write-Host $_ }
+    if (Test-Path $stateDirectory) {
+        Write-DemoFile 'connection-check.txt' (($report -join "`r`n") + "`r`n")
+        Write-Host ''
+        Write-Host 'Saved as .local/windows-demo/connection-check.txt. Send that report in this conversation.'
+    }
+}
+
+$demoStage = 'checking Docker Desktop'
 try {
     Set-Location $projectRoot
     if (-not (Test-Path (Join-Path $projectRoot 'backend/app/main.py'))) { throw 'Extract the complete ZIP before starting BetterHealth.' }
@@ -120,6 +209,7 @@ try {
         exit 0
     }
     if (-not (Get-Command docker -ErrorAction SilentlyContinue)) { throw 'Open Docker Desktop first. It must be installed with Linux containers enabled.' }
+    if ($Action -eq 'Diagnose') { Show-DemoConnectionCheck; exit 0 }
     $engine = & docker info --format '{{.OSType}}' 2>$null
     if ($LASTEXITCODE -ne 0 -or $engine -ne 'linux') { throw 'Open Docker Desktop and wait for Engine running. Use Linux containers.' }
     & docker compose version | Out-Null
@@ -130,22 +220,29 @@ try {
         Write-Host 'BetterHealth stopped. Your fictional records and volumes were kept.'
         exit 0
     }
+    $demoStage = 'checking local configuration'
     Initialize-DemoConfiguration
     Write-Host 'Starting BetterHealth locally. No hosting or payment account is used.'
     Write-Host 'The first run downloads/builds software and may take several minutes. Leave Docker Desktop running.'
+    $demoStage = 'building the backend image'
     Invoke-DemoDocker -Arguments @('build', '-t', 'betterhealth:windows-local-core', '.')
     $passwordFile = Join-Path $stateDirectory 'demo-password'
+    $demoStage = 'building the client and clinician interface'
     Invoke-DemoDocker -Arguments @('build', '-f', 'Dockerfile.local-demo', '--secret', "id=demo_password,src=$passwordFile", '-t', 'betterhealth:windows-local-demo', '.')
     Invoke-DemoCompose -Arguments @('config', '--quiet')
+    $demoStage = 'starting database, queue and storage'
     Invoke-DemoCompose -Arguments @('up', '-d', 'db', 'redis', 'storage')
+    $demoStage = 'migrating and preparing synthetic records'
     Invoke-DemoCompose -Arguments @('run', '--rm', '-T', 'migrate')
     Invoke-DemoCompose -Arguments @('run', '--rm', '-T', 'storage-init')
     Invoke-DemoCompose -Arguments @('run', '--rm', '-T', 'seed')
+    $demoStage = 'starting API and worker'
     Invoke-DemoCompose -Arguments @('up', '-d', '--wait', '--wait-timeout', '240', 'api', 'worker')
     $dependencyCheck = "from redis import Redis; from app.core.config import get_settings; from app.integrations.providers import object_store; Redis.from_url(get_settings().redis_url).ping(); s=object_store(); s.client.head_bucket(Bucket=s.settings.s3_bucket); print('Queue and object storage ready')"
     Invoke-DemoCompose -Arguments @('exec', '-T', 'api', 'python', '-c', $dependencyCheck)
-    $health = Invoke-RestMethod -Uri 'http://127.0.0.1:3000/health/ready' -TimeoutSec 15
-    if ($health.status -ne 'ready' -or $health.clinical_activation -ne $false) { throw 'The demo did not pass its readiness/clinical-release checks.' }
+    $demoStage = 'checking the connection from Windows to the local API'
+    $health = Get-DemoHealth
+    if ($health.status -ne 'ready' -or $health.clinical_activation -ne $false -or $health.profile -ne 'synthetic_review') { throw 'The demo did not pass its readiness/clinical-release checks.' }
     Write-Host ''
     Get-Content (Join-Path $stateDirectory 'sign-in.txt') | ForEach-Object { Write-Host $_ }
     Write-Host ''
@@ -153,7 +250,8 @@ try {
     if (-not $NoBrowser) { Start-Process 'http://127.0.0.1:3000/' }
 } catch {
     Write-Host ''
-    Write-Host ('SETUP STOPPED: ' + $_.Exception.Message) -ForegroundColor Red
+    Write-Host ('SETUP STOPPED during ' + $demoStage + ': ' + $_.Exception.Message) -ForegroundColor Red
+    Write-Host 'Double-click Check-BetterHealth.cmd to inspect the existing services without rebuilding.'
     Write-Host 'No saved demo volumes were deleted.'
     exit 1
 }

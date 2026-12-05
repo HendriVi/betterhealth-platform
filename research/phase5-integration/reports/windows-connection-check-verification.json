@@ -1,0 +1,29 @@
+{
+  "powershell_syntax": "passed",
+  "read_only_diagnostic_commands": "passed",
+  "healthy_container_host_failure_distinguished": "passed",
+  "unavailable_containers_report_without_abort": "passed",
+  "credentials_and_records_not_reported": "passed",
+  "existing_configuration_unchanged": "passed",
+  "direct_loopback_health_with_broken_proxy_environment": "passed",
+  "scope": "PowerShell 7.7.0 Linux verification with controlled Docker/HTTP fixtures; not execution on user Windows laptop",
+  "user_windows_connection_fixed": false,
+  "source_sha256": "97e6e976cc86dd05da5983b00dfaf6d2e0339d3d9745e557eab36c205caebcc0",
+  "configuration_safety_recheck": {
+    "powershell_version": "7.7.0 Linux x64; official release SHA256 verified",
+    "configuration_generation_with_spaces": "passed",
+    "existing_credentials_and_keys_unchanged_on_restart": "passed",
+    "matching_demo_build_and_runtime_password": "passed",
+    "independent_valid_fernet_keys": "passed",
+    "release_gate_tampering_refused": "passed",
+    "windows_native_execution_verified": false,
+    "full_exact_local_compose_startup_verified": false,
+    "missing_keys_with_existing_volume_refused": "passed"
+  },
+  "stop_safety_recheck": {
+    "database_redirection_refused": "passed",
+    "stop_does_not_remove_volumes_or_keys": "passed",
+    "stop_command_test_scope": "actual PowerShell execution with bounded Docker CLI stub, not Docker Desktop"
+  },
+  "application_backend_frontend_models_changed": false
+}

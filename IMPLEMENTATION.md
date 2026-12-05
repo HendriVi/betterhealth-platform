@@ -172,3 +172,13 @@ Completed integration boxes refer to the bounded software verification in `docum
 - [x] Package the source-only Windows ZIP and deliver user-run instructions without remote control or paid hosting.
 
 Windows native startup and complete exact local-Compose startup were not executed here. PowerShell syntax/configuration, stable keys, tamper rejection, bounded Stop/volume guards, Dockerfile checks and complete Compose isolation were verified. The ZIP is source/configuration only and generates credentials on the user's laptop. This does not authorize or claim clinical use.
+
+# Windows connection investigation — 5 December 2026
+
+- [x] Add a user-run connection check: Docker context classification, service state/ports, API readiness inside Docker and direct host loopback readiness.
+- [x] Restrict report fields to operational status; verify secrets and configuration contents are excluded.
+- [x] Use a direct loopback startup health request and label the failing startup stage.
+- [x] Recheck stable credentials, encryption keys, configuration tamper refusal, saved-volume guard and non-destructive Stop.
+- [ ] Obtain the user's Windows connection-check report and resolve the actual laptop connectivity failure.
+
+Controlled PowerShell 7.7.0 Linux tests passed, including unavailable-container handling and direct HTTP readiness with a broken proxy environment. No Windows-native execution, external preview repair or resolved user connection is claimed. Backend, frontend, models and saved records were not modified. See `research/phase5-integration/reports/windows-connection-check-verification.json`.
