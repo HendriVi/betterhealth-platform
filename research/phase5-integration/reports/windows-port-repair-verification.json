@@ -1,0 +1,130 @@
+{
+  "reported_windows_state": {
+    "docker_context": "desktop-linux",
+    "api_inside_docker": "ready",
+    "api_host_publication": "absent; reported :0->3000",
+    "windows_loopback": "failed"
+  },
+  "network_reproduction": {
+    "engine_version": "29.9.2",
+    "scope": "disposable minimal HTTP fixture; not user Windows laptop",
+    "earlier_fixture_attempts": "Python and Caddy fixtures could not start because of existing VFS disk limit; first minimal fixture lacked executable permissions; no application startup claimed",
+    "internal_only": {
+      "requested_binding": {
+        "3000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "13030"
+          }
+        ]
+      },
+      "actual_binding": {
+        "3000/tcp": null
+      },
+      "host_response": {
+        "status": null,
+        "body": null
+      }
+    },
+    "internal_plus_browser": {
+      "requested_binding": {
+        "3000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "13030"
+          }
+        ]
+      },
+      "actual_binding": {
+        "3000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "13030"
+          }
+        ]
+      },
+      "host_response": {
+        "status": 200,
+        "body": {
+          "status": "ready",
+          "profile": "synthetic_review",
+          "clinical_activation": false
+        }
+      }
+    }
+  },
+  "actual_compose_network_check": {
+    "all_profile_compose_validation": "passed",
+    "only_api_has_browser_network": "passed",
+    "database_queue_storage_worker_and_tools_remain_internal": "passed",
+    "only_api_localhost_port_published": "passed",
+    "scope": "actual local-demo Compose networks with minimal HTTP fixture replacing API image; not full app or user Windows startup",
+    "http_status": 200,
+    "health_body": {
+      "status": "ready",
+      "profile": "synthetic_review",
+      "clinical_activation": false
+    },
+    "effective_api_binding": [
+      {
+        "HostIp": "127.0.0.1",
+        "HostPort": "3000"
+      }
+    ],
+    "actual_compose_network_publication": "passed"
+  },
+  "powershell_repair_checks": {
+    "scope": "PowerShell 7.7.0 Linux execution with bounded Docker CLI fixture and real loopback HTTP readiness; not user Windows execution",
+    "repair_refuses_missing_original_configuration": "passed",
+    "repair_reuses_unchanged_credentials_and_keys": "passed",
+    "repair_only_recreates_api_without_dependencies": "passed",
+    "repair_never_builds_pulls_migrates_seeds_or_deletes_volumes": "passed",
+    "repair_respects_disabled_clinical_activation": "passed",
+    "repair_reports_docker_failure_without_false_success": "passed",
+    "loopback_readiness_checked_before_success": "passed",
+    "user_windows_connection_verified": false
+  },
+  "sources": [
+    "https://github.com/moby/moby/discussions/53256",
+    "https://docs.docker.com/engine/network/"
+  ],
+  "source_sha256": {
+    "scripts/windows_demo.ps1": "2778fb74b6787460829cd39444ef105a4c1a4a08903baf5192b5a50319ca9ee1",
+    "infrastructure/compose.local-demo.yml": "ea2bd8e052c61dfbc590905b7b21e1432974d203b7b22f78e84b46bccfb73799",
+    "Repair-BetterHealth.cmd": "44021b3c6b5c9f2801c271183180514b54373fe2bc63091944d0da5a678724ff"
+  },
+  "application_code_modified": false,
+  "research_artifacts_modified": false,
+  "clinical_activation": false,
+  "user_windows_browser_access_verified": false,
+  "full_exact_application_startup_reverified": false,
+  "regression_checks": {
+    "config": {
+      "powershell_version": "7.7.0 Linux x64; official release SHA256 verified",
+      "configuration_generation_with_spaces": "passed",
+      "existing_credentials_and_keys_unchanged_on_restart": "passed",
+      "matching_demo_build_and_runtime_password": "passed",
+      "independent_valid_fernet_keys": "passed",
+      "release_gate_tampering_refused": "passed",
+      "windows_native_execution_verified": false,
+      "full_exact_local_compose_startup_verified": false,
+      "missing_keys_with_existing_volume_refused": "passed"
+    },
+    "stop": {
+      "database_redirection_refused": "passed",
+      "stop_does_not_remove_volumes_or_keys": "passed",
+      "stop_command_test_scope": "actual PowerShell execution with bounded Docker CLI stub, not Docker Desktop"
+    },
+    "diagnostic": {
+      "powershell_syntax": "passed",
+      "read_only_diagnostic_commands": "passed",
+      "healthy_container_host_failure_distinguished": "passed",
+      "unavailable_containers_report_without_abort": "passed",
+      "credentials_and_records_not_reported": "passed",
+      "existing_configuration_unchanged": "passed",
+      "direct_loopback_health_with_broken_proxy_environment": "passed",
+      "scope": "PowerShell 7.7.0 Linux verification with controlled Docker/HTTP fixtures; not execution on user Windows laptop",
+      "user_windows_connection_fixed": false
+    }
+  }
+}

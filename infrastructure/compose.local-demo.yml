@@ -59,6 +59,9 @@ services:
       db: {condition: service_healthy}
   api:
     <<: *app
+    # Internal-only networks can silently suppress host-port publishing in Docker 29.
+    # Only the API joins this additional bridge; data services stay on local.
+    networks: [local, browser]
     ports: ['127.0.0.1:3000:3000']
     restart: unless-stopped
     depends_on:
@@ -89,3 +92,7 @@ volumes:
 networks:
   local:
     internal: true
+  browser:
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.host_binding_ipv4: '127.0.0.1'

@@ -1,7 +1,7 @@
 # Local-only synthetic demo launcher. Does not install software, alter the app or buy services.
 [CmdletBinding()]
 param(
-    [ValidateSet('Start', 'Stop', 'Configure', 'Diagnose')]
+    [ValidateSet('Start', 'Stop', 'Configure', 'Diagnose', 'Repair')]
     [string]$Action = 'Start',
     [switch]$NoBrowser
 )
@@ -168,7 +168,8 @@ function Show-DemoConnectionCheck {
                 try { $containers = @(($rows -join "`n") | ConvertFrom-Json) }
                 catch { $containers = @($rows | ForEach-Object { $_ | ConvertFrom-Json }) }
                 foreach ($container in $containers) {
-                    $ports = @($container.Publishers | Where-Object { $_ } | ForEach-Object { '{0}:{1}->{2}' -f $_.URL, $_.PublishedPort, $_.TargetPort }) -join ', '
+                    $ports = @($container.Publishers | Where-Object { $_ -and $_.PublishedPort -gt 0 } | ForEach-Object { '{0}:{1}->{2}' -f $_.URL, $_.PublishedPort, $_.TargetPort }) -join ', '
+                    if (-not $ports) { $ports = '(not published to Windows)' }
                     $report.Add(('{0}: state={1}; health={2}; ports={3}' -f $container.Service, $container.State, $container.Health, $ports))
                 }
             } catch { $report.Add('Docker returned an unexpected container-status format.') }
@@ -221,23 +222,36 @@ try {
         exit 0
     }
     $demoStage = 'checking local configuration'
+    if ($Action -eq 'Repair' -and -not (Test-Path (Join-Path $stateDirectory 'app.env'))) {
+        throw 'Use Repair in the ORIGINAL BetterHealth folder containing .local/windows-demo. No new credentials or keys were generated.'
+    }
     Initialize-DemoConfiguration
-    Write-Host 'Starting BetterHealth locally. No hosting or payment account is used.'
-    Write-Host 'The first run downloads/builds software and may take several minutes. Leave Docker Desktop running.'
-    $demoStage = 'building the backend image'
-    Invoke-DemoDocker -Arguments @('build', '-t', 'betterhealth:windows-local-core', '.')
-    $passwordFile = Join-Path $stateDirectory 'demo-password'
-    $demoStage = 'building the client and clinician interface'
-    Invoke-DemoDocker -Arguments @('build', '-f', 'Dockerfile.local-demo', '--secret', "id=demo_password,src=$passwordFile", '-t', 'betterhealth:windows-local-demo', '.')
-    Invoke-DemoCompose -Arguments @('config', '--quiet')
-    $demoStage = 'starting database, queue and storage'
-    Invoke-DemoCompose -Arguments @('up', '-d', 'db', 'redis', 'storage')
-    $demoStage = 'migrating and preparing synthetic records'
-    Invoke-DemoCompose -Arguments @('run', '--rm', '-T', 'migrate')
-    Invoke-DemoCompose -Arguments @('run', '--rm', '-T', 'storage-init')
-    Invoke-DemoCompose -Arguments @('run', '--rm', '-T', 'seed')
-    $demoStage = 'starting API and worker'
-    Invoke-DemoCompose -Arguments @('up', '-d', '--wait', '--wait-timeout', '240', 'api', 'worker')
+    if ($Action -eq 'Repair') {
+        Write-Host 'Repairing only the local API connection, using your existing image and settings.'
+        Write-Host 'The database, stored files, worker and encryption keys are kept. No downloads or builds are requested.'
+        $demoStage = 'validating the repaired local network configuration'
+        Invoke-DemoCompose -Arguments @('config', '--quiet')
+        $demoStage = 'reconnecting the API to localhost'
+        Invoke-DemoCompose -Arguments @('up', '-d', '--no-deps', '--no-build', '--pull', 'never', '--force-recreate', '--wait', '--wait-timeout', '240', 'api')
+    } else {
+        Write-Host 'Starting BetterHealth locally. No hosting or payment account is used.'
+        Write-Host 'The first run downloads/builds software and may take several minutes. Leave Docker Desktop running.'
+        $demoStage = 'building the backend image'
+        Invoke-DemoDocker -Arguments @('build', '-t', 'betterhealth:windows-local-core', '.')
+        $passwordFile = Join-Path $stateDirectory 'demo-password'
+        $demoStage = 'building the client and clinician interface'
+        Invoke-DemoDocker -Arguments @('build', '-f', 'Dockerfile.local-demo', '--secret', "id=demo_password,src=$passwordFile", '-t', 'betterhealth:windows-local-demo', '.')
+        Invoke-DemoCompose -Arguments @('config', '--quiet')
+        $demoStage = 'starting database, queue and storage'
+        Invoke-DemoCompose -Arguments @('up', '-d', 'db', 'redis', 'storage')
+        $demoStage = 'migrating and preparing synthetic records'
+        Invoke-DemoCompose -Arguments @('run', '--rm', '-T', 'migrate')
+        Invoke-DemoCompose -Arguments @('run', '--rm', '-T', 'storage-init')
+        Invoke-DemoCompose -Arguments @('run', '--rm', '-T', 'seed')
+        $demoStage = 'starting API and worker'
+        Invoke-DemoCompose -Arguments @('up', '-d', '--wait', '--wait-timeout', '240', 'api', 'worker')
+    }
+    $demoStage = 'checking queue and object storage'
     $dependencyCheck = "from redis import Redis; from app.core.config import get_settings; from app.integrations.providers import object_store; Redis.from_url(get_settings().redis_url).ping(); s=object_store(); s.client.head_bucket(Bucket=s.settings.s3_bucket); print('Queue and object storage ready')"
     Invoke-DemoCompose -Arguments @('exec', '-T', 'api', 'python', '-c', $dependencyCheck)
     $demoStage = 'checking the connection from Windows to the local API'

@@ -179,6 +179,18 @@ Windows native startup and complete exact local-Compose startup were not execute
 - [x] Restrict report fields to operational status; verify secrets and configuration contents are excluded.
 - [x] Use a direct loopback startup health request and label the failing startup stage.
 - [x] Recheck stable credentials, encryption keys, configuration tamper refusal, saved-volume guard and non-destructive Stop.
-- [ ] Obtain the user's Windows connection-check report and resolve the actual laptop connectivity failure.
+- [x] Obtain the user's Windows connection-check report and identify the absent API host-port publication.
+- [ ] Confirm the corrected localhost connection in the user's Windows browser.
 
 Controlled PowerShell 7.7.0 Linux tests passed, including unavailable-container handling and direct HTTP readiness with a broken proxy environment. No Windows-native execution, external preview repair or resolved user connection is claimed. Backend, frontend, models and saved records were not modified. See `research/phase5-integration/reports/windows-connection-check-verification.json`.
+
+# Windows host-port repair — 5 December 2026
+
+- [x] Reproduce the internal-only Docker network suppressing the requested localhost binding.
+- [x] Add an API-only host-facing bridge; retain internal database, queue, worker and storage isolation.
+- [x] Add Repair using existing configuration/image, recreating only the API without builds, pulls, migrations or reseeding.
+- [x] Verify actual Compose network publication and HTTP 200 using a minimal disposable HTTP fixture.
+- [x] Verify repair refuses missing configuration/clinical gate changes, retains keys and reports failed recreation without success.
+- [ ] Confirm actual Windows browser access after the user applies the repair.
+
+Docker Engine 29.9.2 reproduced the missing mapping and HTTP failure, then mapped only `127.0.0.1:3000` after the corrected Compose networks. Test fixtures are not a full app startup or clinical validation. Disk-limited full app startup remains unverified here. Backend, frontend, models and records are unchanged. See `research/phase5-integration/reports/windows-port-repair-verification.json`.
