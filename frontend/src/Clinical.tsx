@@ -624,7 +624,7 @@ export default function Clinical({
           >
             {ws?.plans.items.map((p) => (
               <article className="plan-version" key={p.id}>
-                <PlanDetails plan={p} />
+                <PlanDetails plan={p} clinical />
                 {p.status === "draft" && (
                   <Form
                     label="Approve exact plan version"

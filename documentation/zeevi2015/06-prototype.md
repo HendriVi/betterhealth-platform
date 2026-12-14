@@ -1,8 +1,13 @@
 # 06 · Glucose-response prototype (internal use only)
 
-Status: **working software prototype; not clinically validated; not licensed for commercial use
-while CGMacros is among its training sources.** The tests exercise the full chain only on SYNTHETIC
-customer data. No real BetterHealth customer data was available or used.
+Status: **experimental research milestone; not clinically validated; never shown to patients.**
+The default bundle (`zeevi-prototype`) is trained on Duke + BUT only, the initial commercially
+eligible research candidate, **subject to dataset-rights verification** (its manifest carries
+`rights_verification.status = "pending"` until a person verifies the terms; staging/production
+refuse it until then). CGMacros is used only for non-commercial research
+(`zeevi-prototype-research-nc`, explicit `--non-commercial-research`). The tests exercise the full
+chain only on SYNTHETIC customer data. No real BetterHealth customer data was available or used.
+Prospective validation: `documentation/glucose-response-validation-protocol.md`.
 
 ## 1. What was built
 
@@ -20,22 +25,27 @@ customer data. No real BetterHealth customer data was available or used.
 
 ```bash
 cd platform && export UV_SYSTEM_CERTS=1 PYTHONPATH=backend:.
-# public data only (raw data under research/raw, see 04-reproduction-and-api.md)
+# default: Duke + BUT (commercially eligible candidate, rights verification pending)
 uv run python scripts/zeevi_prototype_train.py
+# non-commercial research model including CGMacros (CC BY-NC-SA 4.0) -> zeevi-prototype-research-nc
+uv run python scripts/zeevi_prototype_train.py --sources cgmacros,duke,but --non-commercial-research
 # public + BetterHealth exports (layout in ml/zeevi2015/betterhealth.py)
 uv run python scripts/zeevi_prototype_train.py --betterhealth-dir /secure/path/export-2027-01
-# only sources that permit commercial use
-uv run python scripts/zeevi_prototype_train.py --sources duke,but --betterhealth-dir ...
 # synthetic export for trying the pipeline
 uv run python -c "from ml.zeevi2015.synthetic import write_synthetic_export as w; w('/tmp/bh')"
 ```
 
 Output: `<model_artifact_root>/precision/zeevi-prototype/{model.cbm, bundle.json, report.json}`
+(non-commercial research model: `zeevi-prototype-research-nc`; the API only ever loads
+`zeevi-prototype`)
 (`artifacts/` is git-ignored). **Never commit these files**: the repository is public, the
 weights are derived from CGMacros (share-alike, non-commercial) and, after retraining, from
 customer data. The model file is CatBoost's own format (no pickle) and is checked against the
-SHA-256 in `bundle.json` on every load. The backend never installs a bundle by itself; it refuses
-one with non-commercial sources or synthetic data in staging/production (HTTP 409).
+SHA-256 in `bundle.json` on every load. The backend never installs a bundle by itself; in
+staging/production it refuses one with non-commercial sources, synthetic data or unverified
+dataset rights (HTTP 409). The Docker image installs neither the bundle (`artifacts` is
+docker-ignored) nor the `ml` extra (catboost); there the endpoint answers 409 "not installed" or
+"needs the optional `ml` extra", and the rest of the application is unaffected.
 
 ## 3. Customer data format
 
@@ -59,7 +69,9 @@ Accepted lab units (anything else is rejected and listed, never guessed):
 | triglycerides | `mg/dL`; `mmol/L` × 88.57 |
 | total_cholesterol, hdl, ldl | `mg/dL`; `mmol/L` × 38.67 |
 
-Meal times are converted with the stated IANA time zone and never shifted. Meals lacking energy,
+An optional `caffeine_mg` column is recorded as meal context (`context_recorded_not_modelled`);
+it is not a model feature. Meal times are converted with the stated IANA time zone and never
+shifted. Meals lacking energy,
 carbohydrate, protein or fat are rejected (Zeevi filter iv). The six Zeevi meal filters and the
 iAUC definition are applied exactly as for the public data. Libre's 15-min history is handled by
 scaling the "≥80 % of readings" rule and the gap tolerance (22.5 min) to the sensor's interval.
@@ -77,11 +89,26 @@ The calibration offset is added once the person has ≥ 10 scored meals. It shif
 of that person's predictions by the same amount; **it cannot change which of two meals ranks
 lower for that person**. Ranking comes from the population model alone.
 
+Each prediction has `status` `experimental_prediction` or `abstained`. It abstains (no estimate,
+reasons listed) when energy, carbohydrate, protein or fat is missing, when energy, carbohydrate,
+protein, fat or fiber lies outside the range seen in training (`feature_ranges` in the bundle),
+or when the output is not finite. Abstained meals are never ranked (`not_ranked_abstained`).
+
+`pooled_residual_range_80` = estimate + the 10th/90th percentile of out-of-fold residuals pooled
+over all training people, clipped at 0 and always ordered `low ≤ estimate ≤ high`. It is **not a
+validated individual prediction interval** and every response says so (`range_qualification`).
+In the SAP dry run its coverage was 0.79 overall but as low as 0.42 for single people.
+
+In mode C, only recipes that pass the planner's eligibility screen (allergens, restrictions,
+slots) are scored and ranked; excluded recipes are never ranked. The ranking is shown only in the
+clinician view of a research draft, with the range qualification; patient views stay
+calorie-free and never show predictions.
+
 ## 5. Results
 
 Public data only (no customer data exists yet). Full reports:
-`research/zeevi2015/reports/prototype.json` (all three sources) and `prototype-duke-but.json`
-(only sources that permit commercial use). 5-fold person-grouped CV, seed 0, 4,000 trees.
+`research/zeevi2015/reports/prototype-cgmacros-duke-but.json` (all three sources,
+non-commercial research only) and `prototype-duke-but.json` (default candidate). 5-fold person-grouped CV, seed 0, 4,000 trees.
 Every number below is on people the scoring model never saw.
 
 **A. Pooled model, accuracy on unseen people from cohorts it did see** (3,147 meals, 121 people)
@@ -126,11 +153,12 @@ It never changes a person's meal ranking.
 Its manifest permits commercial use (ODC-By + CC BY attribution); it has not been evaluated on any
 population like BetterHealth's.
 
-**E. Synthetic chain** (`backend/tests/test_glucose_prototype.py`, 11 tests): import of Libre
+**E. Synthetic chain** (`backend/tests/test_glucose_prototype.py`, 13 tests): import of Libre
 (mmol/L and mg/dL, 15 min) and Dexcom (5 min) exports and SI/conventional labs; training; checksum
 and licence refusal; calibration switching on exactly at 10 meals; API gating (patient 403, no
 consent 403, no bundle 409, missing nutrients 422, production refusal); ranking; mode-C plan with
-per-slot ranking that stays an unapprovable research draft. These tests prove the software works;
+per-slot ranking that stays an unapprovable research draft; ordered and qualified ranges;
+abstention; ineligible recipes never ranked; missing `ml` extra. These tests prove the software works;
 the synthetic numbers say nothing about real glucose responses.
 
 **Not tested**: real LibreView/Dexcom files from BetterHealth's devices and locales, real lab

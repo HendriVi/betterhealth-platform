@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:06:21+00:00",
+  "generated_at": "2026-12-14T10:56:48+00:00",
   "status": "internal prototype; not validated for clinical or commercial use",
   "synthetic_data_included": false,
   "calibration_parameters": {
@@ -215,7 +215,7 @@
       "note": "History = first 10 scored meals, test = later meals; population predictions are out-of-fold; the offset shifts the level and cannot change the order of one person's meals."
     }
   },
-  "runtime_s": 208.9069,
+  "runtime_s": 226.4374,
   "manifest": {
     "model_id": "zeevi-prototype-catboost-v1",
     "target": {
@@ -352,6 +352,11 @@
       "research",
       "internal-prototype"
     ],
+    "rights_verification": {
+      "status": "pending",
+      "verified_by": null,
+      "verified_on": null
+    },
     "contains_customer_data": false,
     "synthetic_data_included": false,
     "not_for": [

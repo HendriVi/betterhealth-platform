@@ -157,7 +157,6 @@ export default function Billing({
                 <thead>
                   <tr>
                     <th>Date</th>
-                    <th>Energy (kcal)</th>
                     <th>Protein (g)</th>
                     <th>Carbohydrate (g)</th>
                     <th>Fiber (g)</th>
@@ -167,11 +166,9 @@ export default function Billing({
                   {Object.entries(weekly).map(([day, values]) => (
                     <tr key={day}>
                       <th scope="row">{day}</th>
-                      {["energy", "protein", "carbohydrate", "fiber"].map(
-                        (code) => (
-                          <td key={code}>{number(values[code])}</td>
-                        ),
-                      )}
+                      {["protein", "carbohydrate", "fiber"].map((code) => (
+                        <td key={code}>{number(values[code])}</td>
+                      ))}
                     </tr>
                   ))}
                 </tbody>

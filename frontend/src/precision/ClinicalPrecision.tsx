@@ -78,6 +78,9 @@ export default function ClinicalPrecision({
                   .filter(Boolean),
               },
               research_authorization: f.get("research_reference") || null,
+              ...(f.get("response_model")
+                ? { response_model: f.get("response_model") }
+                : {}),
             });
             setNote(
               "Weekly draft saved. Review it in Care plan before approving the exact version.",
@@ -153,6 +156,19 @@ export default function ClinicalPrecision({
             {research && (
               <Field label="Research authorization reference (mode C)">
                 <input name="research_reference" minLength={10} />
+              </Field>
+            )}
+            {research && (
+              <Field
+                label="Mode C response model"
+                hint="The glucose-response prototype is experimental, not clinically validated, and never shown to patients."
+              >
+                <select name="response_model">
+                  <option value="calibration">Individual calibration</option>
+                  <option value="zeevi-prototype">
+                    Glucose-response prototype (experimental)
+                  </option>
+                </select>
               </Field>
             )}
           </div>

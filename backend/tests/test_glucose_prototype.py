@@ -108,6 +108,9 @@ def test_synthetic_exports_import_to_public_feature_format(export):
     assert counts["scored_ok"] > 150
     public = {"iauc", "subject_id", "dataset", *PROTOTYPE_FEATURES} - {"sugars"}
     assert public <= set(table.columns)
+    # Caffeine is recorded with the meal (context only; not a model feature).
+    assert cohort.meals["caffeine"].gt(0).any()
+    assert "caffeine" not in PROTOTYPE_FEATURES
     # Libre (15-min) people still get pre-meal CGM features.
     lib = table[table.subject_id.isin(libre)]
     assert lib["cgm_trend_prior_1h"].notna().mean() > 0.8
@@ -128,6 +131,11 @@ def test_bundle_manifest_and_checksum(bundle):
     assert "synthetic" in licence_refusal(m, "production")
     nc = {**m, "commercial_use_permitted": False, "non_commercial_sources": ["cgmacros"]}
     assert "non-commercial" in licence_refusal(nc, "staging")
+    real = {**m, "synthetic_data_included": False}
+    assert m["rights_verification"]["status"] == "pending"
+    assert "not verified" in licence_refusal(real, "production")
+    ok = {**real, "rights_verification": {"status": "verified", "verified_by": "x"}}
+    assert licence_refusal(ok, "production") is None
     raw = (out / "model.cbm").read_bytes()
     (out / "model.cbm").write_bytes(raw + b"x")
     with pytest.raises(ValueError):
@@ -151,6 +159,47 @@ def test_calibration_turns_on_at_ten_meals(bundle):
     )
     shift = after["predictions"][0]["estimate"] - after["predictions"][0]["population_estimate"]
     assert shift == pytest.approx(cal.offset, abs=0.2) or after["predictions"][0]["estimate"] == 0
+
+
+def test_ranges_ordered_valid_and_qualified(bundle):
+    from ml.zeevi2015.prototype import RANGE_QUALIFICATION, pooled_range
+
+    iv = {"residual_q10": -20.0, "residual_q90": 30.0}
+    for est in (-80.0, -25.0, -5.0, 0.0, 3.0, 40.0, 500.0):
+        lo, hi = pooled_range(est, iv)
+        assert 0 <= lo <= max(est, 0) <= hi and np.isfinite([lo, hi]).all()
+    out, _ = bundle
+    pred = PrototypePredictor(out)
+    meals = [
+        {"energy": e, "carbohydrate": c, "protein": 10, "fat": 5, "fiber": 2, "hour": h}
+        for e, c, h in [(120, 5, 7), (500, 60, 12), (900, 140, 19)]
+    ]
+    res = pred.predict_proposed(meals)
+    assert "not a validated individual" in res["range_qualification"] == RANGE_QUALIFICATION
+    for p in res["predictions"]:
+        if p["status"] == "abstained":
+            assert p["estimate"] is None and p["abstention_reasons"]
+            continue
+        lo, hi = p["pooled_residual_range_80"]
+        assert 0 <= lo <= p["estimate"] <= hi
+        assert "interval_80" not in p
+
+
+def test_abstains_outside_training_range_and_without_content(bundle):
+    out, _ = bundle
+    pred = PrototypePredictor(out)
+    huge = {"energy": 9000, "carbohydrate": 1200, "protein": 10, "fat": 5, "hour": 12}
+    blank = {"energy": 400, "carbohydrate": 40, "hour": 12}
+    res = pred.predict_proposed([huge, blank])["predictions"]
+    assert (
+        res[0]["status"] == "abstained"
+        and "outside training range" in res[0]["abstention_reasons"][0]
+    )
+    assert (
+        res[1]["status"] == "abstained"
+        and "missing meal content" in res[1]["abstention_reasons"][0]
+    )
+    assert all(p["estimate"] is None for p in res)
 
 
 def test_more_carbohydrate_predicts_more_response(bundle):
@@ -195,8 +244,8 @@ def test_retraining_script_reports_unseen_people(export, tmp_path):
     assert "carbohydrate_only_line" in unseen["all"]
     assert rep["evaluation"]["calibration_after_10_meals"]["all"]["people"] == 8
     # Never written to the committed reports directory when customer/synthetic data is used.
-    committed = ROOT / "research" / "zeevi2015" / "reports" / "prototype.json"
-    assert not committed.exists() or "betterhealth" not in committed.read_text()
+    for committed in (ROOT / "research" / "zeevi2015" / "reports").glob("prototype*.json"):
+        assert "betterhealth" not in committed.read_text()
 
 
 # --- API and planner
@@ -302,6 +351,14 @@ def test_prediction_endpoint_gated_and_calibrated(journey, bundle, tmp_path, mon
     from app.precision import glucose_model
     from fastapi import HTTPException
 
+    def _no_catboost(path, mtime):  # the default Docker image has no `ml` extra
+        raise ModuleNotFoundError("No module named 'catboost'")
+
+    with monkeypatch.context() as m:
+        m.setattr(glucose_model, "_load", _no_catboost)
+        with pytest.raises(HTTPException) as missing:
+            glucose_model.load_predictor()
+    assert missing.value.status_code == 409 and "`ml` extra" in missing.value.detail
     monkeypatch.setattr(get_settings(), "environment", "production")
     with pytest.raises(HTTPException) as refused:
         glucose_model.load_predictor()
@@ -332,12 +389,23 @@ def test_planner_ranks_by_prototype_prediction(journey, bundle, tmp_path, monkey
     assert plan["status"] == "research_draft"
     ranking = plan["content"]["predicted_response_ranking_by_slot"]
     assert ranking["evidence_class"] == "experimental_prediction"
-    assert set(ranking["slots"]) == {"breakfast", "lunch", "dinner"}
+    assert set(ranking["slots"]) <= {"breakfast", "lunch", "dinner"} and ranking["slots"]
     for entries in ranking["slots"].values():
         est = [e["estimate"] for e in entries]
         assert est == sorted(est)
+    ranked_ids = {e["recipe_id"] for v in ranking["slots"].values() for e in v}
+    abstained_ids = {a["recipe_id"] for a in ranking["abstained"]}
+    # Meal eligibility rules apply before ranking: the allergen-excluded recipe is never scored.
+    assert recipes["peanut plate"] not in ranked_ids | abstained_ids
+    assert any(
+        e["recipe_id"] == recipes["peanut plate"] for e in plan["content"]["excluded_recipes"]
+    )
     lunch = {e["recipe_id"] for e in ranking["slots"]["lunch"]}
-    assert recipes["lentil lunch"] in lunch
+    abstained = {(a["recipe_id"], a["slot"]): a for a in ranking["abstained"]}
+    # Every lunch recipe is either ranked or explicitly abstained (outside training range).
+    key = (recipes["lentil lunch"], "lunch")
+    assert recipes["lentil lunch"] in lunch or abstained[key]["abstention_reasons"]
+    assert "not a validated individual" in ranking["range_qualification"]
     meals = [m for d in plan["content"]["days"] for m in d["meals"]]
     assert any(m.get("evidence_class") == "experimental_prediction" for m in meals)
     ok = c.post(

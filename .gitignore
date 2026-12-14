@@ -12,6 +12,7 @@ artifacts/
 
 catboost_info/
 research/raw/
+research/raw
 research/processed/
 research/artifacts/
 .pytensor/

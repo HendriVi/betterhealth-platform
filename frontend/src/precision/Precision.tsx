@@ -289,7 +289,7 @@ export default function Precision({
             </details>
           ))}
       </Panel>
-      <Comparison pid={pid} />
+      <Comparison pid={pid} clinical={clinical} />
       <Panel title="Clinician-assigned meal challenges">
         {!challenges.length && (
           <Empty>
@@ -362,7 +362,13 @@ export default function Precision({
     </div>
   );
 }
-function Comparison({ pid }: { pid: string }) {
+function Comparison({
+  pid,
+  clinical = false,
+}: {
+  pid: string;
+  clinical?: boolean;
+}) {
   const [items, setItems] = useState<Item[][]>([[], []]),
     [result, setResult] = useState<Compared>();
   return (
@@ -445,7 +451,10 @@ function Comparison({ pid }: { pid: string }) {
               <p>
                 {Object.entries(a.nutrients)
                   .filter(([k]) =>
-                    ["energy", "carbohydrate", "protein", "fiber"].includes(k),
+                    (clinical
+                      ? ["energy", "carbohydrate", "protein", "fiber"]
+                      : ["carbohydrate", "protein", "fiber"]
+                    ).includes(k),
                   )
                   .map(([k, v]) => `${k}: ${number(v.value)} ${v.unit}`)
                   .join(" · ")}

@@ -78,6 +78,8 @@ def simulate_person(rng: np.random.Generator, p: dict, days: int) -> tuple[pd.Da
                 "protein_g": round(protein, 1),
                 "fat_g": round(fat, 1),
                 "fiber_g": round(fiber, 1),
+                # Synthetic coffee with some breakfasts: exercises caffeine recording only.
+                "caffeine_mg": 95.0 if at.hour < 10 and rng.random() < 0.5 else 0.0,
             }
         )
     g = np.clip(g, 45, 400)

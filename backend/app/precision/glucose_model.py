@@ -40,7 +40,11 @@ NUTRIENT_CODES = {
     "fiber": "fiber",
     "sugar": "sugars",
     "sugars": "sugars",
+    "caffeine": "caffeine",
 }
+# Recorded with the meal and returned as context, but not used by the model: none of the
+# training datasets records caffeine, so its effect cannot be learned yet.
+CONTEXT_NOT_MODELLED = ["caffeine"]
 LICENCE_NOTICE = (
     "Internal prototype. Trained on public research datasets whose licences may forbid "
     "commercial use (CGMacros: CC BY-NC-SA 4.0). Not validated for clinical use; external "
@@ -72,6 +76,12 @@ def load_predictor() -> PrototypePredictor:
         )
     try:
         predictor = _load(str(path), marker.stat().st_mtime)
+    except ImportError as exc:  # the default Docker image installs no `ml` extra
+        raise HTTPException(
+            409,
+            "Glucose-response prototype needs the optional `ml` extra (catboost), "
+            "which this deployment does not install",
+        ) from exc
     except ValueError as exc:  # checksum mismatch
         raise HTTPException(409, f"Glucose-response prototype rejected: {exc}") from exc
     reason = licence_refusal(predictor.manifest, get_settings().environment)
@@ -177,6 +187,7 @@ def predict_for_patient(db, patient_id, proposed: list[dict]) -> dict:
             "status": "experimental_prediction_available",
             "scored_meals_available": int(len(history)),
             "labs_not_used": skipped,
+            "context_recorded_not_modelled": CONTEXT_NOT_MODELLED,
             "manifest": {
                 k: predictor.manifest.get(k)
                 for k in (

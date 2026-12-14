@@ -512,8 +512,10 @@ def glucose_response_predictions(
         )
     result = glucose_model.predict_for_patient(db, patient_id, proposed)
     if body.rank:
-        result["ranking"] = [
-            p["key"] for p in sorted(result["predictions"], key=lambda p: p["estimate"])
+        ranked = [p for p in result["predictions"] if p["estimate"] is not None]
+        result["ranking"] = [p["key"] for p in sorted(ranked, key=lambda p: p["estimate"])]
+        result["not_ranked_abstained"] = [
+            p["key"] for p in result["predictions"] if p["estimate"] is None
         ]
     result["research_authorization"] = body.research_authorization
     audit(db, user, "glucose_response.predict", patient_id, patient_id)
@@ -863,7 +865,7 @@ def _experimental_recipe_estimates(db, patient_id, recipes):
     return out
 
 
-def _prototype_recipe_estimates(db, patient_id, recipes):
+def _prototype_recipe_estimates(db, patient_id, recipes, constraints):
     """[PROTOTYPE] Recipe estimates from the pooled CatBoost model (mode C, research only).
 
     One serving of each recipe is scored at every slot it is offered for (slot hours as for the
@@ -872,8 +874,15 @@ def _prototype_recipe_estimates(db, patient_id, recipes):
     """
     from app.precision import glucose_model
 
+    from ml.nutritional_optimization.planner import screen
+
+    # Only recipes that pass the planner's eligibility rules (allergens, review status,
+    # clinician exclusions, tags, complete nutrients) are scored or ranked.
+    eligible_ids = {str(r["id"]) for r in screen(recipes, constraints)[0]}
     proposed = []
     for r in recipes:
+        if str(r["id"]) not in eligible_ids:
+            continue
         for slot in [m for m in SLOT_HOURS if m in r.get("meal_types", [])] or ["lunch"]:
             nutrients = {k: v for k, v in r["nutrients"].items() if v is not None}
             proposed.append(
@@ -883,7 +892,11 @@ def _prototype_recipe_estimates(db, patient_id, recipes):
     by_key = {p["key"]: p for p in (result or {}).get("predictions", [])}
     out: list[dict] = []
     ranking: dict[str, list[dict]] = {}
+    abstained: list[dict] = []
     for r in recipes:
+        if str(r["id"]) not in eligible_ids:
+            out.append(r)
+            continue
         slots = [m for m in SLOT_HOURS if m in r.get("meal_types", [])] or ["lunch"]
         first = by_key.get(f"{r['id']}|{slots[0]}")
         info = (
@@ -893,21 +906,23 @@ def _prototype_recipe_estimates(db, patient_id, recipes):
                 "calibration_active": result["calibration"]["active"],
                 "context_source": first["context_source"],
             }
-            if first and result
+            if first and result and first["estimate"] is not None
             else None
         )
         out.append({**r, "response": {**(r.get("response") or {}), "experimental": info}})
         for slot in slots:
             p = by_key.get(f"{r['id']}|{slot}")
-            if p:
+            if p and p["estimate"] is not None:
                 ranking.setdefault(slot, []).append(
                     {
                         "recipe_id": r["id"],
                         "name": r["name"],
                         "estimate": p["estimate"],
-                        "interval_80": p["interval_80"],
+                        "pooled_residual_range_80": p["pooled_residual_range_80"],
                     }
                 )
+            elif p:
+                abstained.append({"recipe_id": r["id"], "slot": slot, **_reasons(p)})
     for slot in ranking:
         ranking[slot].sort(key=lambda e: e["estimate"])
     meta = {
@@ -917,9 +932,15 @@ def _prototype_recipe_estimates(db, patient_id, recipes):
         "calibration": result["calibration"] if result else None,
         "per": "one serving, lowest predicted response first",
         "notice": glucose_model.LICENCE_NOTICE,
+        "range_qualification": result["range_qualification"] if result else None,
         "slots": ranking,
+        "abstained": abstained,
     }
     return out, meta
+
+
+def _reasons(prediction: dict) -> dict:
+    return {"abstention_reasons": prediction.get("abstention_reasons", [])}
 
 
 @router.post("/patients/{patient_id}/plans/weekly", status_code=201)
@@ -995,7 +1016,9 @@ def weekly_plan(patient_id: UUID, body: WeeklyPlanInput, user=AUTH, db: Session 
     )
     prototype_ranking = None
     if body.mode == "C" and body.response_model == "zeevi-prototype":
-        recipes, prototype_ranking = _prototype_recipe_estimates(db, patient_id, recipes)
+        recipes, prototype_ranking = _prototype_recipe_estimates(
+            db, patient_id, recipes, constraints
+        )
     elif body.mode == "C":
         recipes = _experimental_recipe_estimates(db, patient_id, recipes)
     content = plan_week(

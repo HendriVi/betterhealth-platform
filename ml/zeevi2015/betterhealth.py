@@ -70,6 +70,8 @@ MEAL_COLUMNS = {
     "fiber_g": "fiber",
     "sugars_g": "sugars",
     "weight_g": "weight_g",
+    # Recorded as context; not a model feature (no training dataset records caffeine).
+    "caffeine_mg": "caffeine",
 }
 REQUIRED_MEAL = ["participant_id", "timestamp", "timezone", "energy_kcal", "carbohydrate_g",
                  "protein_g", "fat_g"]  # fmt: skip

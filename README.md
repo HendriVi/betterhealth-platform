@@ -1,3 +1,9 @@
+# BetterHealth platform (canonical repository)
+
+This repository is the single integrated BetterHealth application: backend, patient app, clinician dashboard, metabolic-intelligence research code and the experimental glucose-response prototype (a reconstruction of Zeevi et al. 2015, ported from `betterhealth-website/platform/`, which is superseded). See [CLAUDE.md](CLAUDE.md) for commands and the rules this codebase keeps.
+
+The glucose-response prototype is an **experimental research milestone**: not clinically validated, never shown to patients, never installed automatically, and refused in staging/production until dataset rights are verified. See [the prototype](documentation/zeevi2015/06-prototype.md) and the [prospective validation protocol](documentation/glucose-response-validation-protocol.md).
+
 # Phase 4 connected application
 
 The repository includes a working React/TypeScript patient app and clinician workspace connected to the existing backend. Run `./scripts/start_phase4_demo.sh` for an isolated synthetic demo. See [Phase 4 results](documentation/phase4-results.md), [start/reproduction instructions](documentation/phase4-reproduction.md), [actual screenshots](documentation/screenshots/), [67-source evidence ledger](documentation/phase4-evidence-ledger.md) and [release gates](documentation/phase4-release-gates.md).

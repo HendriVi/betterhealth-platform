@@ -16249,6 +16249,93 @@
         }
       }
     },
+    "/api/v1/precision/patients/{patient_id}/glucose-response-predictions": {
+      "post": {
+        "tags": [
+          "precision nutrition"
+        ],
+        "summary": "Glucose Response Predictions",
+        "description": "Experimental predicted 2-h iAUC (mg/dl*h) for proposed meals; nothing is recorded.\n\nRequires a clinical/research role, patient research consent and a research authorization\nreference. The per-person offset switches on after 10 scored meals. With ``rank`` the meals\nare also ordered by predicted response (experimental output; never shown to patients).",
+        "operationId": "glucose_response_predictions_api_v1_precision_patients__patient_id__glucose_response_predictions_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "patient_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Patient Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GlucoseResponsePredictionInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOutput"
+                }
+              }
+            },
+            "description": "Unauthorized"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOutput"
+                }
+              }
+            },
+            "description": "Forbidden"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOutput"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOutput"
+                }
+              }
+            },
+            "description": "Unprocessable Entity"
+          }
+        }
+      }
+    },
     "/api/v1/precision/patients/{patient_id}/prospective-meals": {
       "post": {
         "tags": [
@@ -19427,6 +19514,133 @@
           "state"
         ],
         "title": "Fulfill"
+      },
+      "GlucoseProposedMeal": {
+        "properties": {
+          "key": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Key"
+          },
+          "recipe_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recipe Id"
+          },
+          "servings": {
+            "type": "number",
+            "maximum": 10.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Servings",
+            "default": 1.0
+          },
+          "nutrients": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "type": "object",
+            "title": "Nutrients"
+          },
+          "hour": {
+            "anyOf": [
+              {
+                "type": "number",
+                "exclusiveMaximum": 24.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Hour"
+          },
+          "consumed_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Consumed At"
+          },
+          "timezone": {
+            "type": "string",
+            "title": "Timezone",
+            "default": "UTC"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "key"
+        ],
+        "title": "GlucoseProposedMeal"
+      },
+      "GlucoseResponsePredictionInput": {
+        "properties": {
+          "research_authorization": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 3,
+            "title": "Research Authorization"
+          },
+          "meals": {
+            "items": {
+              "$ref": "#/components/schemas/GlucoseProposedMeal"
+            },
+            "type": "array",
+            "maxItems": 50,
+            "minItems": 1,
+            "title": "Meals"
+          },
+          "rank": {
+            "type": "boolean",
+            "title": "Rank",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "research_authorization",
+          "meals"
+        ],
+        "title": "GlucoseResponsePredictionInput",
+        "description": "Experimental: predicted 2-h glucose response of proposed (not eaten) meals.",
+        "examples": [
+          {
+            "meals": [
+              {
+                "hour": 8,
+                "key": "oats",
+                "nutrients": {
+                  "carbohydrate": 60,
+                  "energy": 380,
+                  "fat": 8,
+                  "fiber": 8,
+                  "protein": 14
+                }
+              },
+              {
+                "hour": 12.5,
+                "key": "recipe",
+                "recipe_id": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+              }
+            ],
+            "research_authorization": "Ethics-approved protocol reference"
+          }
+        ]
       },
       "HistoryInput": {
         "properties": {
@@ -22874,6 +23088,15 @@
               }
             ],
             "title": "Supersedes Id"
+          },
+          "response_model": {
+            "type": "string",
+            "enum": [
+              "calibration",
+              "zeevi-prototype"
+            ],
+            "title": "Response Model",
+            "default": "calibration"
           }
         },
         "additionalProperties": false,

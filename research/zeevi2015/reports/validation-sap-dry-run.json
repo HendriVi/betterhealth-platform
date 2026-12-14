@@ -1,0 +1,722 @@
+{
+  "generated_at": "2026-12-14T10:58:24+00:00",
+  "sap_version": "glucose-response-sap-v0.1",
+  "part_a_retrospective_public_replay": {
+    "all": {
+      "leakage_check": {
+        "temporal_guard_min": 120.0,
+        "people": 76,
+        "status": "no leakage found"
+      },
+      "version": "glucose-response-sap-v0.1",
+      "n_participants": 76,
+      "n_evaluable": 71,
+      "absolute": {
+        "carbohydrate": {
+          "mean_participant_mae": 19.6156,
+          "ci95": [
+            18.0371,
+            21.2635
+          ],
+          "pooled_calibration": {
+            "slope": 1.1623,
+            "intercept": -3.5558
+          },
+          "mean_bias": -1.1867
+        },
+        "population": {
+          "mean_participant_mae": 17.2333,
+          "ci95": [
+            15.8153,
+            18.7496
+          ],
+          "pooled_calibration": {
+            "slope": 0.9715,
+            "intercept": 0.9107
+          },
+          "mean_bias": -0.0439
+        },
+        "personal_history": {
+          "mean_participant_mae": 20.5285,
+          "ci95": [
+            18.8003,
+            22.3556
+          ],
+          "pooled_calibration": {
+            "slope": 0.6501,
+            "intercept": 11.6819
+          },
+          "mean_bias": -1.6037
+        },
+        "calibrated": {
+          "mean_participant_mae": 16.9543,
+          "ci95": [
+            15.5084,
+            18.5328
+          ],
+          "pooled_calibration": {
+            "slope": 0.9797,
+            "intercept": 1.2948
+          },
+          "mean_bias": -0.6917
+        }
+      },
+      "ranking": {
+        "carbohydrate": {
+          "mean_within_person_concordance": 0.6715,
+          "ci95": [
+            0.6366,
+            0.705
+          ],
+          "median_within_person_spearman": 0.4309,
+          "participants_scored": 71,
+          "chance_level": 0.5
+        },
+        "population": {
+          "mean_within_person_concordance": 0.7524,
+          "ci95": [
+            0.7272,
+            0.7762
+          ],
+          "median_within_person_spearman": 0.5893,
+          "participants_scored": 71,
+          "chance_level": 0.5
+        },
+        "personal_history": {
+          "mean_within_person_concordance": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "median_within_person_spearman": null,
+          "participants_scored": 71,
+          "chance_level": 0.5
+        },
+        "calibrated": {
+          "mean_within_person_concordance": 0.7524,
+          "ci95": [
+            0.7272,
+            0.7762
+          ],
+          "median_within_person_spearman": 0.5893,
+          "participants_scored": 71,
+          "chance_level": 0.5
+        }
+      },
+      "comparisons_vs_calibrated": {
+        "carbohydrate": {
+          "absolute_mae_difference_mean": -2.6614,
+          "absolute_ci95": [
+            -3.5575,
+            -1.7879
+          ],
+          "absolute_participants_better": 57,
+          "absolute_sign_test_p": 0.0,
+          "ranking_concordance_difference_mean": 0.0808,
+          "ranking_ci95": [
+            0.0532,
+            0.1111
+          ],
+          "ranking_participants_better": 48,
+          "ranking_sign_test_p": 0.002,
+          "n": 71
+        },
+        "population": {
+          "absolute_mae_difference_mean": -0.279,
+          "absolute_ci95": [
+            -0.6653,
+            0.0886
+          ],
+          "absolute_participants_better": 37,
+          "absolute_sign_test_p": 0.4063,
+          "ranking_concordance_difference_mean": 0.0,
+          "ranking_ci95": [
+            0.0,
+            0.0
+          ],
+          "ranking_participants_better": 0,
+          "ranking_sign_test_p": 1.0,
+          "n": 71
+        },
+        "personal_history": {
+          "absolute_mae_difference_mean": -3.5743,
+          "absolute_ci95": [
+            -4.5446,
+            -2.6793
+          ],
+          "absolute_participants_better": 58,
+          "absolute_sign_test_p": 0.0,
+          "ranking_concordance_difference_mean": 0.2524,
+          "ranking_ci95": [
+            0.2272,
+            0.2762
+          ],
+          "ranking_participants_better": 69,
+          "ranking_sign_test_p": 0.0,
+          "n": 71
+        }
+      },
+      "uncertainty": {
+        "pooled_range_coverage_mean": 0.7924,
+        "pooled_range_coverage_worst_participant": 0.4211,
+        "participants_below_0_6": 6,
+        "nominal": 0.8,
+        "note": "Pooled ranges are evaluated, not assumed: per-participant coverage is reported because pooled coverage can hide individuals with far lower coverage."
+      },
+      "abstention": {
+        "mean_rate": 0.0,
+        "non_evaluable_participants": 5,
+        "note": "Abstained meals are kept in the evaluation set for baselines; the product's numbers above use its own prediction where it abstained only if the protocol's sensitivity analysis says so (default: excluded from range coverage only)."
+      },
+      "decision_rules": {
+        "R1_absolute_beats_carbohydrate": true,
+        "R2_absolute_beats_personal_history": true,
+        "R3_ranking_beats_carbohydrate": true,
+        "R4_ranking_beats_personal_history": true,
+        "R5_ranking_above_chance": true,
+        "R6_pooled_range_coverage_0_7_to_0_9": true,
+        "R7_at_most_10pct_participants_below_0_6_coverage": true,
+        "calibrated_mean_concordance": 0.7524,
+        "interpretation": "Meal ranking may be offered as clinician-facing research decision support only if R3, R4 and R5 are met; absolute values only if R1 and R2 are met; ranges may be described as calibrated only if R6 and R7 hold. Failing rules are reported as negative results. No rule permits patient-facing predictions."
+      }
+    },
+    "duke": {
+      "leakage_check": {
+        "temporal_guard_min": 120.0,
+        "people": 13,
+        "status": "no leakage found"
+      },
+      "version": "glucose-response-sap-v0.1",
+      "n_participants": 13,
+      "n_evaluable": 11,
+      "absolute": {
+        "carbohydrate": {
+          "mean_participant_mae": 26.4293,
+          "ci95": [
+            20.659,
+            32.3448
+          ],
+          "pooled_calibration": {
+            "slope": 0.8026,
+            "intercept": 15.838
+          },
+          "mean_bias": -9.4512
+        },
+        "population": {
+          "mean_participant_mae": 25.185,
+          "ci95": [
+            21.1425,
+            30.3599
+          ],
+          "pooled_calibration": {
+            "slope": 0.8899,
+            "intercept": 4.8503
+          },
+          "mean_bias": -0.2769
+        },
+        "personal_history": {
+          "mean_participant_mae": 28.4785,
+          "ci95": [
+            22.1623,
+            35.2987
+          ],
+          "pooled_calibration": {
+            "slope": 0.6354,
+            "intercept": 20.185
+          },
+          "mean_bias": -7.7817
+        },
+        "calibrated": {
+          "mean_participant_mae": 25.1349,
+          "ci95": [
+            21.0027,
+            30.1536
+          ],
+          "pooled_calibration": {
+            "slope": 0.9154,
+            "intercept": 6.6477
+          },
+          "mean_bias": -3.3996
+        }
+      },
+      "ranking": {
+        "carbohydrate": {
+          "mean_within_person_concordance": 0.6755,
+          "ci95": [
+            0.5909,
+            0.7657
+          ],
+          "median_within_person_spearman": 0.3326,
+          "participants_scored": 11,
+          "chance_level": 0.5
+        },
+        "population": {
+          "mean_within_person_concordance": 0.738,
+          "ci95": [
+            0.6958,
+            0.781
+          ],
+          "median_within_person_spearman": 0.5341,
+          "participants_scored": 11,
+          "chance_level": 0.5
+        },
+        "personal_history": {
+          "mean_within_person_concordance": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "median_within_person_spearman": null,
+          "participants_scored": 11,
+          "chance_level": 0.5
+        },
+        "calibrated": {
+          "mean_within_person_concordance": 0.738,
+          "ci95": [
+            0.6958,
+            0.781
+          ],
+          "median_within_person_spearman": 0.5341,
+          "participants_scored": 11,
+          "chance_level": 0.5
+        }
+      },
+      "comparisons_vs_calibrated": {
+        "carbohydrate": {
+          "absolute_mae_difference_mean": -1.2944,
+          "absolute_ci95": [
+            -4.2798,
+            2.5472
+          ],
+          "absolute_participants_better": 8,
+          "absolute_sign_test_p": 0.1133,
+          "ranking_concordance_difference_mean": 0.0625,
+          "ranking_ci95": [
+            -0.0402,
+            0.1587
+          ],
+          "ranking_participants_better": 7,
+          "ranking_sign_test_p": 0.2744,
+          "n": 11
+        },
+        "population": {
+          "absolute_mae_difference_mean": -0.0502,
+          "absolute_ci95": [
+            -1.104,
+            0.9916
+          ],
+          "absolute_participants_better": 5,
+          "absolute_sign_test_p": 0.7256,
+          "ranking_concordance_difference_mean": 0.0,
+          "ranking_ci95": [
+            0.0,
+            0.0
+          ],
+          "ranking_participants_better": 0,
+          "ranking_sign_test_p": 1.0,
+          "n": 11
+        },
+        "personal_history": {
+          "absolute_mae_difference_mean": -3.3436,
+          "absolute_ci95": [
+            -6.2411,
+            0.5272
+          ],
+          "absolute_participants_better": 10,
+          "absolute_sign_test_p": 0.0059,
+          "ranking_concordance_difference_mean": 0.238,
+          "ranking_ci95": [
+            0.1958,
+            0.281
+          ],
+          "ranking_participants_better": 11,
+          "ranking_sign_test_p": 0.0005,
+          "n": 11
+        }
+      },
+      "uncertainty": {
+        "pooled_range_coverage_mean": 0.6554,
+        "pooled_range_coverage_worst_participant": 0.4211,
+        "participants_below_0_6": 2,
+        "nominal": 0.8,
+        "note": "Pooled ranges are evaluated, not assumed: per-participant coverage is reported because pooled coverage can hide individuals with far lower coverage."
+      },
+      "abstention": {
+        "mean_rate": 0.0,
+        "non_evaluable_participants": 2,
+        "note": "Abstained meals are kept in the evaluation set for baselines; the product's numbers above use its own prediction where it abstained only if the protocol's sensitivity analysis says so (default: excluded from range coverage only)."
+      },
+      "decision_rules": {
+        "R1_absolute_beats_carbohydrate": false,
+        "R2_absolute_beats_personal_history": false,
+        "R3_ranking_beats_carbohydrate": false,
+        "R4_ranking_beats_personal_history": true,
+        "R5_ranking_above_chance": true,
+        "R6_pooled_range_coverage_0_7_to_0_9": false,
+        "R7_at_most_10pct_participants_below_0_6_coverage": false,
+        "calibrated_mean_concordance": 0.738,
+        "interpretation": "Meal ranking may be offered as clinician-facing research decision support only if R3, R4 and R5 are met; absolute values only if R1 and R2 are met; ranges may be described as calibrated only if R6 and R7 hold. Failing rules are reported as negative results. No rule permits patient-facing predictions."
+      }
+    },
+    "but": {
+      "leakage_check": {
+        "temporal_guard_min": 120.0,
+        "people": 63,
+        "status": "no leakage found"
+      },
+      "version": "glucose-response-sap-v0.1",
+      "n_participants": 63,
+      "n_evaluable": 60,
+      "absolute": {
+        "carbohydrate": {
+          "mean_participant_mae": 18.2909,
+          "ci95": [
+            16.8988,
+            19.8012
+          ],
+          "pooled_calibration": {
+            "slope": 1.1404,
+            "intercept": -3.8996
+          },
+          "mean_bias": -0.1198
+        },
+        "population": {
+          "mean_participant_mae": 15.7754,
+          "ci95": [
+            14.5239,
+            17.0034
+          ],
+          "pooled_calibration": {
+            "slope": 0.9883,
+            "intercept": 0.3473
+          },
+          "mean_bias": -0.01
+        },
+        "personal_history": {
+          "mean_participant_mae": 19.0711,
+          "ci95": [
+            17.5312,
+            20.7158
+          ],
+          "pooled_calibration": {
+            "slope": 0.5571,
+            "intercept": 13.1247
+          },
+          "mean_bias": -0.7055
+        },
+        "calibrated": {
+          "mean_participant_mae": 15.4545,
+          "ci95": [
+            14.1882,
+            16.7207
+          ],
+          "pooled_calibration": {
+            "slope": 0.9739,
+            "intercept": 1.0392
+          },
+          "mean_bias": -0.298
+        }
+      },
+      "ranking": {
+        "carbohydrate": {
+          "mean_within_person_concordance": 0.6708,
+          "ci95": [
+            0.6324,
+            0.7077
+          ],
+          "median_within_person_spearman": 0.4422,
+          "participants_scored": 60,
+          "chance_level": 0.5
+        },
+        "population": {
+          "mean_within_person_concordance": 0.755,
+          "ci95": [
+            0.7272,
+            0.7821
+          ],
+          "median_within_person_spearman": 0.5912,
+          "participants_scored": 60,
+          "chance_level": 0.5
+        },
+        "personal_history": {
+          "mean_within_person_concordance": 0.5,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "median_within_person_spearman": null,
+          "participants_scored": 60,
+          "chance_level": 0.5
+        },
+        "calibrated": {
+          "mean_within_person_concordance": 0.755,
+          "ci95": [
+            0.7272,
+            0.7821
+          ],
+          "median_within_person_spearman": 0.5912,
+          "participants_scored": 60,
+          "chance_level": 0.5
+        }
+      },
+      "comparisons_vs_calibrated": {
+        "carbohydrate": {
+          "absolute_mae_difference_mean": -2.8364,
+          "absolute_ci95": [
+            -3.6424,
+            -2.0873
+          ],
+          "absolute_participants_better": 50,
+          "absolute_sign_test_p": 0.0,
+          "ranking_concordance_difference_mean": 0.0842,
+          "ranking_ci95": [
+            0.0565,
+            0.1131
+          ],
+          "ranking_participants_better": 41,
+          "ranking_sign_test_p": 0.0031,
+          "n": 60
+        },
+        "population": {
+          "absolute_mae_difference_mean": -0.321,
+          "absolute_ci95": [
+            -0.7471,
+            0.1074
+          ],
+          "absolute_participants_better": 32,
+          "absolute_sign_test_p": 0.3494,
+          "ranking_concordance_difference_mean": 0.0,
+          "ranking_ci95": [
+            0.0,
+            0.0
+          ],
+          "ranking_participants_better": 0,
+          "ranking_sign_test_p": 1.0,
+          "n": 60
+        },
+        "personal_history": {
+          "absolute_mae_difference_mean": -3.6166,
+          "absolute_ci95": [
+            -4.5943,
+            -2.6561
+          ],
+          "absolute_participants_better": 48,
+          "absolute_sign_test_p": 0.0,
+          "ranking_concordance_difference_mean": 0.255,
+          "ranking_ci95": [
+            0.2272,
+            0.2821
+          ],
+          "ranking_participants_better": 58,
+          "ranking_sign_test_p": 0.0,
+          "n": 60
+        }
+      },
+      "uncertainty": {
+        "pooled_range_coverage_mean": 0.8175,
+        "pooled_range_coverage_worst_participant": 0.5,
+        "participants_below_0_6": 4,
+        "nominal": 0.8,
+        "note": "Pooled ranges are evaluated, not assumed: per-participant coverage is reported because pooled coverage can hide individuals with far lower coverage."
+      },
+      "abstention": {
+        "mean_rate": 0.0,
+        "non_evaluable_participants": 3,
+        "note": "Abstained meals are kept in the evaluation set for baselines; the product's numbers above use its own prediction where it abstained only if the protocol's sensitivity analysis says so (default: excluded from range coverage only)."
+      },
+      "decision_rules": {
+        "R1_absolute_beats_carbohydrate": true,
+        "R2_absolute_beats_personal_history": true,
+        "R3_ranking_beats_carbohydrate": true,
+        "R4_ranking_beats_personal_history": true,
+        "R5_ranking_above_chance": true,
+        "R6_pooled_range_coverage_0_7_to_0_9": true,
+        "R7_at_most_10pct_participants_below_0_6_coverage": true,
+        "calibrated_mean_concordance": 0.755,
+        "interpretation": "Meal ranking may be offered as clinician-facing research decision support only if R3, R4 and R5 are met; absolute values only if R1 and R2 are met; ranges may be described as calibrated only if R6 and R7 hold. Failing rules are reported as negative results. No rule permits patient-facing predictions."
+      }
+    },
+    "note": "Retrospective replay; variance components from all out-of-fold residuals (a mild optimism for the offset). personal_history has no identical meals here."
+  },
+  "part_b_synthetic_14_day_study": {
+    "leakage_check": {
+      "temporal_guard_min": 120.0,
+      "people": 40,
+      "status": "no leakage found"
+    },
+    "version": "glucose-response-sap-v0.1",
+    "n_participants": 40,
+    "n_evaluable": 40,
+    "absolute": {
+      "carbohydrate": {
+        "mean_participant_mae": 34.1412,
+        "ci95": [
+          27.4487,
+          42.9674
+        ],
+        "pooled_calibration": {
+          "slope": 1.1407,
+          "intercept": -8.3334
+        },
+        "mean_bias": -2.3487
+      },
+      "population": {
+        "mean_participant_mae": 46.5171,
+        "ci95": [
+          35.938,
+          58.9179
+        ],
+        "pooled_calibration": {
+          "slope": 2.6205,
+          "intercept": -30.7426
+        },
+        "mean_bias": -36.6761
+      },
+      "personal_history": {
+        "mean_participant_mae": 40.217,
+        "ci95": [
+          33.7642,
+          47.7636
+        ],
+        "pooled_calibration": {
+          "slope": 1.0494,
+          "intercept": -0.5551
+        },
+        "mean_bias": -3.1555
+      },
+      "calibrated": {
+        "mean_participant_mae": 33.8474,
+        "ci95": [
+          27.7824,
+          40.6919
+        ],
+        "pooled_calibration": {
+          "slope": 1.5541,
+          "intercept": -26.7982
+        },
+        "mean_bias": -10.6683
+      }
+    },
+    "ranking": {
+      "carbohydrate": {
+        "mean_within_person_concordance": 0.9399,
+        "ci95": [
+          0.9265,
+          0.9537
+        ],
+        "median_within_person_spearman": 0.9179,
+        "participants_scored": 40,
+        "chance_level": 0.5
+      },
+      "population": {
+        "mean_within_person_concordance": 0.7762,
+        "ci95": [
+          0.7424,
+          0.8078
+        ],
+        "median_within_person_spearman": 0.6643,
+        "participants_scored": 40,
+        "chance_level": 0.5
+      },
+      "personal_history": {
+        "mean_within_person_concordance": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "median_within_person_spearman": null,
+        "participants_scored": 40,
+        "chance_level": 0.5
+      },
+      "calibrated": {
+        "mean_within_person_concordance": 0.7762,
+        "ci95": [
+          0.7424,
+          0.8078
+        ],
+        "median_within_person_spearman": 0.6643,
+        "participants_scored": 40,
+        "chance_level": 0.5
+      }
+    },
+    "comparisons_vs_calibrated": {
+      "carbohydrate": {
+        "absolute_mae_difference_mean": -0.2938,
+        "absolute_ci95": [
+          -7.2597,
+          6.3247
+        ],
+        "absolute_participants_better": 19,
+        "absolute_sign_test_p": 0.6821,
+        "ranking_concordance_difference_mean": -0.1637,
+        "ranking_ci95": [
+          -0.1974,
+          -0.132
+        ],
+        "ranking_participants_better": 1,
+        "ranking_sign_test_p": 1.0,
+        "n": 40
+      },
+      "population": {
+        "absolute_mae_difference_mean": -12.6697,
+        "absolute_ci95": [
+          -18.9887,
+          -7.4834
+        ],
+        "absolute_participants_better": 32,
+        "absolute_sign_test_p": 0.0001,
+        "ranking_concordance_difference_mean": 0.0,
+        "ranking_ci95": [
+          0.0,
+          0.0
+        ],
+        "ranking_participants_better": 0,
+        "ranking_sign_test_p": 1.0,
+        "n": 40
+      },
+      "personal_history": {
+        "absolute_mae_difference_mean": -6.3697,
+        "absolute_ci95": [
+          -7.7151,
+          -4.955
+        ],
+        "absolute_participants_better": 39,
+        "absolute_sign_test_p": 0.0,
+        "ranking_concordance_difference_mean": 0.2762,
+        "ranking_ci95": [
+          0.2424,
+          0.3078
+        ],
+        "ranking_participants_better": 40,
+        "ranking_sign_test_p": 0.0,
+        "n": 40
+      }
+    },
+    "uncertainty": {
+      "pooled_range_coverage_mean": 0.5281,
+      "pooled_range_coverage_worst_participant": 0.0,
+      "participants_below_0_6": 22,
+      "nominal": 0.8,
+      "note": "Pooled ranges are evaluated, not assumed: per-participant coverage is reported because pooled coverage can hide individuals with far lower coverage."
+    },
+    "abstention": {
+      "mean_rate": 0.0045,
+      "non_evaluable_participants": 0,
+      "note": "Abstained meals are kept in the evaluation set for baselines; the product's numbers above use its own prediction where it abstained only if the protocol's sensitivity analysis says so (default: excluded from range coverage only)."
+    },
+    "decision_rules": {
+      "R1_absolute_beats_carbohydrate": false,
+      "R2_absolute_beats_personal_history": true,
+      "R3_ranking_beats_carbohydrate": false,
+      "R4_ranking_beats_personal_history": true,
+      "R5_ranking_above_chance": true,
+      "R6_pooled_range_coverage_0_7_to_0_9": false,
+      "R7_at_most_10pct_participants_below_0_6_coverage": false,
+      "calibrated_mean_concordance": 0.7762,
+      "interpretation": "Meal ranking may be offered as clinician-facing research decision support only if R3, R4 and R5 are met; absolute values only if R1 and R2 are met; ranges may be described as calibrated only if R6 and R7 hold. Failing rules are reported as negative results. No rule permits patient-facing predictions."
+    },
+    "SYNTHETIC": "Toy simulator; pipeline check only. Not evidence about glucose responses.",
+    "import_report_participants": 40
+  },
+  "runtime_s": 72.7919
+}

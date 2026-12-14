@@ -173,6 +173,9 @@ def fit_bundle(
         "non_commercial_sources": non_commercial,
         "commercial_use_permitted": not non_commercial,
         "allowed_uses": ["research", "internal-prototype"],
+        # A person must verify the dataset rights (licence terms, attribution, any terms of use
+        # beyond the licence) and record it here before staging/production will load the bundle.
+        "rights_verification": {"status": "pending", "verified_by": None, "verified_on": None},
         "contains_customer_data": any(s["source"] == "betterhealth" for s in sources),
         "synthetic_data_included": any(s["synthetic"] for s in sources),
         "person_ids_sha256": hashlib.sha256(ids.encode()).hexdigest(),
@@ -201,6 +204,11 @@ def fit_bundle(
             "far lower (worst person 0.26 in the CGMacros reconstruction).",
         },
         "typical_context": typical_context(table),
+        "feature_ranges": {
+            c: [float(table[c].min()), float(table[c].max())]
+            for c in ABSTAIN_IF_OUTSIDE
+            if table[c].notna().any()
+        },
         "population_context": {c: _median(table[c]) for c in CONTEXT},
         "evaluation": evaluation or {},
     }
@@ -333,29 +341,75 @@ class PrototypePredictor:
             sources.append(s)
         frame = pd.DataFrame(rows)
         pop = self.predict_frame(frame)
-        iv = self.bundle["interval"]
-        out = []
-        for i, m in enumerate(meals):
-            est = float(pop[i] + (cal.offset if cal.active else 0.0))
-            out.append(
-                {
-                    "key": m.get("key", i),
-                    "population_estimate": round(float(pop[i]), 1),
-                    "estimate": round(max(est, 0.0), 1),
-                    "interval_80": [
-                        round(max(est + iv["residual_q10"], 0.0), 1),
-                        round(est + iv["residual_q90"], 1),
-                    ],
-                    "context_source": sources[i],
-                    "missing_features": [c for c in self.features if not np.isfinite(rows[i][c])],
-                }
-            )
+        out = [
+            self._prediction(m.get("key", i), float(pop[i]), cal, sources[i], rows[i])
+            for i, m in enumerate(meals)
+        ]
         return {
             "model_id": self.manifest["model_id"],
             "unit": "mg/dl*h (2-h incremental AUC, Zeevi convention)",
             "calibration": cal.__dict__,
+            "range_qualification": RANGE_QUALIFICATION,
             "predictions": out,
         }
+
+    def _out_of_range(self, row: dict) -> list[str]:
+        """Meal-content features outside the training range (no extrapolation is attempted)."""
+        ranges = self.bundle.get("feature_ranges") or {}
+        bad = []
+        for c in ABSTAIN_IF_OUTSIDE:
+            v, r = row.get(c), ranges.get(c)
+            if r and v is not None and np.isfinite(v) and not r[0] <= v <= r[1]:
+                bad.append(c)
+        return bad
+
+    def _prediction(self, key, pop: float, cal: Calibration, source: str, row: dict) -> dict:
+        missing = [c for c in self.features if not np.isfinite(row.get(c, np.nan))]
+        base = {
+            "key": key,
+            "context_source": source,
+            "missing_features": missing,
+            "out_of_range_check": "applied" if self.bundle.get("feature_ranges") else "unavailable",
+        }
+        reasons = []
+        absent = [c for c in REQUIRED_MEAL_FEATURES if c in missing]
+        if absent:
+            reasons.append("missing meal content: " + ", ".join(absent))
+        outside = self._out_of_range(row)
+        if outside:
+            reasons.append("outside training range: " + ", ".join(outside))
+        if not np.isfinite(pop):
+            reasons.append("non-finite model output")
+        if reasons:
+            return base | {"status": "abstained", "abstention_reasons": reasons, "estimate": None}
+        est = pop + (cal.offset if cal.active else 0.0)
+        return base | {
+            "status": "experimental_prediction",
+            "population_estimate": round(max(pop, 0.0), 1),
+            "estimate": round(max(est, 0.0), 1),
+            "pooled_residual_range_80": pooled_range(est, self.bundle["interval"]),
+        }
+
+
+# Pooled ranges are not individual uncertainty: they describe the spread of errors across all
+# out-of-fold meals of all people, and coverage for one person can be far lower.
+RANGE_QUALIFICATION = (
+    "pooled_residual_range_80 = estimate + 10th/90th percentile of out-of-fold residuals pooled "
+    "over all training people and meals. It is not a validated individual prediction interval; "
+    "in the CGMacros reconstruction, coverage of a nominal 80% pooled range was 0.79 overall but "
+    "0.26 for the worst person."
+)
+REQUIRED_MEAL_FEATURES = ["energy", "carbohydrate", "protein", "fat"]
+ABSTAIN_IF_OUTSIDE = ["energy", "carbohydrate", "protein", "fat", "fiber"]
+
+
+def pooled_range(estimate: float, interval: dict) -> list[float]:
+    """Ordered, finite, non-negative [low, high] around ``estimate`` (iAUC cannot be negative)."""
+    lo = max(estimate + float(interval["residual_q10"]), 0.0)
+    hi = max(estimate + float(interval["residual_q90"]), 0.0)
+    point = max(estimate, 0.0)
+    lo, hi = min(lo, point), max(hi, point)
+    return [round(lo, 1), round(hi, 1)]
 
 
 def licence_refusal(manifest: dict, environment: str) -> str | None:
@@ -368,4 +422,7 @@ def licence_refusal(manifest: dict, environment: str) -> str | None:
             )
         if manifest.get("synthetic_data_included"):
             return "Prototype bundle includes synthetic data; refused outside development/test"
+        rights = manifest.get("rights_verification") or {}
+        if rights.get("status") != "verified" or not rights.get("verified_by"):
+            return "Dataset rights of the prototype bundle are not verified; refused"
     return None

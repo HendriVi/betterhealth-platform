@@ -1,8 +1,14 @@
 """Train (or retrain) the pooled CatBoost glucose-response prototype and report honest accuracy.
 
-    uv run python scripts/zeevi_prototype_train.py                       # public data only
-    uv run python scripts/zeevi_prototype_train.py --betterhealth-dir D  # public + customer data
-    uv run python scripts/zeevi_prototype_train.py --sources duke,but    # commercial-use sources
+    uv run python scripts/zeevi_prototype_train.py                       # Duke + BUT (default)
+    uv run python scripts/zeevi_prototype_train.py --betterhealth-dir D  # + customer data
+    uv run python scripts/zeevi_prototype_train.py --sources cgmacros,duke,but \
+        --non-commercial-research                                      # research-only bundle
+
+Default sources are Duke BIG IDEAs (ODC-By) and BUT CGM (CC BY): the initial commercially
+eligible *research* candidate, subject to dataset-rights verification. CGMacros (CC BY-NC-SA)
+is used only with ``--non-commercial-research``; such bundles are written to a separate
+directory (``zeevi-prototype-research-nc``) that the application never loads.
 
 Accuracy is reported only on people the scoring model never saw:
 * person-grouped K-fold over the pooled data (overall, per source, BetterHealth people alone);
@@ -14,7 +20,7 @@ Then the final model is fitted on everything and saved with its manifest.
 Outputs (git-ignored, never commit: they contain CGMacros-derived weights and possibly customer
 data): ``<model_artifact_root>/precision/zeevi-prototype/{model.cbm,bundle.json,report.json}``.
 When no customer or synthetic data is used, the aggregate report is also written to
-``research/zeevi2015/reports/prototype.json``.
+``research/zeevi2015/reports/prototype-<sources>.json``.
 """
 
 from __future__ import annotations
@@ -36,6 +42,7 @@ from ml.zeevi2015.personalization import eb_offset, variance_components
 from ml.zeevi2015.prototype import (
     CALIBRATION_MIN_MEALS,
     PROTOTYPE_FEATURES,
+    SOURCE_LICENCES,
     fit_bundle,
     grouped_oof,
     make_model,
@@ -184,7 +191,12 @@ def calibration_check(table, oof, min_meals=CALIBRATION_MIN_MEALS, min_test=5) -
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--sources", default="cgmacros,duke,but")
+    ap.add_argument("--sources", default="duke,but")
+    ap.add_argument(
+        "--non-commercial-research",
+        action="store_true",
+        help="required to train on CGMacros (CC BY-NC-SA); output is research-only",
+    )
     ap.add_argument("--betterhealth-dir", type=Path)
     ap.add_argument("--folds", type=int, default=5)
     ap.add_argument("--iterations", type=int, help="override 4000 (tests/smoke runs only)")
@@ -193,11 +205,18 @@ def main() -> None:
     ap.add_argument("--out", type=Path, help="bundle directory (default: artifact root)")
     a = ap.parse_args()
     started = time.time()
+    sources = [s for s in a.sources.split(",") if s]
+    non_commercial = [s for s in sources if not SOURCE_LICENCES.get(s, ("", False))[1]]
+    if non_commercial and not a.non_commercial_research:
+        raise SystemExit(
+            f"{non_commercial} permit non-commercial use only; pass --non-commercial-research "
+            "to build a research-only bundle"
+        )
     if a.out is None:
         from app.core.config import get_settings
 
-        a.out = Path(get_settings().model_artifact_root) / "precision" / "zeevi-prototype"
-    sources = [s for s in a.sources.split(",") if s]
+        name = "zeevi-prototype-research-nc" if non_commercial else "zeevi-prototype"
+        a.out = Path(get_settings().model_artifact_root) / "precision" / name
     table, prep = load_tables(sources, a.betterhealth_dir)
     oof, fold_of = grouped_oof(table, a.folds, a.seed, a.iterations)
     preds = {"prototype": oof, "carbohydrate_only_line": carb_only_oof(table, fold_of)}
@@ -236,8 +255,7 @@ def main() -> None:
     )
     (Path(a.out) / "report.json").write_text(json.dumps(report, indent=2))
     if a.betterhealth_dir is None and a.iterations is None:
-        suffix = "" if sources == ["cgmacros", "duke", "but"] else "-" + "-".join(sources)
-        out = ROOT / "research" / "zeevi2015" / "reports" / f"prototype{suffix}.json"
+        out = ROOT / "research" / "zeevi2015" / "reports" / f"prototype-{'-'.join(sources)}.json"
         public = {k: v for k, v in report.items() if k != "manifest"}
         public["manifest"] = {
             k: v

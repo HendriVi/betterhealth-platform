@@ -15,7 +15,13 @@ import type { Data, Meal, Patient, Plan } from "./types";
 import Billing from "./Billing";
 import Precision from "./precision/Precision";
 import WeeklyPlan, { type WeeklyContent } from "./precision/WeeklyPlan";
-export function PlanDetails({ plan }: { plan: Plan }) {
+export function PlanDetails({
+  plan,
+  clinical = false,
+}: {
+  plan: Plan;
+  clinical?: boolean;
+}) {
   if (plan.content.version === "planner-v1" && Array.isArray(plan.content.days))
     return (
       <div className="plan-detail">
@@ -25,7 +31,10 @@ export function PlanDetails({ plan }: { plan: Plan }) {
             {plan.status} · v{plan.version}
           </Tag>
         </div>
-        <WeeklyPlan content={plan.content as unknown as WeeklyContent} />
+        <WeeklyPlan
+          content={plan.content as unknown as WeeklyContent}
+          clinical={clinical}
+        />
       </div>
     );
   const content = plan.content as {
@@ -58,14 +67,16 @@ export function PlanDetails({ plan }: { plan: Plan }) {
         </div>
       ))}
       <div className="metric-strip">
-        {Object.entries(content.nutrients || {}).map(([k, v]) => (
-          <div key={k}>
-            <span>{k}</span>
-            <strong>
-              {number(v)} <small>{k === "energy" ? "kcal" : "g"}</small>
-            </strong>
-          </div>
-        ))}
+        {Object.entries(content.nutrients || {})
+          .filter(([k]) => clinical || k !== "energy")
+          .map(([k, v]) => (
+            <div key={k}>
+              <span>{k}</span>
+              <strong>
+                {number(v)} <small>{k === "energy" ? "kcal" : "g"}</small>
+              </strong>
+            </div>
+          ))}
       </div>
       <p className="fine">{content.uncertainty}</p>
     </div>
@@ -250,17 +261,15 @@ export default function Client({
                     · {m.preparation}
                   </p>
                   <div className="inline-nutrients">
-                    {["energy", "carbohydrate", "protein", "fat", "fiber"].map(
-                      (k) => (
-                        <span key={k}>
-                          {k === "energy" ? "Energy" : k}{" "}
-                          <strong>
-                            {number(m.nutrients[k]?.value)}{" "}
-                            {m.nutrients[k]?.unit || ""}
-                          </strong>
-                        </span>
-                      ),
-                    )}
+                    {["carbohydrate", "protein", "fat", "fiber"].map((k) => (
+                      <span key={k}>
+                        {k}{" "}
+                        <strong>
+                          {number(m.nutrients[k]?.value)}{" "}
+                          {m.nutrients[k]?.unit || ""}
+                        </strong>
+                      </span>
+                    ))}
                   </div>
                   <details>
                     <summary>Observed glucose response</summary>
