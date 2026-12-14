@@ -1,0 +1,138 @@
+id,group,feature,unit,definition,status,source,cgmacros,duke,but,reconstruction_column,available_before_meal,note
+1,i meal content,alcohol,g,"Total alcohol of the (merged) meal, summed over components",stated,SUPP 'Predictor features',no,no,no,,yes,
+2,i meal content,caffeine,mg,"Total caffeine of the (merged) meal, summed over components",stated,SUPP 'Predictor features',no,no,no,,yes,
+3,i meal content,carbohydrate,g,"Total carbohydrate of the (merged) meal, summed over components",stated,SUPP 'Predictor features',yes,yes,yes,carbohydrate,yes,
+4,i meal content,dietary fibre,g,"Total dietary fibre of the (merged) meal, summed over components",stated,SUPP 'Predictor features',yes,yes,no,fiber,yes,
+5,i meal content,energy,kcal,"Total energy of the (merged) meal, summed over components",stated,SUPP 'Predictor features',yes,yes,yes,energy,yes,
+6,i meal content,fat,g,"Total fat of the (merged) meal, summed over components",stated,SUPP 'Predictor features',yes,yes,yes,fat,yes,
+7,i meal content,protein,g,"Total protein of the (merged) meal, summed over components",stated,SUPP 'Predictor features',yes,yes,yes,protein,yes,
+8,i meal content,sodium,mg,"Total sodium of the (merged) meal, summed over components",stated,SUPP 'Predictor features',no,no,no,,yes,
+9,i meal content,sugars,g,"Total sugars of the (merged) meal, summed over components",stated,SUPP 'Predictor features',no,yes,yes,sugars,yes,
+10,i meal content,water,g,"Total water of the (merged) meal, summed over components",stated,SUPP 'Predictor features',no,no,no,,yes,
+11,i meal content,carbohydrate-to-fat ratio,ratio,Meal carbohydrate / fat. Exact formula (zero-fat guard) not stated,stated (formula inferred),SUPP 'Predictor features',yes,yes,yes,carb_fat_ratio,yes,reconstruction uses carb/(fat+1 g)
+12,ii daily log,time to last exercise,h (inferred),From self-logged activity/sleep times,stated,SUPP 'Predictor features',partial,no,no,minutes_since_exercise,yes,reconstructed from METs>=3 for >=10 min (CGMacros only)
+13,ii daily log,time to next exercise,h (inferred),From self-logged activity/sleep times,stated,SUPP 'Predictor features',no,no,no,,no - future information,
+14,ii daily log,time since last sleep,h (inferred),From self-logged activity/sleep times,stated,SUPP 'Predictor features',no,no,no,,yes,
+15,ii daily log,time to next sleep,h (inferred),From self-logged activity/sleep times,stated,SUPP 'Predictor features',no,no,no,,no - future information,
+16,ii daily log,water 1 h before meal,g (inferred),Water logged in the hour before,stated,SUPP 'Predictor features',no,no,no,,yes,
+17,ii daily log,water 2 h after meal,g (inferred),Water logged in the 2 h after,stated,SUPP 'Predictor features',no,no,no,,no - future information,
+18,ii daily log,carbohydrate in prior 3 h,g,Sum of logged carbohydrate in the window before the meal,stated,SUPP 'Predictor features',yes,yes,yes,carb_prior_3h,yes,
+19,ii daily log,carbohydrate in prior 6 h,g,Sum of logged carbohydrate in the window before the meal,stated,SUPP 'Predictor features',yes,yes,yes,carb_prior_6h,yes,
+20,ii daily log,carbohydrate in prior 12 h,g,Sum of logged carbohydrate in the window before the meal,stated,SUPP 'Predictor features',yes,yes,yes,carb_prior_12h,yes,
+21,ii daily log,energy in prior 2 h,kcal,Sum of logged energy in the window before the meal,stated,SUPP 'Predictor features',yes,yes,yes,energy_prior_2h,yes,
+22,ii daily log,energy in prior 3 h,kcal,Sum of logged energy in the window before the meal,stated,SUPP 'Predictor features',yes,yes,yes,energy_prior_3h,yes,
+23,ii daily log,energy in prior 6 h,kcal,Sum of logged energy in the window before the meal,stated,SUPP 'Predictor features',yes,yes,yes,energy_prior_6h,yes,
+24,ii daily log,energy in prior 12 h,kcal,Sum of logged energy in the window before the meal,stated,SUPP 'Predictor features',yes,yes,yes,energy_prior_12h,yes,
+25,ii daily log,fibre in prior 12 h,g,Sum of logged fibre in the window before the meal,stated,SUPP 'Predictor features',yes,yes,no,fiber_prior_12h,yes,
+26,ii daily log,fibre in prior 24 h,g,Sum of logged fibre in the window before the meal,stated,SUPP 'Predictor features',yes,yes,no,fiber_prior_24h,yes,
+27,ii daily log,hour of day,h,Clock hour of the meal,stated,SUPP 'Predictor features',yes,yes,yes,hour,yes,
+28,iv CGM-derived,iAUC in prior 1 h,mg/dl*h,Incremental area of glucose in the window before the meal; reference level not stated,stated (baseline inferred),SUPP 'Predictor features',yes,yes,yes,cgm_iauc_prior_1h,yes,reconstruction: area above the window's first reading
+29,iv CGM-derived,iAUC in prior 2 h,mg/dl*h,Incremental area of glucose in the window before the meal; reference level not stated,stated (baseline inferred),SUPP 'Predictor features',yes,yes,yes,cgm_iauc_prior_2h,yes,reconstruction: area above the window's first reading
+30,iv CGM-derived,iAUC in prior 4 h,mg/dl*h,Incremental area of glucose in the window before the meal; reference level not stated,stated (baseline inferred),SUPP 'Predictor features',yes,yes,yes,cgm_iauc_prior_4h,yes,reconstruction: area above the window's first reading
+31,iv CGM-derived,glucose trend in prior 1 h,mg/dl per h (inferred),Trend of glucose before the meal; estimator not stated,stated (estimator inferred),SUPP 'Predictor features',yes,yes,yes,cgm_trend_prior_1h,yes,reconstruction: least-squares slope
+32,iv CGM-derived,glucose trend in prior 2 h,mg/dl per h (inferred),Trend of glucose before the meal; estimator not stated,stated (estimator inferred),SUPP 'Predictor features',yes,yes,yes,cgm_trend_prior_2h,yes,reconstruction: least-squares slope
+33,iv CGM-derived,glucose trend in prior 4 h,mg/dl per h (inferred),Trend of glucose before the meal; estimator not stated,stated (estimator inferred),SUPP 'Predictor features',yes,yes,yes,cgm_trend_prior_4h,yes,reconstruction: least-squares slope
+34,v clinical (blood),HbA1c,%,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',yes,no,no,hba1c,yes,
+35,v clinical (blood),ALT,U/L,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',no,no,no,,yes,
+36,v clinical (blood),AST,U/L,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',no,no,no,,yes,
+37,v clinical (blood),total cholesterol (non-fasting),mg/dl,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',yes,no,no,total_cholesterol,yes,
+38,v clinical (blood),HDL cholesterol,mg/dl,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',yes,no,no,hdl,yes,
+39,v clinical (blood),TSH,mIU/L,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',no,no,no,,yes,
+40,v clinical (blood),sodium,mmol/L,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',no,no,no,,yes,
+41,v clinical (blood),potassium,mmol/L,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',no,no,no,,yes,
+42,v clinical (blood),calcium,mg/dl,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',no,no,no,,yes,
+43,v clinical (blood),phosphorus,mg/dl,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',no,no,no,,yes,
+44,v clinical (blood),chloride,mmol/L,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',no,no,no,,yes,
+45,v clinical (blood),creatinine,mg/dl,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',no,no,no,,yes,
+46,v clinical (blood),CRP,mg/L,Non-fasting blood test at connection-week start,stated (test list in SUPP 'Blood tests'),SUPP 'Blood tests',no,no,no,,yes,
+47,v clinical (blood),complete blood count component 1,various,Individual CBC parameters were not listed,count inferred,SUPP 'Blood tests' says CBC; components not named,no,no,no,,yes,count of 12 inferred from 137 total; CGMacros has no CBC
+48,v clinical (blood),complete blood count component 2,various,Individual CBC parameters were not listed,count inferred,SUPP 'Blood tests' says CBC; components not named,no,no,no,,yes,count of 12 inferred from 137 total; CGMacros has no CBC
+49,v clinical (blood),complete blood count component 3,various,Individual CBC parameters were not listed,count inferred,SUPP 'Blood tests' says CBC; components not named,no,no,no,,yes,count of 12 inferred from 137 total; CGMacros has no CBC
+50,v clinical (blood),complete blood count component 4,various,Individual CBC parameters were not listed,count inferred,SUPP 'Blood tests' says CBC; components not named,no,no,no,,yes,count of 12 inferred from 137 total; CGMacros has no CBC
+51,v clinical (blood),complete blood count component 5,various,Individual CBC parameters were not listed,count inferred,SUPP 'Blood tests' says CBC; components not named,no,no,no,,yes,count of 12 inferred from 137 total; CGMacros has no CBC
+52,v clinical (blood),complete blood count component 6,various,Individual CBC parameters were not listed,count inferred,SUPP 'Blood tests' says CBC; components not named,no,no,no,,yes,count of 12 inferred from 137 total; CGMacros has no CBC
+53,v clinical (blood),complete blood count component 7,various,Individual CBC parameters were not listed,count inferred,SUPP 'Blood tests' says CBC; components not named,no,no,no,,yes,count of 12 inferred from 137 total; CGMacros has no CBC
+54,v clinical (blood),complete blood count component 8,various,Individual CBC parameters were not listed,count inferred,SUPP 'Blood tests' says CBC; components not named,no,no,no,,yes,count of 12 inferred from 137 total; CGMacros has no CBC
+55,v clinical (blood),complete blood count component 9,various,Individual CBC parameters were not listed,count inferred,SUPP 'Blood tests' says CBC; components not named,no,no,no,,yes,count of 12 inferred from 137 total; CGMacros has no CBC
+56,v clinical (blood),complete blood count component 10,various,Individual CBC parameters were not listed,count inferred,SUPP 'Blood tests' says CBC; components not named,no,no,no,,yes,count of 12 inferred from 137 total; CGMacros has no CBC
+57,v clinical (blood),complete blood count component 11,various,Individual CBC parameters were not listed,count inferred,SUPP 'Blood tests' says CBC; components not named,no,no,no,,yes,count of 12 inferred from 137 total; CGMacros has no CBC
+58,v clinical (blood),complete blood count component 12,various,Individual CBC parameters were not listed,count inferred,SUPP 'Blood tests' says CBC; components not named,no,no,no,,yes,count of 12 inferred from 137 total; CGMacros has no CBC
+59,vi personal,age,,Questionnaire / log,stated,SUPP 'Predictor features',yes,no,yes,age,yes,
+60,vi personal,sex,,Questionnaire / log,stated,SUPP 'Predictor features',yes,no,yes,sex_female,yes,
+61,vi personal,smoking habits,,Questionnaire / log,stated,SUPP 'Predictor features',no,no,no,,yes,
+62,vi personal,self-reported hunger,,Questionnaire / log,stated,SUPP 'Predictor features',no,no,no,,yes,
+63,vi personal,self-reported physical activity,,Questionnaire / log,stated,SUPP 'Predictor features',no,no,no,,yes,
+64,vi personal,self-reported stress,,Questionnaire / log,stated,SUPP 'Predictor features',no,no,no,,yes,
+65,vi personal,defecation routine,,Questionnaire / log,stated,SUPP 'Predictor features',no,no,no,,yes,
+66,vii microbiome,16S phylum relative abundance 1,log RA (floor 1e-9),16S rRNA phyla present in >20% of the training fold,count inferred,SUPP 'Predictor features',no (presence/absence of taxa only),no,no,,yes,"count 9 inferred from 72 microbiome features; named in Fig 4: Euryarchaeota, Cyanobacteria, Bacteroidetes"
+67,vii microbiome,16S phylum relative abundance 2,log RA (floor 1e-9),16S rRNA phyla present in >20% of the training fold,count inferred,SUPP 'Predictor features',no (presence/absence of taxa only),no,no,,yes,"count 9 inferred from 72 microbiome features; named in Fig 4: Euryarchaeota, Cyanobacteria, Bacteroidetes"
+68,vii microbiome,16S phylum relative abundance 3,log RA (floor 1e-9),16S rRNA phyla present in >20% of the training fold,count inferred,SUPP 'Predictor features',no (presence/absence of taxa only),no,no,,yes,"count 9 inferred from 72 microbiome features; named in Fig 4: Euryarchaeota, Cyanobacteria, Bacteroidetes"
+69,vii microbiome,16S phylum relative abundance 4,log RA (floor 1e-9),16S rRNA phyla present in >20% of the training fold,count inferred,SUPP 'Predictor features',no (presence/absence of taxa only),no,no,,yes,"count 9 inferred from 72 microbiome features; named in Fig 4: Euryarchaeota, Cyanobacteria, Bacteroidetes"
+70,vii microbiome,16S phylum relative abundance 5,log RA (floor 1e-9),16S rRNA phyla present in >20% of the training fold,count inferred,SUPP 'Predictor features',no (presence/absence of taxa only),no,no,,yes,"count 9 inferred from 72 microbiome features; named in Fig 4: Euryarchaeota, Cyanobacteria, Bacteroidetes"
+71,vii microbiome,16S phylum relative abundance 6,log RA (floor 1e-9),16S rRNA phyla present in >20% of the training fold,count inferred,SUPP 'Predictor features',no (presence/absence of taxa only),no,no,,yes,"count 9 inferred from 72 microbiome features; named in Fig 4: Euryarchaeota, Cyanobacteria, Bacteroidetes"
+72,vii microbiome,16S phylum relative abundance 7,log RA (floor 1e-9),16S rRNA phyla present in >20% of the training fold,count inferred,SUPP 'Predictor features',no (presence/absence of taxa only),no,no,,yes,"count 9 inferred from 72 microbiome features; named in Fig 4: Euryarchaeota, Cyanobacteria, Bacteroidetes"
+73,vii microbiome,16S phylum relative abundance 8,log RA (floor 1e-9),16S rRNA phyla present in >20% of the training fold,count inferred,SUPP 'Predictor features',no (presence/absence of taxa only),no,no,,yes,"count 9 inferred from 72 microbiome features; named in Fig 4: Euryarchaeota, Cyanobacteria, Bacteroidetes"
+74,vii microbiome,16S phylum relative abundance 9,log RA (floor 1e-9),16S rRNA phyla present in >20% of the training fold,count inferred,SUPP 'Predictor features',no (presence/absence of taxa only),no,no,,yes,"count 9 inferred from 72 microbiome features; named in Fig 4: Euryarchaeota, Cyanobacteria, Bacteroidetes"
+75,vii microbiome,KEGG module RA 1: M00514 TtrS-TtrR two-component system,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity partly recovered from Fig 4F/4G and text,SUPP 'Predictor features',no,no,no,,yes,
+76,vii microbiome,KEGG module RA 2: M00513 LuxQN/CqsS-LuxU-LuxO,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity partly recovered from Fig 4F/4G and text,SUPP 'Predictor features',no,no,no,,yes,
+77,vii microbiome,KEGG module RA 3: M00472 NarQ-NarP,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity partly recovered from Fig 4F/4G and text,SUPP 'Predictor features',no,no,no,,yes,
+78,vii microbiome,KEGG module RA 4: M00112 tocopherol biosynthesis,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity partly recovered from Fig 4F/4G and text,SUPP 'Predictor features',no,no,no,,yes,
+79,vii microbiome,KEGG module RA 5: M00664 nodulation,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity partly recovered from Fig 4F/4G and text,SUPP 'Predictor features',no,no,no,,yes,
+80,vii microbiome,KEGG module RA 6: M00453 QseC-QseB,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity partly recovered from Fig 4F/4G and text,SUPP 'Predictor features',no,no,no,,yes,
+81,vii microbiome,KEGG module RA 7: M00035 methionine degradation,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity partly recovered from Fig 4F/4G and text,SUPP 'Predictor features',no,no,no,,yes,
+82,vii microbiome,KEGG module RA 8: M00412 ESCRT-III complex,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity partly recovered from Fig 4F/4G and text,SUPP 'Predictor features',no,no,no,,yes,
+83,vii microbiome,KEGG module RA 9: M00066 lactosylceramide biosynthesis,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity partly recovered from Fig 4F/4G and text,SUPP 'Predictor features',no,no,no,,yes,
+84,vii microbiome,KEGG module RA 10: M00156 cytochrome c oxidase,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity partly recovered from Fig 4F/4G and text,SUPP 'Predictor features',no,no,no,,yes,
+85,vii microbiome,KEGG module RA 11: M00256 cell-division transport system,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity partly recovered from Fig 4F/4G and text,SUPP 'Predictor features',no,no,no,,yes,
+86,vii microbiome,KEGG module RA 12,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+87,vii microbiome,KEGG module RA 13,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+88,vii microbiome,KEGG module RA 14,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+89,vii microbiome,KEGG module RA 15,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+90,vii microbiome,KEGG module RA 16,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+91,vii microbiome,KEGG module RA 17,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+92,vii microbiome,KEGG module RA 18,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+93,vii microbiome,KEGG module RA 19,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+94,vii microbiome,KEGG module RA 20,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+95,vii microbiome,KEGG module RA 21,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+96,vii microbiome,KEGG module RA 22,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+97,vii microbiome,KEGG module RA 23,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+98,vii microbiome,KEGG module RA 24,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+99,vii microbiome,KEGG module RA 25,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+100,vii microbiome,KEGG module RA 26,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+101,vii microbiome,KEGG module RA 27,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+102,vii microbiome,KEGG module RA 28,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+103,vii microbiome,KEGG module RA 29,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+104,vii microbiome,KEGG module RA 30,RA (floor 1e-9),30 KEGG modules used by most estimators in a 10-fold CV run on the main cohort,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+105,vii microbiome,metagenomic species RA 1: Alistipes putredinis,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity partly recovered,SUPP 'Predictor features',no,no,no,,yes,
+106,vii microbiome,metagenomic species RA 2: species in genus Subdoligranulum,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity partly recovered,SUPP 'Predictor features',no,no,no,,yes,
+107,vii microbiome,metagenomic species RA 3: Alistipes finegoldii,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity partly recovered,SUPP 'Predictor features',no,no,no,,yes,
+108,vii microbiome,metagenomic species RA 4: Bacteroides xylanisolvens,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity partly recovered,SUPP 'Predictor features',no,no,no,,yes,
+109,vii microbiome,metagenomic species RA 5: Eubacterium rectale,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity partly recovered,SUPP 'Predictor features',no,no,no,,yes,
+110,vii microbiome,metagenomic species RA 6: Akkermansia muciniphila,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity partly recovered,SUPP 'Predictor features',no,no,no,,yes,
+111,vii microbiome,metagenomic species RA 7: Parabacteroides distasonis,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity partly recovered,SUPP 'Predictor features',no,no,no,,yes,
+112,vii microbiome,metagenomic species RA 8: Bacteroides thetaiotaomicron,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity partly recovered,SUPP 'Predictor features',no,no,no,,yes,
+113,vii microbiome,metagenomic species RA 9,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+114,vii microbiome,metagenomic species RA 10,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+115,vii microbiome,metagenomic species RA 11,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+116,vii microbiome,metagenomic species RA 12,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+117,vii microbiome,metagenomic species RA 13,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+118,vii microbiome,metagenomic species RA 14,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+119,vii microbiome,metagenomic species RA 15,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+120,vii microbiome,metagenomic species RA 16,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+121,vii microbiome,metagenomic species RA 17,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+122,vii microbiome,metagenomic species RA 18,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+123,vii microbiome,metagenomic species RA 19,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+124,vii microbiome,metagenomic species RA 20,RA (floor 1e-9),MetaPhlAn2 species selected like the KEGG modules,stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+125,vii microbiome,PTR (growth rate) 1: Eubacterium rectale,ratio (floor 0.5),"Peak-to-trough ratio (Korem 2015), selected like the KEGG modules",stated; identity partly recovered,SUPP 'Predictor features',no,no,no,,yes,
+126,vii microbiome,PTR (growth rate) 2: Streptococcus salivarius,ratio (floor 0.5),"Peak-to-trough ratio (Korem 2015), selected like the KEGG modules",stated; identity partly recovered,SUPP 'Predictor features',no,no,no,,yes,
+127,vii microbiome,PTR (growth rate) 3: Eubacterium eligens,ratio (floor 0.5),"Peak-to-trough ratio (Korem 2015), selected like the KEGG modules",stated; identity partly recovered,SUPP 'Predictor features',no,no,no,,yes,
+128,vii microbiome,PTR (growth rate) 4: Akkermansia muciniphila,ratio (floor 0.5),"Peak-to-trough ratio (Korem 2015), selected like the KEGG modules",stated; identity partly recovered,SUPP 'Predictor features',no,no,no,,yes,
+129,vii microbiome,PTR (growth rate) 5,ratio (floor 0.5),"Peak-to-trough ratio (Korem 2015), selected like the KEGG modules",stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+130,vii microbiome,PTR (growth rate) 6,ratio (floor 0.5),"Peak-to-trough ratio (Korem 2015), selected like the KEGG modules",stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+131,vii microbiome,PTR (growth rate) 7,ratio (floor 0.5),"Peak-to-trough ratio (Korem 2015), selected like the KEGG modules",stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+132,vii microbiome,PTR (growth rate) 8,ratio (floor 0.5),"Peak-to-trough ratio (Korem 2015), selected like the KEGG modules",stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+133,vii microbiome,PTR (growth rate) 9,ratio (floor 0.5),"Peak-to-trough ratio (Korem 2015), selected like the KEGG modules",stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+134,vii microbiome,PTR (growth rate) 10,ratio (floor 0.5),"Peak-to-trough ratio (Korem 2015), selected like the KEGG modules",stated; identity unknown,SUPP 'Predictor features',no,no,no,,yes,
+135,vii microbiome,% reads mapped to human host genome,%,Mapping percentages (Korem 2015),stated,SUPP 'Predictor features',no,no,no,,yes,
+136,vii microbiome,% reads mapped to gene-set database,%,Mapping percentages (Korem 2015),stated,SUPP 'Predictor features',no,no,no,,yes,
+137,vii microbiome,% reads mapped to full-genome database,%,Mapping percentages (Korem 2015),stated,SUPP 'Predictor features',no,no,no,,yes,

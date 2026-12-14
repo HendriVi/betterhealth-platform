@@ -1,0 +1,464 @@
+{
+ "section": "ablation",
+ "generated": "2026-12-10T14:15:07+00:00",
+ "target": "iauc-zeevi2015-recon-v1",
+ "target_definition": "2-h positive incremental AUC (Wolever-Jenkins) above the median of the 30 min before the meal, mg/dl*h; meals preprocessed with the six Zeevi filters",
+ "validation": "leave-one-person-out unless stated",
+ "seed": 0,
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "scikit-learn": "1.9.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.7.0",
+  "catboost": "1.2.10"
+ },
+ "licences": {
+  "cgmacros-1.0.0": "CC-BY-NC-SA-4.0 (non-commercial research only)",
+  "duke-bigideas-1.1.3": "ODC-By-1.0",
+  "but-cgm-1.0.0": "CC-BY-4.0"
+ },
+ "row_level_data": false,
+ "dataset": "cgmacros-1.0.0",
+ "model": "lightgbm_zeevi (equivalence to zeevi_sgb shown in population.json)",
+ "groups": {
+  "meal": [
+   "energy",
+   "carbohydrate",
+   "protein",
+   "fat",
+   "fiber",
+   "sugars",
+   "carb_fat_ratio"
+  ],
+  "log": [
+   "hour",
+   "carb_prior_3h",
+   "carb_prior_6h",
+   "carb_prior_12h",
+   "energy_prior_2h",
+   "energy_prior_3h",
+   "energy_prior_6h",
+   "energy_prior_12h",
+   "fiber_prior_12h",
+   "fiber_prior_24h",
+   "minutes_since_exercise"
+  ],
+  "cgm": [
+   "cgm_iauc_prior_1h",
+   "cgm_iauc_prior_2h",
+   "cgm_iauc_prior_4h",
+   "cgm_trend_prior_1h",
+   "cgm_trend_prior_2h",
+   "cgm_trend_prior_4h"
+  ],
+  "clinical": [
+   "hba1c",
+   "fasting_glucose",
+   "fasting_insulin",
+   "triglycerides",
+   "total_cholesterol",
+   "hdl",
+   "ldl"
+  ],
+  "personal": [
+   "age",
+   "sex_female",
+   "bmi"
+  ],
+  "cgm_baseline_ext": [
+   "glucose_premeal_median"
+  ]
+ },
+ "microbiome_note": "CGMacros microbiome = binary presence of 1,982 taxa (not relative abundance, no KEGG, no PTR). Inside each training fold: taxa with 20-80% prevalence among training people, ranked by split count in a training-only model (mirrors Zeevi's selection by estimator usage); top 20 + richness.",
+ "cumulative": {
+  "+meal": {
+   "metrics": {
+    "pearson_r": 0.4068206261885404,
+    "r2": 0.16334248105637061,
+    "mae": 36.857757737235175,
+    "rmse": 49.524514032282546,
+    "calibration_slope": 0.897561908878618,
+    "calibration_intercept": 5.406315378166874,
+    "within_person_spearman_median": 0.4841743219122004,
+    "within_person_pair_concordance": 0.659076846162006,
+    "n_meals": 1221,
+    "n_people": 45
+   }
+  },
+  "+log": {
+   "metrics": {
+    "pearson_r": 0.4056944083182302,
+    "r2": 0.1552624471014481,
+    "mae": 36.51348512138207,
+    "rmse": 49.76308133481593,
+    "calibration_slope": 0.8077365484961468,
+    "calibration_intercept": 10.317533840910016,
+    "within_person_spearman_median": 0.48225806451612907,
+    "within_person_pair_concordance": 0.6751766577656271,
+    "n_meals": 1221,
+    "n_people": 45
+   },
+   "diff_vs_previous_ci95": {
+    "pearson_r": [
+     -0.03036003094434564,
+     0.030962602604486085
+    ],
+    "r2": [
+     -0.043158972227858736,
+     0.02345816595200898
+    ],
+    "mae": [
+     -1.232783423232241,
+     0.5869136394369558
+    ],
+    "rmse": [
+     -0.7089159783891453,
+     1.1674743390460693
+    ]
+   },
+   "mae_change": -0.3442726158531073
+  },
+  "+cgm": {
+   "metrics": {
+    "pearson_r": 0.5100281945817665,
+    "r2": 0.2583253776904142,
+    "mae": 33.641387778515536,
+    "rmse": 46.62867481765515,
+    "calibration_slope": 0.9231948117162379,
+    "calibration_intercept": 4.047706707914425,
+    "within_person_spearman_median": 0.54393781569122,
+    "within_person_pair_concordance": 0.6958221833957206,
+    "n_meals": 1221,
+    "n_people": 45
+   },
+   "diff_vs_previous_ci95": {
+    "pearson_r": [
+     0.05468963709088085,
+     0.14885043192609662
+    ],
+    "r2": [
+     0.05164593909285787,
+     0.15350803066845095
+    ],
+    "mae": [
+     -4.440549591754513,
+     -1.2159415507908937
+    ],
+    "rmse": [
+     -4.64663949615207,
+     -1.4546753129768617
+    ]
+   },
+   "mae_change": -2.8720973428665317
+  },
+  "+clinical": {
+   "metrics": {
+    "pearson_r": 0.5774630768319663,
+    "r2": 0.330673057259832,
+    "mae": 32.04402345420098,
+    "rmse": 44.29610266536902,
+    "calibration_slope": 0.9162778527731315,
+    "calibration_intercept": 4.6320171316461245,
+    "within_person_spearman_median": 0.6382047071702245,
+    "within_person_pair_concordance": 0.7285276684632551,
+    "n_meals": 1221,
+    "n_people": 45
+   },
+   "diff_vs_previous_ci95": {
+    "pearson_r": [
+     -0.02108078795083111,
+     0.15804213411361584
+    ],
+    "r2": [
+     -0.05967682127726943,
+     0.1801627693038317
+    ],
+    "mae": [
+     -4.1658136162227155,
+     1.432675067397767
+    ],
+    "rmse": [
+     -6.376122921728233,
+     1.8007982416647519
+    ]
+   },
+   "mae_change": -1.5973643243145546
+  },
+  "+personal": {
+   "metrics": {
+    "pearson_r": 0.5746803095787608,
+    "r2": 0.3283279402771152,
+    "mae": 32.27418391312845,
+    "rmse": 44.373634813348325,
+    "calibration_slope": 0.9289928327506072,
+    "calibration_intercept": 3.8075380145706554,
+    "within_person_spearman_median": 0.6297919892942331,
+    "within_person_pair_concordance": 0.7283549525154537,
+    "n_meals": 1221,
+    "n_people": 45
+   },
+   "diff_vs_previous_ci95": {
+    "pearson_r": [
+     -0.014099357451834618,
+     0.008101367692929939
+    ],
+    "r2": [
+     -0.015644237341840835,
+     0.013115661270973578
+    ],
+    "mae": [
+     -0.1940656424468651,
+     0.6541783173347662
+    ],
+    "rmse": [
+     -0.3941600874166342,
+     0.5214409435691818
+    ]
+   },
+   "mae_change": 0.23016045892746462
+  }
+ },
+ "extensions": {
+  "+cgm_baseline_ext": {
+   "metrics": {
+    "pearson_r": 0.5779679978588457,
+    "r2": 0.3324182810586582,
+    "mae": 32.049938041332354,
+    "rmse": 44.238315456796954,
+    "calibration_slope": 0.9347869007305045,
+    "calibration_intercept": 3.596771146076376,
+    "within_person_spearman_median": 0.638531703851113,
+    "within_person_pair_concordance": 0.7313599662752832,
+    "n_meals": 1221,
+    "n_people": 45
+   },
+   "diff_vs_full_ci95": {
+    "pearson_r": [
+     -0.005283334569443526,
+     0.013280131538204858
+    ],
+    "r2": [
+     -0.006602509829060013,
+     0.01571187668803104
+    ],
+    "mae": [
+     -0.5565096791660042,
+     0.09045327525564974
+    ],
+    "rmse": [
+     -0.5111163859869015,
+     0.22849974184260993
+    ]
+   }
+  },
+  "+microbiome_infold_top20": {
+   "metrics": {
+    "pearson_r": 0.6332375121533649,
+    "r2": 0.3997400092001653,
+    "mae": 30.75468398692399,
+    "rmse": 41.94846389453445,
+    "calibration_slope": 1.058828197390623,
+    "calibration_intercept": -2.967767411999846,
+    "within_person_spearman_median": 0.6465680315902107,
+    "within_person_pair_concordance": 0.7262052252216793,
+    "n_meals": 1221,
+    "n_people": 45
+   },
+   "diff_vs_full_ci95": {
+    "pearson_r": [
+     0.0015795726142999718,
+     0.10371043442922889
+    ],
+    "r2": [
+     0.0031254424180999964,
+     0.1431513740742286
+    ],
+    "mae": [
+     -3.385861048149302,
+     0.40743878058542526
+    ],
+    "rmse": [
+     -4.6438912948136775,
+     -0.10258990856100147
+    ]
+   }
+  }
+ },
+ "leave_one_group_out": {
+  "-meal": {
+   "metrics": {
+    "pearson_r": 0.5103942409030271,
+    "r2": 0.25786628744786244,
+    "mae": 34.15860094299843,
+    "rmse": 46.64310396040937,
+    "calibration_slope": 0.9086246196946864,
+    "calibration_intercept": 4.857472887242481,
+    "within_person_spearman_median": 0.5230769230769231,
+    "within_person_pair_concordance": 0.6874158086792549,
+    "n_meals": 1221,
+    "n_people": 45
+   },
+   "diff_vs_full_ci95": {
+    "pearson_r": [
+     -0.0914836962297838,
+     -0.03887683106838146
+    ],
+    "r2": [
+     -0.1014026658998302,
+     -0.044255756709512206
+    ],
+    "mae": [
+     1.2252234309291221,
+     2.589302377812607
+    ],
+    "rmse": [
+     1.3695610292726381,
+     3.2114854585158974
+    ]
+   }
+  },
+  "-log": {
+   "metrics": {
+    "pearson_r": 0.5662634605717785,
+    "r2": 0.31844906444881405,
+    "mae": 32.59402296449067,
+    "rmse": 44.6987648559242,
+    "calibration_slope": 0.9234392007306192,
+    "calibration_intercept": 4.066845445667972,
+    "within_person_spearman_median": 0.6305418719211823,
+    "within_person_pair_concordance": 0.7200512340313932,
+    "n_meals": 1221,
+    "n_people": 45
+   },
+   "diff_vs_full_ci95": {
+    "pearson_r": [
+     -0.020879921357036597,
+     0.005621853554285066
+    ],
+    "r2": [
+     -0.026084464375987,
+     0.0072185064929547165
+    ],
+    "mae": [
+     -0.21001380429563293,
+     0.8536633446159454
+    ],
+    "rmse": [
+     -0.2334874512365415,
+     0.8575869803671127
+    ]
+   }
+  },
+  "-cgm": {
+   "metrics": {
+    "pearson_r": 0.5252585527465923,
+    "r2": 0.27192817733924957,
+    "mae": 34.37108997778083,
+    "rmse": 46.19909575280975,
+    "calibration_slope": 0.8938820408137483,
+    "calibration_intercept": 6.143600990040063,
+    "within_person_spearman_median": 0.5433307409302458,
+    "within_person_pair_concordance": 0.6895515001806759,
+    "n_meals": 1221,
+    "n_people": 45
+   },
+   "diff_vs_full_ci95": {
+    "pearson_r": [
+     -0.08062375454024487,
+     -0.02488305418755043
+    ],
+    "r2": [
+     -0.09269179085079539,
+     -0.023532563279376972
+    ],
+    "mae": [
+     0.9998250898253583,
+     3.189646022969019
+    ],
+    "rmse": [
+     0.6735603072370182,
+     2.8829966442881085
+    ]
+   }
+  },
+  "-clinical": {
+   "metrics": {
+    "pearson_r": 0.4943873763873564,
+    "r2": 0.23856013064319603,
+    "mae": 34.54214549772061,
+    "rmse": 47.24590473601845,
+    "calibration_slope": 0.8703583529802554,
+    "calibration_intercept": 5.992655708061813,
+    "within_person_spearman_median": 0.5933223864258347,
+    "within_person_pair_concordance": 0.7086204287867006,
+    "n_meals": 1221,
+    "n_people": 45
+   },
+   "diff_vs_full_ci95": {
+    "pearson_r": [
+     -0.17465118496020962,
+     0.014036880222501701
+    ],
+    "r2": [
+     -0.20410808955739462,
+     0.0379721398288346
+    ],
+    "mae": [
+     -0.7260031482314805,
+     5.018999714723851
+    ],
+    "rmse": [
+     -1.1357128549616722,
+     6.829834293151194
+    ]
+   }
+  },
+  "-personal": {
+   "metrics": {
+    "pearson_r": 0.5774630768319663,
+    "r2": 0.330673057259832,
+    "mae": 32.04402345420098,
+    "rmse": 44.29610266536902,
+    "calibration_slope": 0.9162778527731315,
+    "calibration_intercept": 4.6320171316461245,
+    "within_person_spearman_median": 0.6382047071702245,
+    "within_person_pair_concordance": 0.7285276684632551,
+    "n_meals": 1221,
+    "n_people": 45
+   },
+   "diff_vs_full_ci95": {
+    "pearson_r": [
+     -0.008101367692929939,
+     0.014099357451834618
+    ],
+    "r2": [
+     -0.013115661270973578,
+     0.015644237341840835
+    ],
+    "mae": [
+     -0.6541783173347662,
+     0.1940656424468651
+    ],
+    "rmse": [
+     -0.5214409435691818,
+     0.3941600874166342
+    ]
+   }
+  }
+ },
+ "full_metrics": {
+  "pearson_r": 0.5746803095787608,
+  "r2": 0.3283279402771152,
+  "mae": 32.27418391312845,
+  "rmse": 44.373634813348325,
+  "calibration_slope": 0.9289928327506072,
+  "calibration_intercept": 3.8075380145706554,
+  "within_person_spearman_median": 0.6297919892942331,
+  "within_person_pair_concordance": 0.7283549525154537,
+  "n_meals": 1221,
+  "n_people": 45
+ },
+ "runtime_seconds": 1400.5
+}

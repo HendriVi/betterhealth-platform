@@ -1,0 +1,63 @@
+{
+ "section": "seeds",
+ "generated": "2026-12-10T14:52:20+00:00",
+ "target": "iauc-zeevi2015-recon-v1",
+ "target_definition": "2-h positive incremental AUC (Wolever-Jenkins) above the median of the 30 min before the meal, mg/dl*h; meals preprocessed with the six Zeevi filters",
+ "validation": "leave-one-person-out unless stated",
+ "seed": 0,
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "scikit-learn": "1.9.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.7.0",
+  "catboost": "1.2.10"
+ },
+ "licences": {
+  "cgmacros-1.0.0": "CC-BY-NC-SA-4.0 (non-commercial research only)",
+  "duke-bigideas-1.1.3": "ODC-By-1.0",
+  "but-cgm-1.0.0": "CC-BY-4.0"
+ },
+ "row_level_data": false,
+ "model": "lightgbm_zeevi",
+ "by_seed": {
+  "0": {
+   "pearson_r": 0.5746803095787608,
+   "r2": 0.3283279402771152,
+   "mae": 32.27418391312845,
+   "rmse": 44.373634813348325,
+   "calibration_slope": 0.9289928327506072,
+   "calibration_intercept": 3.8075380145706554,
+   "within_person_spearman_median": 0.6297919892942331,
+   "within_person_pair_concordance": 0.7283549525154537,
+   "n_meals": 1221,
+   "n_people": 45
+  },
+  "1": {
+   "pearson_r": 0.5747875382718917,
+   "r2": 0.32852270218027246,
+   "mae": 32.219818486339136,
+   "rmse": 44.36720092941322,
+   "calibration_slope": 0.9302885839328984,
+   "calibration_intercept": 3.836138792849308,
+   "within_person_spearman_median": 0.6272577996715927,
+   "within_person_pair_concordance": 0.7283339312276131,
+   "n_meals": 1221,
+   "n_people": 45
+  },
+  "2": {
+   "pearson_r": 0.5751362652616338,
+   "r2": 0.32907754726342786,
+   "mae": 32.26409186043323,
+   "rmse": 44.34886672009364,
+   "calibration_slope": 0.9330299748489246,
+   "calibration_intercept": 3.598171316091476,
+   "within_person_spearman_median": 0.6338259441707716,
+   "within_person_pair_concordance": 0.7257522120727958,
+   "n_meals": 1221,
+   "n_people": 45
+  }
+ },
+ "runtime_seconds": 1889.6
+}

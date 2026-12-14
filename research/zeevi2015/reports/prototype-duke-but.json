@@ -1,0 +1,297 @@
+{
+  "generated_at": "2026-12-11T14:08:30+00:00",
+  "status": "internal prototype; not validated for clinical or commercial use",
+  "synthetic_data_included": false,
+  "calibration_parameters": {
+    "method": "empirical-Bayes offset (personalization.eb_offset)",
+    "min_meals": 10,
+    "tau2": 55.7635,
+    "sigma_w2": 496.4637,
+    "variance_source": "person-grouped out-of-fold residuals"
+  },
+  "preprocessing": {
+    "duke": {
+      "scored_meals": 278,
+      "people": 13
+    },
+    "but": {
+      "scored_meals": 1648,
+      "people": 63
+    }
+  },
+  "folds": 5,
+  "evaluation": {
+    "unseen_people_grouped_cv": {
+      "all": {
+        "prototype": {
+          "pearson_r": 0.493,
+          "r2": 0.2392,
+          "mae": 16.8223,
+          "rmse": 23.3623,
+          "calibration_slope": 0.8985,
+          "calibration_intercept": 2.373,
+          "within_person_spearman_median": 0.5523,
+          "within_person_pair_concordance": 0.6933,
+          "n_meals": 1926,
+          "n_people": 76
+        },
+        "carbohydrate_only_line": {
+          "pearson_r": 0.2786,
+          "r2": 0.0763,
+          "mae": 19.0723,
+          "rmse": 25.7433,
+          "calibration_slope": 0.883,
+          "calibration_intercept": 3.4026,
+          "within_person_spearman_median": 0.3775,
+          "within_person_pair_concordance": 0.6191,
+          "n_meals": 1926,
+          "n_people": 76
+        }
+      },
+      "but": {
+        "prototype": {
+          "pearson_r": 0.5029,
+          "r2": 0.2515,
+          "mae": 15.604,
+          "rmse": 21.4234,
+          "calibration_slope": 0.9336,
+          "calibration_intercept": 1.6729,
+          "within_person_spearman_median": 0.5541,
+          "within_person_pair_concordance": 0.7001,
+          "n_meals": 1648,
+          "n_people": 63
+        },
+        "carbohydrate_only_line": {
+          "pearson_r": 0.2871,
+          "r2": 0.0783,
+          "mae": 18.0229,
+          "rmse": 23.7736,
+          "calibration_slope": 0.8693,
+          "calibration_intercept": 2.711,
+          "within_person_spearman_median": 0.3892,
+          "within_person_pair_concordance": 0.626,
+          "n_meals": 1648,
+          "n_people": 63
+        }
+      },
+      "duke": {
+        "prototype": {
+          "pearson_r": 0.4363,
+          "r2": 0.1746,
+          "mae": 24.0447,
+          "rmse": 32.5665,
+          "calibration_slope": 0.8499,
+          "calibration_intercept": 2.433,
+          "within_person_spearman_median": 0.5126,
+          "within_person_pair_concordance": 0.6608,
+          "n_meals": 278,
+          "n_people": 13
+        },
+        "carbohydrate_only_line": {
+          "pearson_r": 0.2584,
+          "r2": 0.0343,
+          "mae": 25.2932,
+          "rmse": 35.2262,
+          "calibration_slope": 0.9346,
+          "calibration_intercept": 8.3866,
+          "within_person_spearman_median": 0.2642,
+          "within_person_pair_concordance": 0.5859,
+          "n_meals": 278,
+          "n_people": 13
+        }
+      }
+    },
+    "leave_one_source_out": {
+      "but": {
+        "pearson_r": 0.3611,
+        "r2": 0.0564,
+        "mae": 17.6813,
+        "rmse": 24.0545,
+        "calibration_slope": 0.573,
+        "calibration_intercept": 12.816,
+        "within_person_spearman_median": 0.4412,
+        "within_person_pair_concordance": 0.6474,
+        "n_meals": 1648,
+        "n_people": 63,
+        "mean_observed": 28.6789,
+        "mean_predicted": 27.6857
+      },
+      "duke": {
+        "pearson_r": 0.417,
+        "r2": 0.1501,
+        "mae": 23.0995,
+        "rmse": 33.0458,
+        "calibration_slope": 1.1139,
+        "calibration_intercept": 1.7678,
+        "within_person_spearman_median": 0.3273,
+        "within_person_pair_concordance": 0.6415,
+        "n_meals": 278,
+        "n_people": 13,
+        "mean_observed": 36.3584,
+        "mean_predicted": 31.0531
+      }
+    },
+    "calibration_after_10_meals": {
+      "all": {
+        "people": 72,
+        "test_meals": 1177,
+        "mae_population_only": 17.0886,
+        "mae_with_calibration": 16.8058,
+        "relative_change": -0.0166,
+        "people_improved": 37,
+        "median_shrinkage": 0.5302
+      },
+      "but": {
+        "people": 61,
+        "test_meals": 1028,
+        "mae_population_only": 15.8285,
+        "mae_with_calibration": 15.5191,
+        "relative_change": -0.0195,
+        "people_improved": 32,
+        "median_shrinkage": 0.53
+      },
+      "duke": {
+        "people": 11,
+        "test_meals": 149,
+        "mae_population_only": 25.7826,
+        "mae_with_calibration": 25.6828,
+        "relative_change": -0.0039,
+        "people_improved": 5,
+        "median_shrinkage": 0.5322
+      },
+      "note": "History = first 10 scored meals, test = later meals; population predictions are out-of-fold; the offset shifts the level and cannot change the order of one person's meals."
+    }
+  },
+  "runtime_s": 110.8719,
+  "manifest": {
+    "model_id": "zeevi-prototype-catboost-v1",
+    "target": {
+      "name": "iauc",
+      "convention": "iauc-zeevi2015-recon-v1",
+      "unit": "mg/dl*h"
+    },
+    "algorithm": "catboost (Zeevi hyper-parameters; models.catboost_zeevi)",
+    "iterations": 4000,
+    "seed": 0,
+    "features": [
+      "energy",
+      "carbohydrate",
+      "protein",
+      "fat",
+      "fiber",
+      "sugars",
+      "carb_fat_ratio",
+      "hour",
+      "carb_prior_3h",
+      "carb_prior_6h",
+      "carb_prior_12h",
+      "energy_prior_2h",
+      "energy_prior_3h",
+      "energy_prior_6h",
+      "energy_prior_12h",
+      "fiber_prior_12h",
+      "fiber_prior_24h",
+      "minutes_since_exercise",
+      "cgm_iauc_prior_1h",
+      "cgm_iauc_prior_2h",
+      "cgm_iauc_prior_4h",
+      "cgm_trend_prior_1h",
+      "cgm_trend_prior_2h",
+      "cgm_trend_prior_4h",
+      "hba1c",
+      "fasting_glucose",
+      "fasting_insulin",
+      "triglycerides",
+      "total_cholesterol",
+      "hdl",
+      "ldl",
+      "age",
+      "sex_female",
+      "bmi"
+    ],
+    "feature_groups": {
+      "meal": [
+        "energy",
+        "carbohydrate",
+        "protein",
+        "fat",
+        "fiber",
+        "sugars",
+        "carb_fat_ratio"
+      ],
+      "log": [
+        "hour",
+        "carb_prior_3h",
+        "carb_prior_6h",
+        "carb_prior_12h",
+        "energy_prior_2h",
+        "energy_prior_3h",
+        "energy_prior_6h",
+        "energy_prior_12h",
+        "fiber_prior_12h",
+        "fiber_prior_24h",
+        "minutes_since_exercise"
+      ],
+      "cgm": [
+        "cgm_iauc_prior_1h",
+        "cgm_iauc_prior_2h",
+        "cgm_iauc_prior_4h",
+        "cgm_trend_prior_1h",
+        "cgm_trend_prior_2h",
+        "cgm_trend_prior_4h"
+      ],
+      "clinical": [
+        "hba1c",
+        "fasting_glucose",
+        "fasting_insulin",
+        "triglycerides",
+        "total_cholesterol",
+        "hdl",
+        "ldl"
+      ],
+      "personal": [
+        "age",
+        "sex_female",
+        "bmi"
+      ]
+    },
+    "source_datasets": [
+      {
+        "source": "but",
+        "datasets": [
+          "but-cgm-1.0.0"
+        ],
+        "licence": "CC-BY-4.0",
+        "commercial_use_permitted": true,
+        "synthetic": false,
+        "people": 63,
+        "meals": 1648
+      },
+      {
+        "source": "duke",
+        "datasets": [
+          "duke-bigideas-1.1.3"
+        ],
+        "licence": "ODC-By-1.0",
+        "commercial_use_permitted": true,
+        "synthetic": false,
+        "people": 13,
+        "meals": 278
+      }
+    ],
+    "dataset_license": "composite",
+    "non_commercial_sources": [],
+    "commercial_use_permitted": true,
+    "allowed_uses": [
+      "research",
+      "internal-prototype"
+    ],
+    "contains_customer_data": false,
+    "synthetic_data_included": false,
+    "not_for": [
+      "clinical decisions",
+      "patient-facing output",
+      "commercial deployment while non-commercial sources are included"
+    ]
+  }
+}

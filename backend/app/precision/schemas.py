@@ -177,6 +177,9 @@ class WeeklyPlanInput(Strict):
     medication_acknowledgements: list[str] = Field(default_factory=list)
     research_authorization: str | None = None
     supersedes_id: UUID | None = None
+    # Mode C only: which experimental model supplies recipe estimates. "calibration" = the
+    # patient's fitted calibration (default); "zeevi-prototype" = the pooled CatBoost prototype.
+    response_model: Literal["calibration", "zeevi-prototype"] = "calibration"
 
     @field_validator("energy_max")
     @classmethod
@@ -337,3 +340,54 @@ class StudyPeriodInput(Strict):
     @classmethod
     def aware(cls, v):
         return _aware(v)
+
+
+class GlucoseProposedMeal(Strict):
+    key: str = Field(min_length=1, max_length=80)
+    recipe_id: UUID | None = None
+    servings: float = Field(default=1.0, gt=0, le=10)
+    nutrients: dict[str, float] = Field(default_factory=dict)
+    hour: float | None = Field(default=None, ge=0, lt=24)
+    consumed_at: datetime | None = None
+    timezone: str = "UTC"
+
+    @field_validator("consumed_at")
+    @classmethod
+    def aware(cls, v):
+        return _aware(v)
+
+
+class GlucoseResponsePredictionInput(Strict):
+    """Experimental: predicted 2-h glucose response of proposed (not eaten) meals."""
+
+    model_config = ConfigDict(
+        json_schema_extra={
+            "examples": [
+                {
+                    "research_authorization": "Ethics-approved protocol reference",
+                    "meals": [
+                        {
+                            "key": "oats",
+                            "nutrients": {
+                                "energy": 380,
+                                "carbohydrate": 60,
+                                "protein": 14,
+                                "fat": 8,
+                                "fiber": 8,
+                            },
+                            "hour": 8,
+                        },
+                        {
+                            "key": "recipe",
+                            "recipe_id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+                            "hour": 12.5,
+                        },
+                    ],
+                }
+            ]
+        }
+    )
+
+    research_authorization: str = Field(min_length=3, max_length=200)
+    meals: list[GlucoseProposedMeal] = Field(min_length=1, max_length=50)
+    rank: bool = False

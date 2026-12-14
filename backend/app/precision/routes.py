@@ -46,6 +46,7 @@ from app.precision.schemas import (
     ChallengeInput,
     ChallengeInvalidate,
     ChallengeRecord,
+    GlucoseResponsePredictionInput,
     MetabolicPsychiatryInput,
     ProspectiveInput,
     ProtocolDesignInput,
@@ -463,6 +464,63 @@ def comparable_meals(patient_id: UUID, body: ProspectiveInput, user=AUTH, db: Se
     return {"items": out}
 
 
+# --- [PROTOTYPE] glucose-response prediction ---------------------------------------------------
+
+
+@router.post("/patients/{patient_id}/glucose-response-predictions")
+@plain_result
+def glucose_response_predictions(
+    patient_id: UUID, body: GlucoseResponsePredictionInput, user=AUTH, db: Session = DB
+):
+    """Experimental predicted 2-h iAUC (mg/dl*h) for proposed meals; nothing is recorded.
+
+    Requires a clinical/research role, patient research consent and a research authorization
+    reference. The per-person offset switches on after 10 scored meals. With ``rank`` the meals
+    are also ordered by predicted response (experimental output; never shown to patients).
+    """
+    from app.precision import glucose_model
+
+    clinician(user)
+    patient_access(db, user, patient_id)
+    if not experimental_allowed(db, user, patient_id):
+        raise HTTPException(403, "Experimental predictions require research consent and role")
+    recipes = None
+    proposed = []
+    for m in body.meals:
+        nutrients = dict(m.nutrients)
+        if m.recipe_id is not None:
+            if recipes is None:
+                recipes = {r["id"]: r for r in service.recipes_for_planning(db, user.org_id)}
+            recipe = recipes.get(str(m.recipe_id))
+            if recipe is None:
+                raise HTTPException(404, f"Recipe not found or not profiled: {m.recipe_id}")
+            nutrients = {k: v for k, v in recipe["nutrients"].items() if v is not None}
+        nutrients = {k: v * m.servings for k, v in nutrients.items()}
+        missing = [c for c in ("energy", "carbohydrate", "protein", "fat") if c not in nutrients]
+        if missing:
+            raise HTTPException(422, f"Meal {m.key}: nutrients required: {missing}")
+        if m.hour is None and m.consumed_at is None:
+            raise HTTPException(422, f"Meal {m.key}: hour or consumed_at required")
+        proposed.append(
+            {
+                "key": m.key,
+                "nutrients": nutrients,
+                "hour": m.hour,
+                "consumed_at": m.consumed_at,
+                "timezone": m.timezone,
+            }
+        )
+    result = glucose_model.predict_for_patient(db, patient_id, proposed)
+    if body.rank:
+        result["ranking"] = [
+            p["key"] for p in sorted(result["predictions"], key=lambda p: p["estimate"])
+        ]
+    result["research_authorization"] = body.research_authorization
+    audit(db, user, "glucose_response.predict", patient_id, patient_id)
+    db.commit()
+    return result
+
+
 # --- prospective meal comparison --------------------------------------------------------------
 
 
@@ -805,6 +863,65 @@ def _experimental_recipe_estimates(db, patient_id, recipes):
     return out
 
 
+def _prototype_recipe_estimates(db, patient_id, recipes):
+    """[PROTOTYPE] Recipe estimates from the pooled CatBoost model (mode C, research only).
+
+    One serving of each recipe is scored at every slot it is offered for (slot hours as for the
+    calibration path), with the patient's typical pre-meal context. The planner cost uses the
+    recipe's first slot; the per-slot ranking is returned alongside the plan for review.
+    """
+    from app.precision import glucose_model
+
+    proposed = []
+    for r in recipes:
+        for slot in [m for m in SLOT_HOURS if m in r.get("meal_types", [])] or ["lunch"]:
+            nutrients = {k: v for k, v in r["nutrients"].items() if v is not None}
+            proposed.append(
+                {"key": f"{r['id']}|{slot}", "nutrients": nutrients, "hour": SLOT_HOURS[slot]}
+            )
+    result = glucose_model.predict_for_patient(db, patient_id, proposed) if proposed else None
+    by_key = {p["key"]: p for p in (result or {}).get("predictions", [])}
+    out: list[dict] = []
+    ranking: dict[str, list[dict]] = {}
+    for r in recipes:
+        slots = [m for m in SLOT_HOURS if m in r.get("meal_types", [])] or ["lunch"]
+        first = by_key.get(f"{r['id']}|{slots[0]}")
+        info = (
+            {
+                "estimate": first["estimate"],
+                "model_id": result["model_id"],
+                "calibration_active": result["calibration"]["active"],
+                "context_source": first["context_source"],
+            }
+            if first and result
+            else None
+        )
+        out.append({**r, "response": {**(r.get("response") or {}), "experimental": info}})
+        for slot in slots:
+            p = by_key.get(f"{r['id']}|{slot}")
+            if p:
+                ranking.setdefault(slot, []).append(
+                    {
+                        "recipe_id": r["id"],
+                        "name": r["name"],
+                        "estimate": p["estimate"],
+                        "interval_80": p["interval_80"],
+                    }
+                )
+    for slot in ranking:
+        ranking[slot].sort(key=lambda e: e["estimate"])
+    meta = {
+        "evidence_class": "experimental_prediction",
+        "model_id": result["model_id"] if result else None,
+        "unit": result["unit"] if result else None,
+        "calibration": result["calibration"] if result else None,
+        "per": "one serving, lowest predicted response first",
+        "notice": glucose_model.LICENCE_NOTICE,
+        "slots": ranking,
+    }
+    return out, meta
+
+
 @router.post("/patients/{patient_id}/plans/weekly", status_code=201)
 @plain_result
 def weekly_plan(patient_id: UUID, body: WeeklyPlanInput, user=AUTH, db: Session = DB):
@@ -876,7 +993,10 @@ def weekly_plan(patient_id: UUID, body: WeeklyPlanInput, user=AUTH, db: Session 
     constraints["excluded_recipe_ids"] = [str(r) for r in body.excluded_recipe_ids] + list(
         body.clinical_safety_constraints.get("excluded_recipe_ids", [])
     )
-    if body.mode == "C":
+    prototype_ranking = None
+    if body.mode == "C" and body.response_model == "zeevi-prototype":
+        recipes, prototype_ranking = _prototype_recipe_estimates(db, patient_id, recipes)
+    elif body.mode == "C":
         recipes = _experimental_recipe_estimates(db, patient_id, recipes)
     content = plan_week(
         recipes, constraints, body.mode, body.days, body.include_snack, body.research_authorization
@@ -885,6 +1005,8 @@ def weekly_plan(patient_id: UUID, body: WeeklyPlanInput, user=AUTH, db: Session 
         raise HTTPException(422, content["reason"])
     content["evidence_classes"] = evidence.glossary()
     content["observed_evidence_admitted"] = sorted(admitted)
+    if prototype_ranking is not None:
+        content["predicted_response_ranking_by_slot"] = prototype_ranking
     content["medication_considerations"] = considerations
     content["clinician_acknowledged_medications"] = body.medication_acknowledgements
     content["approval"] = "Draft. Patient visibility requires exact-version clinician approval."
